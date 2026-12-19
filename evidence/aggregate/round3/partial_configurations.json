@@ -1,0 +1,163 @@
+[
+  {
+    "family": "orientation_restart",
+    "recipe": "r3_restart_control",
+    "completed": [
+      {
+        "seed": 42,
+        "split": "val",
+        "source": "runs/round3/orientation_restart/r3_restart_control/seed42/val"
+      },
+      {
+        "seed": 42,
+        "split": "test",
+        "source": "runs/round3/orientation_restart/r3_restart_control/seed42/test"
+      }
+    ],
+    "issues": {
+      "43_val": "[Errno 2] No such file or directory: 'runs/round3/orientation_restart/r3_restart_control/seed43/val/predictions.csv'",
+      "43_test": "[Errno 2] No such file or directory: 'runs/round3/orientation_restart/r3_restart_control/seed43/test/predictions.csv'",
+      "44_val": "[Errno 2] No such file or directory: 'runs/round3/orientation_restart/r3_restart_control/seed44/val/predictions.csv'",
+      "44_test": "[Errno 2] No such file or directory: 'runs/round3/orientation_restart/r3_restart_control/seed44/test/predictions.csv'"
+    }
+  },
+  {
+    "family": "orientation_restart",
+    "recipe": "r3_restart_joint",
+    "completed": [
+      {
+        "seed": 42,
+        "split": "val",
+        "source": "runs/round3/orientation_restart/r3_restart_joint/seed42/val"
+      },
+      {
+        "seed": 42,
+        "split": "test",
+        "source": "runs/round3/orientation_restart/r3_restart_joint/seed42/test"
+      }
+    ],
+    "issues": {
+      "43_val": "[Errno 2] No such file or directory: 'runs/round3/orientation_restart/r3_restart_joint/seed43/val/predictions.csv'",
+      "43_test": "[Errno 2] No such file or directory: 'runs/round3/orientation_restart/r3_restart_joint/seed43/test/predictions.csv'",
+      "44_val": "[Errno 2] No such file or directory: 'runs/round3/orientation_restart/r3_restart_joint/seed44/val/predictions.csv'",
+      "44_test": "[Errno 2] No such file or directory: 'runs/round3/orientation_restart/r3_restart_joint/seed44/test/predictions.csv'"
+    }
+  },
+  {
+    "family": "scaling",
+    "recipe": "r3_small_control",
+    "completed": [],
+    "issues": {
+      "42_val": "[Errno 2] No such file or directory: 'runs/round3/scaling/r3_small_control/seed42/val/predictions.csv'",
+      "42_test": "[Errno 2] No such file or directory: 'runs/round3/scaling/r3_small_control/seed42/test/predictions.csv'",
+      "43_val": "[Errno 2] No such file or directory: 'runs/round3/scaling/r3_small_control/seed43/val/predictions.csv'",
+      "43_test": "[Errno 2] No such file or directory: 'runs/round3/scaling/r3_small_control/seed43/test/predictions.csv'",
+      "44_val": "[Errno 2] No such file or directory: 'runs/round3/scaling/r3_small_control/seed44/val/predictions.csv'",
+      "44_test": "[Errno 2] No such file or directory: 'runs/round3/scaling/r3_small_control/seed44/test/predictions.csv'"
+    }
+  },
+  {
+    "family": "scaling",
+    "recipe": "r3_small_joint",
+    "completed": [],
+    "issues": {
+      "42_val": "[Errno 2] No such file or directory: 'runs/round3/scaling/r3_small_joint/seed42/val/predictions.csv'",
+      "42_test": "[Errno 2] No such file or directory: 'runs/round3/scaling/r3_small_joint/seed42/test/predictions.csv'",
+      "43_val": "[Errno 2] No such file or directory: 'runs/round3/scaling/r3_small_joint/seed43/val/predictions.csv'",
+      "43_test": "[Errno 2] No such file or directory: 'runs/round3/scaling/r3_small_joint/seed43/test/predictions.csv'",
+      "44_val": "[Errno 2] No such file or directory: 'runs/round3/scaling/r3_small_joint/seed44/val/predictions.csv'",
+      "44_test": "[Errno 2] No such file or directory: 'runs/round3/scaling/r3_small_joint/seed44/test/predictions.csv'"
+    }
+  },
+  {
+    "family": "style",
+    "recipe": "r3_style_control",
+    "completed": [],
+    "issues": {
+      "42_val": "[Errno 2] No such file or directory: 'runs/round3/style/r3_style_control/seed42/val/predictions.csv'",
+      "42_test": "[Errno 2] No such file or directory: 'runs/round3/style/r3_style_control/seed42/test/predictions.csv'",
+      "43_val": "[Errno 2] No such file or directory: 'runs/round3/style/r3_style_control/seed43/val/predictions.csv'",
+      "43_test": "[Errno 2] No such file or directory: 'runs/round3/style/r3_style_control/seed43/test/predictions.csv'",
+      "44_val": "[Errno 2] No such file or directory: 'runs/round3/style/r3_style_control/seed44/val/predictions.csv'",
+      "44_test": "[Errno 2] No such file or directory: 'runs/round3/style/r3_style_control/seed44/test/predictions.csv'"
+    }
+  },
+  {
+    "family": "style",
+    "recipe": "r3_style_stat",
+    "completed": [],
+    "issues": {
+      "42_val": "[Errno 2] No such file or directory: 'runs/round3/style/r3_style_stat/seed42/val/predictions.csv'",
+      "42_test": "[Errno 2] No such file or directory: 'runs/round3/style/r3_style_stat/seed42/test/predictions.csv'",
+      "43_val": "[Errno 2] No such file or directory: 'runs/round3/style/r3_style_stat/seed43/val/predictions.csv'",
+      "43_test": "[Errno 2] No such file or directory: 'runs/round3/style/r3_style_stat/seed43/test/predictions.csv'",
+      "44_val": "[Errno 2] No such file or directory: 'runs/round3/style/r3_style_stat/seed44/val/predictions.csv'",
+      "44_test": "[Errno 2] No such file or directory: 'runs/round3/style/r3_style_stat/seed44/test/predictions.csv'"
+    }
+  },
+  {
+    "family": "style",
+    "recipe": "r3_style_low",
+    "completed": [],
+    "issues": {
+      "42_val": "[Errno 2] No such file or directory: 'runs/round3/style/r3_style_low/seed42/val/predictions.csv'",
+      "42_test": "[Errno 2] No such file or directory: 'runs/round3/style/r3_style_low/seed42/test/predictions.csv'",
+      "43_val": "[Errno 2] No such file or directory: 'runs/round3/style/r3_style_low/seed43/val/predictions.csv'",
+      "43_test": "[Errno 2] No such file or directory: 'runs/round3/style/r3_style_low/seed43/test/predictions.csv'",
+      "44_val": "[Errno 2] No such file or directory: 'runs/round3/style/r3_style_low/seed44/val/predictions.csv'",
+      "44_test": "[Errno 2] No such file or directory: 'runs/round3/style/r3_style_low/seed44/test/predictions.csv'"
+    }
+  },
+  {
+    "family": "ema",
+    "recipe": "r3_ema_control",
+    "completed": [],
+    "issues": {
+      "42_val": "[Errno 2] No such file or directory: 'runs/round3/ema/r3_ema_control/seed42/val/predictions.csv'",
+      "42_test": "[Errno 2] No such file or directory: 'runs/round3/ema/r3_ema_control/seed42/test/predictions.csv'",
+      "43_val": "[Errno 2] No such file or directory: 'runs/round3/ema/r3_ema_control/seed43/val/predictions.csv'",
+      "43_test": "[Errno 2] No such file or directory: 'runs/round3/ema/r3_ema_control/seed43/test/predictions.csv'",
+      "44_val": "[Errno 2] No such file or directory: 'runs/round3/ema/r3_ema_control/seed44/val/predictions.csv'",
+      "44_test": "[Errno 2] No such file or directory: 'runs/round3/ema/r3_ema_control/seed44/test/predictions.csv'"
+    }
+  },
+  {
+    "family": "ema",
+    "recipe": "r3_ema_joint",
+    "completed": [],
+    "issues": {
+      "42_val": "[Errno 2] No such file or directory: 'runs/round3/ema/r3_ema_joint/seed42/val/predictions.csv'",
+      "42_test": "[Errno 2] No such file or directory: 'runs/round3/ema/r3_ema_joint/seed42/test/predictions.csv'",
+      "43_val": "[Errno 2] No such file or directory: 'runs/round3/ema/r3_ema_joint/seed43/val/predictions.csv'",
+      "43_test": "[Errno 2] No such file or directory: 'runs/round3/ema/r3_ema_joint/seed43/test/predictions.csv'",
+      "44_val": "[Errno 2] No such file or directory: 'runs/round3/ema/r3_ema_joint/seed44/val/predictions.csv'",
+      "44_test": "[Errno 2] No such file or directory: 'runs/round3/ema/r3_ema_joint/seed44/test/predictions.csv'"
+    }
+  },
+  {
+    "family": "resolution_training",
+    "recipe": "r3_high_control",
+    "completed": [],
+    "issues": {
+      "42_val": "[Errno 2] No such file or directory: 'runs/round3/resolution_training/r3_high_control/seed42/val/predictions.csv'",
+      "42_test": "[Errno 2] No such file or directory: 'runs/round3/resolution_training/r3_high_control/seed42/test/predictions.csv'",
+      "43_val": "[Errno 2] No such file or directory: 'runs/round3/resolution_training/r3_high_control/seed43/val/predictions.csv'",
+      "43_test": "[Errno 2] No such file or directory: 'runs/round3/resolution_training/r3_high_control/seed43/test/predictions.csv'",
+      "44_val": "[Errno 2] No such file or directory: 'runs/round3/resolution_training/r3_high_control/seed44/val/predictions.csv'",
+      "44_test": "[Errno 2] No such file or directory: 'runs/round3/resolution_training/r3_high_control/seed44/test/predictions.csv'"
+    }
+  },
+  {
+    "family": "resolution_training",
+    "recipe": "r3_high_joint",
+    "completed": [],
+    "issues": {
+      "42_val": "[Errno 2] No such file or directory: 'runs/round3/resolution_training/r3_high_joint/seed42/val/predictions.csv'",
+      "42_test": "[Errno 2] No such file or directory: 'runs/round3/resolution_training/r3_high_joint/seed42/test/predictions.csv'",
+      "43_val": "[Errno 2] No such file or directory: 'runs/round3/resolution_training/r3_high_joint/seed43/val/predictions.csv'",
+      "43_test": "[Errno 2] No such file or directory: 'runs/round3/resolution_training/r3_high_joint/seed43/test/predictions.csv'",
+      "44_val": "[Errno 2] No such file or directory: 'runs/round3/resolution_training/r3_high_joint/seed44/val/predictions.csv'",
+      "44_test": "[Errno 2] No such file or directory: 'runs/round3/resolution_training/r3_high_joint/seed44/test/predictions.csv'"
+    }
+  }
+]

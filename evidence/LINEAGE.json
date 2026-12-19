@@ -1,0 +1,2604 @@
+{
+  "repository": "GreasyCode-fufu/DSG-Net (local preparation only; not pushed)",
+  "source_root": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net",
+  "source_host": "ubuntu-server (Dell-T2), login user",
+  "retrieval": {
+    "ssh": "ssh -o BatchMode=yes -o ClearAllForwardings=yes ubuntu-server",
+    "mode": "read-only inspection and tar streaming; no server writes",
+    "archives": [
+      "DSG-Net-original.tar.gz",
+      "DSG-Net-copy-selected.tar.gz",
+      "root-experiment-data.tar.gz",
+      "summary.tar.gz"
+    ]
+  },
+  "source_git": {
+    "root_repository": {
+      "branch": "codex/dsg-documentation",
+      "head": "123e9b46fdc394a9aa0faa0e97d46939df897948"
+    },
+    "optimization_copy": {
+      "branch": "codex/dsg-tuning-round4",
+      "head": "db65023"
+    },
+    "original_dsgnet_copy_source": {
+      "project": "/home/login/data/cle/auto/codex/Classification",
+      "commit": "d51211b2644671c169bb9aec8be53610da324106"
+    }
+  },
+  "files": [
+    {
+      "dest": "code/DSG-Net-copy/.gitignore",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/.gitignore",
+      "source_rel": "DSG-Net-copy/.gitignore",
+      "action": "copied_byte_identical",
+      "source_sha256": "2eb07f776c240593a6e7df0d89ae43ea577e1434479403b4332be71a7367314a",
+      "staged_sha256": "2eb07f776c240593a6e7df0d89ae43ea577e1434479403b4332be71a7367314a"
+    },
+    {
+      "dest": "code/DSG-Net-copy/archive_dsg_round4_case.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/archive_dsg_round4_case.py",
+      "source_rel": "DSG-Net-copy/archive_dsg_round4_case.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "956652b6ca853d270676dee6920357155a856f61852defe7da0d5c52a1f3a2fd",
+      "staged_sha256": "956652b6ca853d270676dee6920357155a856f61852defe7da0d5c52a1f3a2fd"
+    },
+    {
+      "dest": "code/DSG-Net-copy/audit_dsg_round3.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/audit_dsg_round3.py",
+      "source_rel": "DSG-Net-copy/audit_dsg_round3.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "646e8b92a08da4407493f9626a0937656e5720bdfadc539986b554b016919994",
+      "staged_sha256": "646e8b92a08da4407493f9626a0937656e5720bdfadc539986b554b016919994"
+    },
+    {
+      "dest": "code/DSG-Net-copy/audit_dsg_round4.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/audit_dsg_round4.py",
+      "source_rel": "DSG-Net-copy/audit_dsg_round4.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "f6695e10e286b2ba02a8f342656e26b89750ef1dc0a422dfc91d4b2f26235c9f",
+      "staged_sha256": "f6695e10e286b2ba02a8f342656e26b89750ef1dc0a422dfc91d4b2f26235c9f"
+    },
+    {
+      "dest": "code/DSG-Net-copy/blend_dsg.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/blend_dsg.py",
+      "source_rel": "DSG-Net-copy/blend_dsg.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "c9d15285ea3de69132eaa675b6a39947d9d8e240fcaa0d9d42730dfffd8f1310",
+      "staged_sha256": "c9d15285ea3de69132eaa675b6a39947d9d8e240fcaa0d9d42730dfffd8f1310"
+    },
+    {
+      "dest": "code/DSG-Net-copy/class_indices.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/class_indices.json",
+      "source_rel": "DSG-Net-copy/class_indices.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "0f54ca7a46c431ccc675c2a0fd71fa91900f885b17010471a49e6f2a59dabb88",
+      "staged_sha256": "0f54ca7a46c431ccc675c2a0fd71fa91900f885b17010471a49e6f2a59dabb88"
+    },
+    {
+      "dest": "code/DSG-Net-copy/cle_fair_common.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/cle_fair_common.py",
+      "source_rel": "DSG-Net-copy/cle_fair_common.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "8f74c4df5d58d2ed32d1d5bd46c4223237d001ae670831fef24ef6750c93e1eb",
+      "staged_sha256": "8f74c4df5d58d2ed32d1d5bd46c4223237d001ae670831fef24ef6750c93e1eb"
+    },
+    {
+      "dest": "code/DSG-Net-copy/close_dsg_round4.sh",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/close_dsg_round4.sh",
+      "source_rel": "DSG-Net-copy/close_dsg_round4.sh",
+      "action": "copied_byte_identical",
+      "source_sha256": "7ea71f2c42539a0a1c902e1eff62dc185940faa91b08918d778bf3d8356c8fec",
+      "staged_sha256": "7ea71f2c42539a0a1c902e1eff62dc185940faa91b08918d778bf3d8356c8fec"
+    },
+    {
+      "dest": "code/DSG-Net-copy/compare_dsg_predictions.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/compare_dsg_predictions.py",
+      "source_rel": "DSG-Net-copy/compare_dsg_predictions.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "dab67c7cfa61fd533e554bbe982056fe3bd8462b81de46fc8bad8bb9977c9212",
+      "staged_sha256": "dab67c7cfa61fd533e554bbe982056fe3bd8462b81de46fc8bad8bb9977c9212"
+    },
+    {
+      "dest": "code/DSG-Net-copy/consensus_manifest.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/consensus_manifest.py",
+      "source_rel": "DSG-Net-copy/consensus_manifest.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "541c2822c8e6f4aafa9a1369913f8c85c4d8d3cb0549f7acaaf50b8407b76e84",
+      "staged_sha256": "541c2822c8e6f4aafa9a1369913f8c85c4d8d3cb0549f7acaaf50b8407b76e84"
+    },
+    {
+      "dest": "code/DSG-Net-copy/COPY_MANIFEST.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/COPY_MANIFEST.json",
+      "source_rel": "DSG-Net-copy/COPY_MANIFEST.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "f5d2f70839221cc5fe9d2bd9f1e0a95020519bcb0eb8a09a37aa62445cfb16f4",
+      "staged_sha256": "f5d2f70839221cc5fe9d2bd9f1e0a95020519bcb0eb8a09a37aa62445cfb16f4"
+    },
+    {
+      "dest": "code/DSG-Net-copy/docs/ARCHITECTURE.md",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/docs/ARCHITECTURE.md",
+      "source_rel": "DSG-Net-copy/docs/ARCHITECTURE.md",
+      "action": "copied_byte_identical",
+      "source_sha256": "43f0786ddfd19d3f8b575432b70ce920c785b87b64450a2b81b0073f3c30cf15",
+      "staged_sha256": "43f0786ddfd19d3f8b575432b70ce920c785b87b64450a2b81b0073f3c30cf15"
+    },
+    {
+      "dest": "code/DSG-Net-copy/docs/crossdataset_generalization.md",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/docs/crossdataset_generalization.md",
+      "source_rel": "DSG-Net-copy/docs/crossdataset_generalization.md",
+      "action": "copied_byte_identical",
+      "source_sha256": "2460d1e064da580345a26872c1a400dde565cdf5ca0d171a042807d1d4dbd34a",
+      "staged_sha256": "2460d1e064da580345a26872c1a400dde565cdf5ca0d171a042807d1d4dbd34a"
+    },
+    {
+      "dest": "code/DSG-Net-copy/docs/DSG_TUNING.md",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/docs/DSG_TUNING.md",
+      "source_rel": "DSG-Net-copy/docs/DSG_TUNING.md",
+      "action": "copied_byte_identical",
+      "source_sha256": "2f4f9cbae72b5fe4372206c5c858dfe343df12d914689957f07fa659738e760a",
+      "staged_sha256": "2f4f9cbae72b5fe4372206c5c858dfe343df12d914689957f07fa659738e760a"
+    },
+    {
+      "dest": "code/DSG-Net-copy/docs/DSG_TUNING_ROUND2.md",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/docs/DSG_TUNING_ROUND2.md",
+      "source_rel": "DSG-Net-copy/docs/DSG_TUNING_ROUND2.md",
+      "action": "copied_byte_identical",
+      "source_sha256": "c240cc9666f59de34f806a3dfcbf716792e22b00733f2b99d7e9a0cc114012f4",
+      "staged_sha256": "c240cc9666f59de34f806a3dfcbf716792e22b00733f2b99d7e9a0cc114012f4"
+    },
+    {
+      "dest": "code/DSG-Net-copy/docs/DSG_TUNING_ROUND2_SELECTION.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/docs/DSG_TUNING_ROUND2_SELECTION.json",
+      "source_rel": "DSG-Net-copy/docs/DSG_TUNING_ROUND2_SELECTION.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "123e4987056c6d55465205a86b0c66b79b5d5b80f1ff5c54490751538f2feb92",
+      "staged_sha256": "123e4987056c6d55465205a86b0c66b79b5d5b80f1ff5c54490751538f2feb92"
+    },
+    {
+      "dest": "code/DSG-Net-copy/docs/DSG_TUNING_ROUND2_SELECTION.md",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/docs/DSG_TUNING_ROUND2_SELECTION.md",
+      "source_rel": "DSG-Net-copy/docs/DSG_TUNING_ROUND2_SELECTION.md",
+      "action": "copied_byte_identical",
+      "source_sha256": "4ee38e0b8ba82919815ab2133c1e9ae0f60e5531f601d11ed96e79df1e7c4478",
+      "staged_sha256": "4ee38e0b8ba82919815ab2133c1e9ae0f60e5531f601d11ed96e79df1e7c4478"
+    },
+    {
+      "dest": "code/DSG-Net-copy/docs/DSG_TUNING_ROUND3.md",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/docs/DSG_TUNING_ROUND3.md",
+      "source_rel": "DSG-Net-copy/docs/DSG_TUNING_ROUND3.md",
+      "action": "copied_byte_identical",
+      "source_sha256": "caec7fec61a9dd16d5c16d61d887f8ed4a51554ccbde202f0ab32f0662298420",
+      "staged_sha256": "caec7fec61a9dd16d5c16d61d887f8ed4a51554ccbde202f0ab32f0662298420"
+    },
+    {
+      "dest": "code/DSG-Net-copy/docs/DSG_TUNING_ROUND3_SELECTION.md",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/docs/DSG_TUNING_ROUND3_SELECTION.md",
+      "source_rel": "DSG-Net-copy/docs/DSG_TUNING_ROUND3_SELECTION.md",
+      "action": "copied_byte_identical",
+      "source_sha256": "edfe53db379a67c6b0ed810c403a3406bf569f81eb54e7c8be241a832a476868",
+      "staged_sha256": "edfe53db379a67c6b0ed810c403a3406bf569f81eb54e7c8be241a832a476868"
+    },
+    {
+      "dest": "code/DSG-Net-copy/docs/DSG_TUNING_ROUND4.md",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/docs/DSG_TUNING_ROUND4.md",
+      "source_rel": "DSG-Net-copy/docs/DSG_TUNING_ROUND4.md",
+      "action": "copied_byte_identical",
+      "source_sha256": "d9b96efa95aa56a8088e44ff262b32f9abe330ca4f8b41137951c9b12a35573b",
+      "staged_sha256": "d9b96efa95aa56a8088e44ff262b32f9abe330ca4f8b41137951c9b12a35573b"
+    },
+    {
+      "dest": "code/DSG-Net-copy/docs/DSG_TUNING_ROUND4_SELECTION.md",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/docs/DSG_TUNING_ROUND4_SELECTION.md",
+      "source_rel": "DSG-Net-copy/docs/DSG_TUNING_ROUND4_SELECTION.md",
+      "action": "copied_byte_identical",
+      "source_sha256": "8ae963935864f681d4f40d80a2637004c924a86b071a5cd7f51ec9698a34bdc5",
+      "staged_sha256": "8ae963935864f681d4f40d80a2637004c924a86b071a5cd7f51ec9698a34bdc5"
+    },
+    {
+      "dest": "code/DSG-Net-copy/docs/DSG_TUNING_SELECTION.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/docs/DSG_TUNING_SELECTION.json",
+      "source_rel": "DSG-Net-copy/docs/DSG_TUNING_SELECTION.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "98b15e7c2790fc339f67450e669f6e3f8a963a08796355f8c0f2a64758b247bd",
+      "staged_sha256": "98b15e7c2790fc339f67450e669f6e3f8a963a08796355f8c0f2a64758b247bd"
+    },
+    {
+      "dest": "code/DSG-Net-copy/docs/DSG_TUNING_SELECTION.md",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/docs/DSG_TUNING_SELECTION.md",
+      "source_rel": "DSG-Net-copy/docs/DSG_TUNING_SELECTION.md",
+      "action": "copied_byte_identical",
+      "source_sha256": "57d094fd7b656d4b861fe9c4a1444e3a67de8983b3b7df928aaafec9779f5b33",
+      "staged_sha256": "57d094fd7b656d4b861fe9c4a1444e3a67de8983b3b7df928aaafec9779f5b33"
+    },
+    {
+      "dest": "code/DSG-Net-copy/docs/SELECTED_MODEL.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/docs/SELECTED_MODEL.json",
+      "source_rel": "DSG-Net-copy/docs/SELECTED_MODEL.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "948fffac53bb4f138f3f0b92d65a7e752cc3afd123ed590be58969387071949d",
+      "staged_sha256": "948fffac53bb4f138f3f0b92d65a7e752cc3afd123ed590be58969387071949d"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_batch_ema.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_batch_ema.py",
+      "source_rel": "DSG-Net-copy/dsg_batch_ema.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "d34dd9206107b6355279c1a21c1885ac924429c88145ab030a1332658a3af73e",
+      "staged_sha256": "d34dd9206107b6355279c1a21c1885ac924429c88145ab030a1332658a3af73e"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_distillation.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_distillation.py",
+      "source_rel": "DSG-Net-copy/dsg_distillation.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "14ebd2524c1fa25960b3baedb7291b45158d01e77b5f324305aeaed8a30b1b45",
+      "staged_sha256": "14ebd2524c1fa25960b3baedb7291b45158d01e77b5f324305aeaed8a30b1b45"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round2_adaptive_gallery.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round2_adaptive_gallery.py",
+      "source_rel": "DSG-Net-copy/dsg_round2_adaptive_gallery.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "77b3405ac3f4eb1976c157fd9098ef62ed68fd0939c90c1e79a8e949507472e1",
+      "staged_sha256": "77b3405ac3f4eb1976c157fd9098ef62ed68fd0939c90c1e79a8e949507472e1"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round2_bilinear_memory.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round2_bilinear_memory.py",
+      "source_rel": "DSG-Net-copy/dsg_round2_bilinear_memory.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "7e040bc7eed4bcc1889d714801bbcc8765997f022f7bb9baa785a4e524cd7100",
+      "staged_sha256": "7e040bc7eed4bcc1889d714801bbcc8765997f022f7bb9baa785a4e524cd7100"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round2_calibration.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round2_calibration.py",
+      "source_rel": "DSG-Net-copy/dsg_round2_calibration.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "0ad4334354b272a7f6323cd4cd0ea105e2e1c3374996ab55c95b0b617576ca50",
+      "staged_sha256": "0ad4334354b272a7f6323cd4cd0ea105e2e1c3374996ab55c95b0b617576ca50"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round2_cascade_memory.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round2_cascade_memory.py",
+      "source_rel": "DSG-Net-copy/dsg_round2_cascade_memory.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "1d0d9eb92cc60cd05dcf785114dd274c2efb17bae88e7b37d79712e98f07fd8e",
+      "staged_sha256": "1d0d9eb92cc60cd05dcf785114dd274c2efb17bae88e7b37d79712e98f07fd8e"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round2_cle_teacher.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round2_cle_teacher.py",
+      "source_rel": "DSG-Net-copy/dsg_round2_cle_teacher.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "09271e980584cf2714ba15fc18e722d86cba7aaeb4d9511732188944ddf7993e",
+      "staged_sha256": "09271e980584cf2714ba15fc18e722d86cba7aaeb4d9511732188944ddf7993e"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round2_consensus.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round2_consensus.py",
+      "source_rel": "DSG-Net-copy/dsg_round2_consensus.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "fdf8009dfdbe7025557069ead62c9292387d63dd003b0f31221cb338d46a426f",
+      "staged_sha256": "fdf8009dfdbe7025557069ead62c9292387d63dd003b0f31221cb338d46a426f"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round2_consistency.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round2_consistency.py",
+      "source_rel": "DSG-Net-copy/dsg_round2_consistency.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "1f4db57e326e019aeb3125a438ace4be4876f35860c308f43ae47f2efab46ea9",
+      "staged_sha256": "1f4db57e326e019aeb3125a438ace4be4876f35860c308f43ae47f2efab46ea9"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round2_difficulty.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round2_difficulty.py",
+      "source_rel": "DSG-Net-copy/dsg_round2_difficulty.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "9aa96689c8c0801f8b4dd73304106bb7523d97955ba0f3a8ae00ac2571e1ecaf",
+      "staged_sha256": "9aa96689c8c0801f8b4dd73304106bb7523d97955ba0f3a8ae00ac2571e1ecaf"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round2_endpoints.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round2_endpoints.py",
+      "source_rel": "DSG-Net-copy/dsg_round2_endpoints.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "73803af54c1f7e280a3e01a74e07b18ddfd94eb41cf590c3b64e69779cb9cf2d",
+      "staged_sha256": "73803af54c1f7e280a3e01a74e07b18ddfd94eb41cf590c3b64e69779cb9cf2d"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round2_ensemble.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round2_ensemble.py",
+      "source_rel": "DSG-Net-copy/dsg_round2_ensemble.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "acbe99c3dd356e9e6d44a71ac3f78662de0d65bb50d87fb53e165c4c1952bf75",
+      "staged_sha256": "acbe99c3dd356e9e6d44a71ac3f78662de0d65bb50d87fb53e165c4c1952bf75"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round2_feature_memory.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round2_feature_memory.py",
+      "source_rel": "DSG-Net-copy/dsg_round2_feature_memory.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "de4e80d0589cb9e6a6a648225da130ff9b35750fde2f8d6d2b024d2621622357",
+      "staged_sha256": "de4e80d0589cb9e6a6a648225da130ff9b35750fde2f8d6d2b024d2621622357"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round2_fusion.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round2_fusion.py",
+      "source_rel": "DSG-Net-copy/dsg_round2_fusion.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "f6fb65dd402edf9b6a835f710a837e4f5db0746609ec25908f39c1eb78d3157f",
+      "staged_sha256": "f6fb65dd402edf9b6a835f710a837e4f5db0746609ec25908f39c1eb78d3157f"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round2_hybrid.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round2_hybrid.py",
+      "source_rel": "DSG-Net-copy/dsg_round2_hybrid.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "cfd8b6bf62365952bc86d79862cf8e884420857dd5226ab60f72e3f266dd980c",
+      "staged_sha256": "cfd8b6bf62365952bc86d79862cf8e884420857dd5226ab60f72e3f266dd980c"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round2_joint_routing.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round2_joint_routing.py",
+      "source_rel": "DSG-Net-copy/dsg_round2_joint_routing.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "57f8b298388c3cb4ce3d44a51d8669b590f602bc8994ae1185429dc21d13fc1c",
+      "staged_sha256": "57f8b298388c3cb4ce3d44a51d8669b590f602bc8994ae1185429dc21d13fc1c"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round2_layers.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round2_layers.py",
+      "source_rel": "DSG-Net-copy/dsg_round2_layers.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "2ca6dc546f7b0a5f750b3a0cbbfe12bbe9c2cbf18b1fd8449e427b8506e45d5b",
+      "staged_sha256": "2ca6dc546f7b0a5f750b3a0cbbfe12bbe9c2cbf18b1fd8449e427b8506e45d5b"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round2_local_discriminant.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round2_local_discriminant.py",
+      "source_rel": "DSG-Net-copy/dsg_round2_local_discriminant.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "4bc4c448533570894484823cea07373649c3dbfa584f35362431fa8eb4a2ceb0",
+      "staged_sha256": "4bc4c448533570894484823cea07373649c3dbfa584f35362431fa8eb4a2ceb0"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round2_local_memory.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round2_local_memory.py",
+      "source_rel": "DSG-Net-copy/dsg_round2_local_memory.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "43a33c6a19b2da8008bbccdbc08216610bd575b8f1255db5ed6890cd6ae42874",
+      "staged_sha256": "43a33c6a19b2da8008bbccdbc08216610bd575b8f1255db5ed6890cd6ae42874"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round2_memory.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round2_memory.py",
+      "source_rel": "DSG-Net-copy/dsg_round2_memory.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "3a16e89c06b54863955e255e6373b3960320b933e031e1f953392fe6f0586a77",
+      "staged_sha256": "3a16e89c06b54863955e255e6373b3960320b933e031e1f953392fe6f0586a77"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round2_memory_gate.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round2_memory_gate.py",
+      "source_rel": "DSG-Net-copy/dsg_round2_memory_gate.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "d30dbe339a3ad0ef45a6c320ece5b8a8eeaa5c0116e27e714bae8ae8c60f9adb",
+      "staged_sha256": "d30dbe339a3ad0ef45a6c320ece5b8a8eeaa5c0116e27e714bae8ae8c60f9adb"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round2_memory_teacher.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round2_memory_teacher.py",
+      "source_rel": "DSG-Net-copy/dsg_round2_memory_teacher.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "539f7f6cdc243f0dec86f5bd6612bf17e2aff394f8ef5a8e2bd316a748060655",
+      "staged_sha256": "539f7f6cdc243f0dec86f5bd6612bf17e2aff394f8ef5a8e2bd316a748060655"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round2_metric.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round2_metric.py",
+      "source_rel": "DSG-Net-copy/dsg_round2_metric.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "fedcf8d864406d4fa2346db559444bd8104b0217158193cbb3fd9bd9857cc7ac",
+      "staged_sha256": "fedcf8d864406d4fa2346db559444bd8104b0217158193cbb3fd9bd9857cc7ac"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round2_multiview_memory.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round2_multiview_memory.py",
+      "source_rel": "DSG-Net-copy/dsg_round2_multiview_memory.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "ab1a9673c95cf8aaa66bc381ed71232e244062eeacc1d2e93b63e9f53dd43c9b",
+      "staged_sha256": "ab1a9673c95cf8aaa66bc381ed71232e244062eeacc1d2e93b63e9f53dd43c9b"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round2_pooling.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round2_pooling.py",
+      "source_rel": "DSG-Net-copy/dsg_round2_pooling.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "78035111865bcc60a1d5088622f796339e24b4fe51a8b3ace5aceecf991ef925",
+      "staged_sha256": "78035111865bcc60a1d5088622f796339e24b4fe51a8b3ace5aceecf991ef925"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round2_probe.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round2_probe.py",
+      "source_rel": "DSG-Net-copy/dsg_round2_probe.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "2dfdc4b61031ff1f3484b0c23a68669ede54187a91e95c332faa5741ad27ade9",
+      "staged_sha256": "2dfdc4b61031ff1f3484b0c23a68669ede54187a91e95c332faa5741ad27ade9"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round2_prototypes.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round2_prototypes.py",
+      "source_rel": "DSG-Net-copy/dsg_round2_prototypes.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "807c31f98071473a2ce147969a1a1c7e4e337d95fd07eb9fc62750f4b475cfcc",
+      "staged_sha256": "807c31f98071473a2ce147969a1a1c7e4e337d95fd07eb9fc62750f4b475cfcc"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round2_resolution.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round2_resolution.py",
+      "source_rel": "DSG-Net-copy/dsg_round2_resolution.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "1a9f1875f9939ab8dbbf9b76c58f4a8821fc01d4dbc3171edf754ec113ac4cc8",
+      "staged_sha256": "1a9f1875f9939ab8dbbf9b76c58f4a8821fc01d4dbc3171edf754ec113ac4cc8"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round2_shrinkage.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round2_shrinkage.py",
+      "source_rel": "DSG-Net-copy/dsg_round2_shrinkage.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "76427ee6e780f3dade630751cdbbb75ab4992f4e9d52b2bd55ddd2d00cda1546",
+      "staged_sha256": "76427ee6e780f3dade630751cdbbb75ab4992f4e9d52b2bd55ddd2d00cda1546"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round2_stack.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round2_stack.py",
+      "source_rel": "DSG-Net-copy/dsg_round2_stack.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "5755d375b96497080daf2dccc58c64743a5609d246568903a0c046707e65ad28",
+      "staged_sha256": "5755d375b96497080daf2dccc58c64743a5609d246568903a0c046707e65ad28"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round2_teacher_diagnostic.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round2_teacher_diagnostic.py",
+      "source_rel": "DSG-Net-copy/dsg_round2_teacher_diagnostic.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "e1495b54361c72f51db84770cd8a6a66f4dc4b2da884a5edd7320245c9797e6e",
+      "staged_sha256": "e1495b54361c72f51db84770cd8a6a66f4dc4b2da884a5edd7320245c9797e6e"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round2_texture.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round2_texture.py",
+      "source_rel": "DSG-Net-copy/dsg_round2_texture.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "7497dadaac53650ad6ceff4ecf3d09f369f264653120bda8a5811fbabc36cd28",
+      "staged_sha256": "7497dadaac53650ad6ceff4ecf3d09f369f264653120bda8a5811fbabc36cd28"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round2_tiles.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round2_tiles.py",
+      "source_rel": "DSG-Net-copy/dsg_round2_tiles.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "543e6d39ebe16ca7b9ff45982144d306cba41b5711d5b3a0a29af4831c157034",
+      "staged_sha256": "543e6d39ebe16ca7b9ff45982144d306cba41b5711d5b3a0a29af4831c157034"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round2_transfer.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round2_transfer.py",
+      "source_rel": "DSG-Net-copy/dsg_round2_transfer.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "a1a507a2ea5b7a9277216c267d91e0524a7378e4e4297d4069f1be1247a2de8f",
+      "staged_sha256": "a1a507a2ea5b7a9277216c267d91e0524a7378e4e4297d4069f1be1247a2de8f"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round2_view_retrieval.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round2_view_retrieval.py",
+      "source_rel": "DSG-Net-copy/dsg_round2_view_retrieval.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "a7e8322e8cefc9959e043b1f067946203616eaab913faf426a72703cec71e0eb",
+      "staged_sha256": "a7e8322e8cefc9959e043b1f067946203616eaab913faf426a72703cec71e0eb"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round2_views.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round2_views.py",
+      "source_rel": "DSG-Net-copy/dsg_round2_views.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "b45e5fc1d931f393e566680a942b47f11a187872e42eb5e6e7fcd47f75a435bc",
+      "staged_sha256": "b45e5fc1d931f393e566680a942b47f11a187872e42eb5e6e7fcd47f75a435bc"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round3_coarse.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round3_coarse.py",
+      "source_rel": "DSG-Net-copy/dsg_round3_coarse.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "62e91ca9900b2465fdb93e840c2749fda1ff67af972b3ddc696cdab1ad5c874b",
+      "staged_sha256": "62e91ca9900b2465fdb93e840c2749fda1ff67af972b3ddc696cdab1ad5c874b"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round3_companion.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round3_companion.py",
+      "source_rel": "DSG-Net-copy/dsg_round3_companion.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "6afa841fe30c7ef55a8b0fe291df60704e494cb205bdf8189c59a53cc43ac2d2",
+      "staged_sha256": "6afa841fe30c7ef55a8b0fe291df60704e494cb205bdf8189c59a53cc43ac2d2"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round3_field.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round3_field.py",
+      "source_rel": "DSG-Net-copy/dsg_round3_field.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "ab338484d033b2f4ced4c11174b2cd5b4e3213a53f456d30b65712e4edd2a682",
+      "staged_sha256": "ab338484d033b2f4ced4c11174b2cd5b4e3213a53f456d30b65712e4edd2a682"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round3_gallery_diversity.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round3_gallery_diversity.py",
+      "source_rel": "DSG-Net-copy/dsg_round3_gallery_diversity.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "64ffc1a9a3e4d14146e9ee2e05ecfb39df9dd1a05360255abcfd415557071f2e",
+      "staged_sha256": "64ffc1a9a3e4d14146e9ee2e05ecfb39df9dd1a05360255abcfd415557071f2e"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round3_graph.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round3_graph.py",
+      "source_rel": "DSG-Net-copy/dsg_round3_graph.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "476c1c152ecdcab745c266fad4e9d1f045febd11a8a316173fc98693752c1759",
+      "staged_sha256": "476c1c152ecdcab745c266fad4e9d1f045febd11a8a316173fc98693752c1759"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round3_jobs.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round3_jobs.py",
+      "source_rel": "DSG-Net-copy/dsg_round3_jobs.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "387e58af4137a95db726afec3a1539e2c36a1ac9be9ea371c225de2c2d0c5ffa",
+      "staged_sha256": "387e58af4137a95db726afec3a1539e2c36a1ac9be9ea371c225de2c2d0c5ffa"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round3_local_metric.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round3_local_metric.py",
+      "source_rel": "DSG-Net-copy/dsg_round3_local_metric.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "42c24151f4e75878eabb1c1f13331db1bc8ace6be7ca08e2d8a652e566fad06b",
+      "staged_sha256": "42c24151f4e75878eabb1c1f13331db1bc8ace6be7ca08e2d8a652e566fad06b"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round3_operating_point.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round3_operating_point.py",
+      "source_rel": "DSG-Net-copy/dsg_round3_operating_point.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "22ba547dc3ce1c6eac3dee5de04a63c615b84fad25754a33e4b2c598946d24f2",
+      "staged_sha256": "22ba547dc3ce1c6eac3dee5de04a63c615b84fad25754a33e4b2c598946d24f2"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round3_orthogonal.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round3_orthogonal.py",
+      "source_rel": "DSG-Net-copy/dsg_round3_orthogonal.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "a9d850da5eaf2cae4fce8bcf9e58c405afef641a5ec7133aa4edb3c91572354c",
+      "staged_sha256": "a9d850da5eaf2cae4fce8bcf9e58c405afef641a5ec7133aa4edb3c91572354c"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round3_patch_transport.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round3_patch_transport.py",
+      "source_rel": "DSG-Net-copy/dsg_round3_patch_transport.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "01cd77af5a608e8ea45453249dbc4465df9e0d47104b34e61e7971c5135b73cb",
+      "staged_sha256": "01cd77af5a608e8ea45453249dbc4465df9e0d47104b34e61e7971c5135b73cb"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round3_recall_gate.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round3_recall_gate.py",
+      "source_rel": "DSG-Net-copy/dsg_round3_recall_gate.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "93ead99ca92f3096972e4d12c7b1347fc88724aa0d5fcec28d8b67ceceef21a7",
+      "staged_sha256": "93ead99ca92f3096972e4d12c7b1347fc88724aa0d5fcec28d8b67ceceef21a7"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round4_augmentation.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round4_augmentation.py",
+      "source_rel": "DSG-Net-copy/dsg_round4_augmentation.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "ef418bb84d65dc5aa393464ca158f63c409b197022f4a4c81fdd8a8996455291",
+      "staged_sha256": "ef418bb84d65dc5aa393464ca158f63c409b197022f4a4c81fdd8a8996455291"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round4_choose_interpolation.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round4_choose_interpolation.py",
+      "source_rel": "DSG-Net-copy/dsg_round4_choose_interpolation.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "41822abab0c72f3183ee607385400dbd80192cc3dd8c0d5a1f749c23581eb154",
+      "staged_sha256": "41822abab0c72f3183ee607385400dbd80192cc3dd8c0d5a1f749c23581eb154"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round4_equivariance.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round4_equivariance.py",
+      "source_rel": "DSG-Net-copy/dsg_round4_equivariance.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "ed9b5f834f05a31fe5e46f01d356dd15c49f9766d27522060328f0c5dd775b30",
+      "staged_sha256": "ed9b5f834f05a31fe5e46f01d356dd15c49f9766d27522060328f0c5dd775b30"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round4_extended_gallery.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round4_extended_gallery.py",
+      "source_rel": "DSG-Net-copy/dsg_round4_extended_gallery.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "0ee16fa00056fa17e66d94a2c3db5a3d21f5abf796d0a635946d7791a8dd3d9c",
+      "staged_sha256": "0ee16fa00056fa17e66d94a2c3db5a3d21f5abf796d0a635946d7791a8dd3d9c"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round4_final_calibration.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round4_final_calibration.py",
+      "source_rel": "DSG-Net-copy/dsg_round4_final_calibration.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "e87b28d48c3e3b82f79b4e48f57f00e1dd98b839ab92f3385efaf3e36488ac42",
+      "staged_sha256": "e87b28d48c3e3b82f79b4e48f57f00e1dd98b839ab92f3385efaf3e36488ac42"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round4_gain.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round4_gain.py",
+      "source_rel": "DSG-Net-copy/dsg_round4_gain.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "d1132a6fedd993b16f266df3e8b924746652c6139874907f556ef5e1fdd0caa8",
+      "staged_sha256": "d1132a6fedd993b16f266df3e8b924746652c6139874907f556ef5e1fdd0caa8"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round4_historical.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round4_historical.py",
+      "source_rel": "DSG-Net-copy/dsg_round4_historical.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "6eb6c450c404254f6c7b86760d6c815b6fc970847d42c00b879fceb8aeb6cb59",
+      "staged_sha256": "6eb6c450c404254f6c7b86760d6c815b6fc970847d42c00b879fceb8aeb6cb59"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round4_mixup_head.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round4_mixup_head.py",
+      "source_rel": "DSG-Net-copy/dsg_round4_mixup_head.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "f9f9d355e86d9e0c9c33fc4637e50b839487bab18c8e55ef8303d7f85774bf44",
+      "staged_sha256": "f9f9d355e86d9e0c9c33fc4637e50b839487bab18c8e55ef8303d7f85774bf44"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round4_normal_evidence.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round4_normal_evidence.py",
+      "source_rel": "DSG-Net-copy/dsg_round4_normal_evidence.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "a87aaaa95b34a33c365d15940aa80aa78ce677591350e280e03797e58fd5b7ce",
+      "staged_sha256": "a87aaaa95b34a33c365d15940aa80aa78ce677591350e280e03797e58fd5b7ce"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round4_onepass_memory.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round4_onepass_memory.py",
+      "source_rel": "DSG-Net-copy/dsg_round4_onepass_memory.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "dda0e2d4d8ae652ed46f92aa576a6f8241e63b4ebe2c08436a475aea51a0722b",
+      "staged_sha256": "dda0e2d4d8ae652ed46f92aa576a6f8241e63b4ebe2c08436a475aea51a0722b"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round4_orient_audit.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round4_orient_audit.py",
+      "source_rel": "DSG-Net-copy/dsg_round4_orient_audit.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "c176a6a37ca084e8776a2d90bd2f8fc16f1040efc112b0010d0017c854d5ff9a",
+      "staged_sha256": "c176a6a37ca084e8776a2d90bd2f8fc16f1040efc112b0010d0017c854d5ff9a"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round4_paired_policy.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round4_paired_policy.py",
+      "source_rel": "DSG-Net-copy/dsg_round4_paired_policy.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "3e2f9b1dfe1ea380b2446e5d04d5a44b5153ce942c7026c93871e48a4bb25237",
+      "staged_sha256": "3e2f9b1dfe1ea380b2446e5d04d5a44b5153ce942c7026c93871e48a4bb25237"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round4_pooled_views.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round4_pooled_views.py",
+      "source_rel": "DSG-Net-copy/dsg_round4_pooled_views.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "7d5fe21a01af582812d78fbafdcc054a3edfa40f7725023502dd6e4edc874bb5",
+      "staged_sha256": "7d5fe21a01af582812d78fbafdcc054a3edfa40f7725023502dd6e4edc874bb5"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round4_scale_consensus.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round4_scale_consensus.py",
+      "source_rel": "DSG-Net-copy/dsg_round4_scale_consensus.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "976fd7cfc638f23599b72293ff5699b9e033d7ad4e021da9ea678ba007ba67fe",
+      "staged_sha256": "976fd7cfc638f23599b72293ff5699b9e033d7ad4e021da9ea678ba007ba67fe"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round4_teacher.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round4_teacher.py",
+      "source_rel": "DSG-Net-copy/dsg_round4_teacher.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "f6f65beff8d7ec9d6a8b88e31b623ad4e143b013b8ba80a507f1b0e24efae988",
+      "staged_sha256": "f6f65beff8d7ec9d6a8b88e31b623ad4e143b013b8ba80a507f1b0e24efae988"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round4_trust_limits.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round4_trust_limits.py",
+      "source_rel": "DSG-Net-copy/dsg_round4_trust_limits.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "0c554acc4e15086eaa0eac88af5a8f00b606dc0b282a7ee4cb5f71f012312acc",
+      "staged_sha256": "0c554acc4e15086eaa0eac88af5a8f00b606dc0b282a7ee4cb5f71f012312acc"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round4_turn_attention.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round4_turn_attention.py",
+      "source_rel": "DSG-Net-copy/dsg_round4_turn_attention.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "a2cd3b5b8393a676a272b061cbf9a54d1273fdb8c284168869268a39c8b63644",
+      "staged_sha256": "a2cd3b5b8393a676a272b061cbf9a54d1273fdb8c284168869268a39c8b63644"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round4_turn_cascade.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round4_turn_cascade.py",
+      "source_rel": "DSG-Net-copy/dsg_round4_turn_cascade.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "8da343e0cbbcc7d37efb47d15106345becaf5a5b1e5bd224d17c0e28de1dc571",
+      "staged_sha256": "8da343e0cbbcc7d37efb47d15106345becaf5a5b1e5bd224d17c0e28de1dc571"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round4_turn_companion.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round4_turn_companion.py",
+      "source_rel": "DSG-Net-copy/dsg_round4_turn_companion.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "8431d4e208b6f370eb5ed59c793ffe95a7d5745309c8f7179ed6ce7359c17540",
+      "staged_sha256": "8431d4e208b6f370eb5ed59c793ffe95a7d5745309c8f7179ed6ce7359c17540"
+    },
+    {
+      "dest": "code/DSG-Net-copy/dsg_round4_weight_blend.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/dsg_round4_weight_blend.py",
+      "source_rel": "DSG-Net-copy/dsg_round4_weight_blend.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "e8b36dcbd176466504fb5a450af4e99ac1ae47b18e6e2b6d763e9acd540c448b",
+      "staged_sha256": "e8b36dcbd176466504fb5a450af4e99ac1ae47b18e6e2b6d763e9acd540c448b"
+    },
+    {
+      "dest": "code/DSG-Net-copy/evaluate.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/evaluate.py",
+      "source_rel": "DSG-Net-copy/evaluate.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "50bc2bd0e04bc62188e68803421b5779e05e7e44da16a078ecafd23a67f486a7",
+      "staged_sha256": "50bc2bd0e04bc62188e68803421b5779e05e7e44da16a078ecafd23a67f486a7"
+    },
+    {
+      "dest": "code/DSG-Net-copy/fit_dsg_views.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/fit_dsg_views.py",
+      "source_rel": "DSG-Net-copy/fit_dsg_views.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "f050c964696b6fef0e6e83ddd3bc982344b0e77a3c549debc22bce9a0cccb2b0",
+      "staged_sha256": "f050c964696b6fef0e6e83ddd3bc982344b0e77a3c549debc22bce9a0cccb2b0"
+    },
+    {
+      "dest": "code/DSG-Net-copy/model.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/model.py",
+      "source_rel": "DSG-Net-copy/model.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "8006845bb26bc1ca817802531aec1dc6e8e85b237cd2f505063afd1b005a4b18",
+      "staged_sha256": "8006845bb26bc1ca817802531aec1dc6e8e85b237cd2f505063afd1b005a4b18"
+    },
+    {
+      "dest": "code/DSG-Net-copy/models/Convnext.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/models/Convnext.py",
+      "source_rel": "DSG-Net-copy/models/Convnext.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "9a401bb0f4081d5a0ef4e1431dfd72c30c6882455218df86697223a218acff1a",
+      "staged_sha256": "9a401bb0f4081d5a0ef4e1431dfd72c30c6882455218df86697223a218acff1a"
+    },
+    {
+      "dest": "code/DSG-Net-copy/models/dsg_round2.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/models/dsg_round2.py",
+      "source_rel": "DSG-Net-copy/models/dsg_round2.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "f34255ceb67637be482f17bc414645cb64e81e65c1e6deeaac1d978c1308e9fb",
+      "staged_sha256": "f34255ceb67637be482f17bc414645cb64e81e65c1e6deeaac1d978c1308e9fb"
+    },
+    {
+      "dest": "code/DSG-Net-copy/models/dsg_round3.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/models/dsg_round3.py",
+      "source_rel": "DSG-Net-copy/models/dsg_round3.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "84e5831ad2a7b6668364caa178b7e9cb5a0aadc7968182e207decf469c26ff4d",
+      "staged_sha256": "84e5831ad2a7b6668364caa178b7e9cb5a0aadc7968182e207decf469c26ff4d"
+    },
+    {
+      "dest": "code/DSG-Net-copy/models/dsg_round3_mil.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/models/dsg_round3_mil.py",
+      "source_rel": "DSG-Net-copy/models/dsg_round3_mil.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "d422db5475e481fbbd7889e75a9e2e15db9fd8ef4fe2cf761a1dec9b44fe1e32",
+      "staged_sha256": "d422db5475e481fbbd7889e75a9e2e15db9fd8ef4fe2cf761a1dec9b44fe1e32"
+    },
+    {
+      "dest": "code/DSG-Net-copy/models/dsg_round3_spectral.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/models/dsg_round3_spectral.py",
+      "source_rel": "DSG-Net-copy/models/dsg_round3_spectral.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "10693dc00e9b27f8621cabf304288ed2213a0051c51c726e9646017752fb55ec",
+      "staged_sha256": "10693dc00e9b27f8621cabf304288ed2213a0051c51c726e9646017752fb55ec"
+    },
+    {
+      "dest": "code/DSG-Net-copy/models/dsg_round3_style.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/models/dsg_round3_style.py",
+      "source_rel": "DSG-Net-copy/models/dsg_round3_style.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "4a6ebe5aac1ba9c55b5ec2cc4dcdcaf75f5a4ce0559eb3f9bd6dc818b2d8910a",
+      "staged_sha256": "4a6ebe5aac1ba9c55b5ec2cc4dcdcaf75f5a4ce0559eb3f9bd6dc818b2d8910a"
+    },
+    {
+      "dest": "code/DSG-Net-copy/models/dsg_round4.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/models/dsg_round4.py",
+      "source_rel": "DSG-Net-copy/models/dsg_round4.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "bc3b991ae56c539e466679748ea24ef74c2aa1a9ac27c3ac7852f02117e31a3e",
+      "staged_sha256": "bc3b991ae56c539e466679748ea24ef74c2aa1a9ac27c3ac7852f02117e31a3e"
+    },
+    {
+      "dest": "code/DSG-Net-copy/models/dsg_tuning.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/models/dsg_tuning.py",
+      "source_rel": "DSG-Net-copy/models/dsg_tuning.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "0f4c610028fd3a61ebf57193a9a40a6690465d2f09746c037f4182aedbf72525",
+      "staged_sha256": "0f4c610028fd3a61ebf57193a9a40a6690465d2f09746c037f4182aedbf72525"
+    },
+    {
+      "dest": "code/DSG-Net-copy/models/dsg_warm.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/models/dsg_warm.py",
+      "source_rel": "DSG-Net-copy/models/dsg_warm.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "b7ab5014b27304d1cb5281a6eeeb94ca09b5d02153cd842c236b64b98402bf31",
+      "staged_sha256": "b7ab5014b27304d1cb5281a6eeeb94ca09b5d02153cd842c236b64b98402bf31"
+    },
+    {
+      "dest": "code/DSG-Net-copy/models/optimize/__init__.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/models/optimize/__init__.py",
+      "source_rel": "DSG-Net-copy/models/optimize/__init__.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "staged_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "dest": "code/DSG-Net-copy/models/optimize/convnext_cle_dsg.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/models/optimize/convnext_cle_dsg.py",
+      "source_rel": "DSG-Net-copy/models/optimize/convnext_cle_dsg.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "517d11e8467641a507407b073e548f69b8b245de5b18087c1abb11347709cfde",
+      "staged_sha256": "517d11e8467641a507407b073e548f69b8b245de5b18087c1abb11347709cfde"
+    },
+    {
+      "dest": "code/DSG-Net-copy/my_dataset.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/my_dataset.py",
+      "source_rel": "DSG-Net-copy/my_dataset.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "ba08724a8fd421379089f617e79d60dca8d45b9f3fef3f1fdbb18c163de61618",
+      "staged_sha256": "ba08724a8fd421379089f617e79d60dca8d45b9f3fef3f1fdbb18c163de61618"
+    },
+    {
+      "dest": "code/DSG-Net-copy/paired_dsg_bootstrap.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/paired_dsg_bootstrap.py",
+      "source_rel": "DSG-Net-copy/paired_dsg_bootstrap.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "57f8305ec75e812ecc0f954774c8fcc13550d88f2036a990c8062db96b217fc1",
+      "staged_sha256": "57f8305ec75e812ecc0f954774c8fcc13550d88f2036a990c8062db96b217fc1"
+    },
+    {
+      "dest": "code/DSG-Net-copy/README.md",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/README.md",
+      "source_rel": "DSG-Net-copy/README.md",
+      "action": "copied_byte_identical",
+      "source_sha256": "fd792513f5785eeb7446ec1fb8dab13200a064558764957896f30e237b680258",
+      "staged_sha256": "fd792513f5785eeb7446ec1fb8dab13200a064558764957896f30e237b680258"
+    },
+    {
+      "dest": "code/DSG-Net-copy/recover_dsg_round4_variant.sh",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/recover_dsg_round4_variant.sh",
+      "source_rel": "DSG-Net-copy/recover_dsg_round4_variant.sh",
+      "action": "copied_byte_identical",
+      "source_sha256": "84c8d94098b92ffc831c04f73cddeb7af673b7ab2f7324c8b7f97afae9a693ec",
+      "staged_sha256": "84c8d94098b92ffc831c04f73cddeb7af673b7ab2f7324c8b7f97afae9a693ec"
+    },
+    {
+      "dest": "code/DSG-Net-copy/requirements.txt",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/requirements.txt",
+      "source_rel": "DSG-Net-copy/requirements.txt",
+      "action": "copied_byte_identical",
+      "source_sha256": "b36f2f2486ae678c3f0c57166517120468d911b5f254e2701246763df336939f",
+      "staged_sha256": "b36f2f2486ae678c3f0c57166517120468d911b5f254e2701246763df336939f"
+    },
+    {
+      "dest": "code/DSG-Net-copy/resume_dsg_round2_batch.sh",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/resume_dsg_round2_batch.sh",
+      "source_rel": "DSG-Net-copy/resume_dsg_round2_batch.sh",
+      "action": "copied_byte_identical",
+      "source_sha256": "ff65dcca2a08ba430d52b62a645d923c3cafd93ce4fd7a1deaca1e070435c39c",
+      "staged_sha256": "ff65dcca2a08ba430d52b62a645d923c3cafd93ce4fd7a1deaca1e070435c39c"
+    },
+    {
+      "dest": "code/DSG-Net-copy/run_dsg_batch.sh",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/run_dsg_batch.sh",
+      "source_rel": "DSG-Net-copy/run_dsg_batch.sh",
+      "action": "copied_byte_identical",
+      "source_sha256": "75e71a3f87ce68066a72f25b1919ac56aaa2a2fa23225c627e9f3e3eff0da9b1",
+      "staged_sha256": "75e71a3f87ce68066a72f25b1919ac56aaa2a2fa23225c627e9f3e3eff0da9b1"
+    },
+    {
+      "dest": "code/DSG-Net-copy/run_dsg_blend.sh",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/run_dsg_blend.sh",
+      "source_rel": "DSG-Net-copy/run_dsg_blend.sh",
+      "action": "copied_byte_identical",
+      "source_sha256": "82ee47e577a593f6e36ae12c84ba4f932faa8893e3b2eb723446a8a6acdaa920",
+      "staged_sha256": "82ee47e577a593f6e36ae12c84ba4f932faa8893e3b2eb723446a8a6acdaa920"
+    },
+    {
+      "dest": "code/DSG-Net-copy/run_dsg_policies.sh",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/run_dsg_policies.sh",
+      "source_rel": "DSG-Net-copy/run_dsg_policies.sh",
+      "action": "copied_byte_identical",
+      "source_sha256": "45b09f69e22a03f56392947c4d9272fd07d3f4aed5b778294d4d16f1d7a74bd0",
+      "staged_sha256": "45b09f69e22a03f56392947c4d9272fd07d3f4aed5b778294d4d16f1d7a74bd0"
+    },
+    {
+      "dest": "code/DSG-Net-copy/run_dsg_round2_endpoints.sh",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/run_dsg_round2_endpoints.sh",
+      "source_rel": "DSG-Net-copy/run_dsg_round2_endpoints.sh",
+      "action": "copied_byte_identical",
+      "source_sha256": "1f4c7be96d2d9a063384ca4899dbeedf9f9b0b37ff1037343abe53b0e8ebb491",
+      "staged_sha256": "1f4c7be96d2d9a063384ca4899dbeedf9f9b0b37ff1037343abe53b0e8ebb491"
+    },
+    {
+      "dest": "code/DSG-Net-copy/run_dsg_round2_local.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/run_dsg_round2_local.py",
+      "source_rel": "DSG-Net-copy/run_dsg_round2_local.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "e20b20529215303e0ca498a5ae2c94669c2756e0bde6a1c99ce4b2ebb54074ea",
+      "staged_sha256": "e20b20529215303e0ca498a5ae2c94669c2756e0bde6a1c99ce4b2ebb54074ea"
+    },
+    {
+      "dest": "code/DSG-Net-copy/run_dsg_round2_stack.sh",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/run_dsg_round2_stack.sh",
+      "source_rel": "DSG-Net-copy/run_dsg_round2_stack.sh",
+      "action": "copied_byte_identical",
+      "source_sha256": "81a0f4f5e6c48433b84503a1ccaf5750615ba704c48b3005f0b44cd607e2796f",
+      "staged_sha256": "81a0f4f5e6c48433b84503a1ccaf5750615ba704c48b3005f0b44cd607e2796f"
+    },
+    {
+      "dest": "code/DSG-Net-copy/run_dsg_round2_transfer.sh",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/run_dsg_round2_transfer.sh",
+      "source_rel": "DSG-Net-copy/run_dsg_round2_transfer.sh",
+      "action": "copied_byte_identical",
+      "source_sha256": "06705e953d3918eb285ce77568418f0ea235918f0a4608a3c910d2acd106b8a7",
+      "staged_sha256": "06705e953d3918eb285ce77568418f0ea235918f0a4608a3c910d2acd106b8a7"
+    },
+    {
+      "dest": "code/DSG-Net-copy/run_dsg_round3_reciprocal.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/run_dsg_round3_reciprocal.py",
+      "source_rel": "DSG-Net-copy/run_dsg_round3_reciprocal.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "2477fb370d460a283a814ba21525008fe8d29849616aafdfc215486eb8a2f97c",
+      "staged_sha256": "2477fb370d460a283a814ba21525008fe8d29849616aafdfc215486eb8a2f97c"
+    },
+    {
+      "dest": "code/DSG-Net-copy/run_dsg_round3_trial.sh",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/run_dsg_round3_trial.sh",
+      "source_rel": "DSG-Net-copy/run_dsg_round3_trial.sh",
+      "action": "copied_byte_identical",
+      "source_sha256": "79f9f28a543cdbbfe133f8bf355b9e550d463ea928a74e7589b7df8929293dcf",
+      "staged_sha256": "79f9f28a543cdbbfe133f8bf355b9e550d463ea928a74e7589b7df8929293dcf"
+    },
+    {
+      "dest": "code/DSG-Net-copy/run_dsg_round4_blend_policy.sh",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/run_dsg_round4_blend_policy.sh",
+      "source_rel": "DSG-Net-copy/run_dsg_round4_blend_policy.sh",
+      "action": "copied_byte_identical",
+      "source_sha256": "655cdde4758b1962a30df762e43851098b84ced113de289d74b463ba04a68c25",
+      "staged_sha256": "655cdde4758b1962a30df762e43851098b84ced113de289d74b463ba04a68c25"
+    },
+    {
+      "dest": "code/DSG-Net-copy/run_dsg_round4_live.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/run_dsg_round4_live.py",
+      "source_rel": "DSG-Net-copy/run_dsg_round4_live.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "671df7a442ec1aecd6ece7a6af08f0ae20b2430ed44c87e4d4a76e70de44345e",
+      "staged_sha256": "671df7a442ec1aecd6ece7a6af08f0ae20b2430ed44c87e4d4a76e70de44345e"
+    },
+    {
+      "dest": "code/DSG-Net-copy/run_dsg_round4_onepass_live.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/run_dsg_round4_onepass_live.py",
+      "source_rel": "DSG-Net-copy/run_dsg_round4_onepass_live.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "eb9bfede7506503a179e3cd4576783d3dbb52416c2df9dcb0eb010a2851752b5",
+      "staged_sha256": "eb9bfede7506503a179e3cd4576783d3dbb52416c2df9dcb0eb010a2851752b5"
+    },
+    {
+      "dest": "code/DSG-Net-copy/run_dsg_round4_policy.sh",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/run_dsg_round4_policy.sh",
+      "source_rel": "DSG-Net-copy/run_dsg_round4_policy.sh",
+      "action": "copied_byte_identical",
+      "source_sha256": "c58e6fbe61f8ccfa9ead777ea0334d5159738a937961fd919263a89cb957e394",
+      "staged_sha256": "c58e6fbe61f8ccfa9ead777ea0334d5159738a937961fd919263a89cb957e394"
+    },
+    {
+      "dest": "code/DSG-Net-copy/run_dsg_trial.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/run_dsg_trial.py",
+      "source_rel": "DSG-Net-copy/run_dsg_trial.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "605369742f0b74d6daa0b0ea0e129102ab7ae6705b181b7129340fe5e7d52a56",
+      "staged_sha256": "605369742f0b74d6daa0b0ea0e129102ab7ae6705b181b7129340fe5e7d52a56"
+    },
+    {
+      "dest": "code/DSG-Net-copy/run_dsg_warm_batch.sh",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/run_dsg_warm_batch.sh",
+      "source_rel": "DSG-Net-copy/run_dsg_warm_batch.sh",
+      "action": "copied_byte_identical",
+      "source_sha256": "10e84527345f7d8d0bf8bff378edb9638668dc20a51be9f2697d349903871472",
+      "staged_sha256": "10e84527345f7d8d0bf8bff378edb9638668dc20a51be9f2697d349903871472"
+    },
+    {
+      "dest": "code/DSG-Net-copy/smoke_test.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/smoke_test.py",
+      "source_rel": "DSG-Net-copy/smoke_test.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "0a2362f6e60a558cbb5b15b108cd669632981ffd2133f4554f3e015cd68b3807",
+      "staged_sha256": "0a2362f6e60a558cbb5b15b108cd669632981ffd2133f4554f3e015cd68b3807"
+    },
+    {
+      "dest": "code/DSG-Net-copy/summarize_dsg.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/summarize_dsg.py",
+      "source_rel": "DSG-Net-copy/summarize_dsg.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "d8ee1c7f11355d7a95d772013fece06ab7b12d6fec165d671d1cb1fcd9291b9c",
+      "staged_sha256": "d8ee1c7f11355d7a95d772013fece06ab7b12d6fec165d671d1cb1fcd9291b9c"
+    },
+    {
+      "dest": "code/DSG-Net-copy/summarize_dsg_round2.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/summarize_dsg_round2.py",
+      "source_rel": "DSG-Net-copy/summarize_dsg_round2.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "df4a1c89e66c4be5fca00883d3dcf971ce89590aeee199de59869e61ab553e26",
+      "staged_sha256": "df4a1c89e66c4be5fca00883d3dcf971ce89590aeee199de59869e61ab553e26"
+    },
+    {
+      "dest": "code/DSG-Net-copy/summarize_dsg_round4_training.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/summarize_dsg_round4_training.py",
+      "source_rel": "DSG-Net-copy/summarize_dsg_round4_training.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "82f0a9256aee5c99e4a945cfcad9a3a863b2bf4927c9154c496018058709eab8",
+      "staged_sha256": "82f0a9256aee5c99e4a945cfcad9a3a863b2bf4927c9154c496018058709eab8"
+    },
+    {
+      "dest": "code/DSG-Net-copy/train_cle_fair.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/train_cle_fair.py",
+      "source_rel": "DSG-Net-copy/train_cle_fair.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "ba2580e6ddbb48e6f08a4b41ed69bfa372b1105f5356a68baab9085c87a63c79",
+      "staged_sha256": "ba2580e6ddbb48e6f08a4b41ed69bfa372b1105f5356a68baab9085c87a63c79"
+    },
+    {
+      "dest": "code/DSG-Net-copy/train_dsg_trial.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/train_dsg_trial.py",
+      "source_rel": "DSG-Net-copy/train_dsg_trial.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "9f6a0cd1d19676fc352d9816d2e0bbdcccc78ce6a1e206aa7c3b8e51feced553",
+      "staged_sha256": "9f6a0cd1d19676fc352d9816d2e0bbdcccc78ce6a1e206aa7c3b8e51feced553"
+    },
+    {
+      "dest": "code/DSG-Net-copy/train_utils.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/train_utils.py",
+      "source_rel": "DSG-Net-copy/train_utils.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "ca5a816ca26106e8be86906ef2707d33d0f9e2e368535ab77fefefe2df8a4688",
+      "staged_sha256": "ca5a816ca26106e8be86906ef2707d33d0f9e2e368535ab77fefefe2df8a4688"
+    },
+    {
+      "dest": "code/DSG-Net-copy/utils.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/utils.py",
+      "source_rel": "DSG-Net-copy/utils.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "e636cacb4e18e36d62135a7fc25586331a7a3ae71aecd1b3d318558c31a97b2d",
+      "staged_sha256": "e636cacb4e18e36d62135a7fc25586331a7a3ae71aecd1b3d318558c31a97b2d"
+    },
+    {
+      "dest": "code/DSG-Net-copy/VERIFICATION.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/VERIFICATION.json",
+      "source_rel": "DSG-Net-copy/VERIFICATION.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "f0348b4bf9f952aa0d2f32e8d605cbc857ae0972165cf7b20549af68539cfc33",
+      "staged_sha256": "f0348b4bf9f952aa0d2f32e8d605cbc857ae0972165cf7b20549af68539cfc33"
+    },
+    {
+      "dest": "code/DSG-Net-copy/创新说明.md",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/创新说明.md",
+      "source_rel": "DSG-Net-copy/创新说明.md",
+      "action": "copied_byte_identical",
+      "source_sha256": "bd5e9296978b651068221e94269ac37e78b2576f3cd84ed1e99e4396817538df",
+      "staged_sha256": "bd5e9296978b651068221e94269ac37e78b2576f3cd84ed1e99e4396817538df"
+    },
+    {
+      "dest": "code/DSG-Net-copy/运行与测试说明.md",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/运行与测试说明.md",
+      "source_rel": "DSG-Net-copy/运行与测试说明.md",
+      "action": "copied_byte_identical",
+      "source_sha256": "24864b0b5cbfa60832fa61b7e8c12e880927b43825aec4f9121f41d6129ecc68",
+      "staged_sha256": "24864b0b5cbfa60832fa61b7e8c12e880927b43825aec4f9121f41d6129ecc68"
+    },
+    {
+      "dest": "code/DSG-Net-original/class_indices.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net/class_indices.json",
+      "source_rel": "DSG-Net/class_indices.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "0f54ca7a46c431ccc675c2a0fd71fa91900f885b17010471a49e6f2a59dabb88",
+      "staged_sha256": "0f54ca7a46c431ccc675c2a0fd71fa91900f885b17010471a49e6f2a59dabb88"
+    },
+    {
+      "dest": "code/DSG-Net-original/cle_fair_common.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net/cle_fair_common.py",
+      "source_rel": "DSG-Net/cle_fair_common.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "8f74c4df5d58d2ed32d1d5bd46c4223237d001ae670831fef24ef6750c93e1eb",
+      "staged_sha256": "8f74c4df5d58d2ed32d1d5bd46c4223237d001ae670831fef24ef6750c93e1eb"
+    },
+    {
+      "dest": "code/DSG-Net-original/consensus_manifest.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net/consensus_manifest.py",
+      "source_rel": "DSG-Net/consensus_manifest.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "541c2822c8e6f4aafa9a1369913f8c85c4d8d3cb0549f7acaaf50b8407b76e84",
+      "staged_sha256": "541c2822c8e6f4aafa9a1369913f8c85c4d8d3cb0549f7acaaf50b8407b76e84"
+    },
+    {
+      "dest": "code/DSG-Net-original/COPY_MANIFEST.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net/COPY_MANIFEST.json",
+      "source_rel": "DSG-Net/COPY_MANIFEST.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "f5d2f70839221cc5fe9d2bd9f1e0a95020519bcb0eb8a09a37aa62445cfb16f4",
+      "staged_sha256": "f5d2f70839221cc5fe9d2bd9f1e0a95020519bcb0eb8a09a37aa62445cfb16f4"
+    },
+    {
+      "dest": "code/DSG-Net-original/docs/ARCHITECTURE.md",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net/docs/ARCHITECTURE.md",
+      "source_rel": "DSG-Net/docs/ARCHITECTURE.md",
+      "action": "copied_byte_identical",
+      "source_sha256": "43f0786ddfd19d3f8b575432b70ce920c785b87b64450a2b81b0073f3c30cf15",
+      "staged_sha256": "43f0786ddfd19d3f8b575432b70ce920c785b87b64450a2b81b0073f3c30cf15"
+    },
+    {
+      "dest": "code/DSG-Net-original/docs/SELECTED_MODEL.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net/docs/SELECTED_MODEL.json",
+      "source_rel": "DSG-Net/docs/SELECTED_MODEL.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "948fffac53bb4f138f3f0b92d65a7e752cc3afd123ed590be58969387071949d",
+      "staged_sha256": "948fffac53bb4f138f3f0b92d65a7e752cc3afd123ed590be58969387071949d"
+    },
+    {
+      "dest": "code/DSG-Net-original/evaluate.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net/evaluate.py",
+      "source_rel": "DSG-Net/evaluate.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "50bc2bd0e04bc62188e68803421b5779e05e7e44da16a078ecafd23a67f486a7",
+      "staged_sha256": "50bc2bd0e04bc62188e68803421b5779e05e7e44da16a078ecafd23a67f486a7"
+    },
+    {
+      "dest": "code/DSG-Net-original/experiment_data/backbone_comparison_cle_18networks.csv",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net/experiment_data/backbone_comparison_cle_18networks.csv",
+      "source_rel": "DSG-Net/experiment_data/backbone_comparison_cle_18networks.csv",
+      "action": "copied_byte_identical",
+      "source_sha256": "8da08d3103d5a4ecf4595ed75a85f95b6e13e3632d8301d60bf329f293b107a9",
+      "staged_sha256": "8da08d3103d5a4ecf4595ed75a85f95b6e13e3632d8301d60bf329f293b107a9"
+    },
+    {
+      "dest": "code/DSG-Net-original/experiment_data/backbone_comparison_cle_scidata.csv",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net/experiment_data/backbone_comparison_cle_scidata.csv",
+      "source_rel": "DSG-Net/experiment_data/backbone_comparison_cle_scidata.csv",
+      "action": "copied_byte_identical",
+      "source_sha256": "693f7481fe044b1eb71be19b1bd5e3ef465a35c2a8ed737048232086194004b7",
+      "staged_sha256": "693f7481fe044b1eb71be19b1bd5e3ef465a35c2a8ed737048232086194004b7"
+    },
+    {
+      "dest": "code/DSG-Net-original/experiment_data/backbone_comparison_crossdomain_10backbones.csv",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net/experiment_data/backbone_comparison_crossdomain_10backbones.csv",
+      "source_rel": "DSG-Net/experiment_data/backbone_comparison_crossdomain_10backbones.csv",
+      "action": "copied_byte_identical",
+      "source_sha256": "e7f0f6fb884763a810cb1c710728b00f7e266d0ed800c9d3fbd8c26f24c4ba9c",
+      "staged_sha256": "e7f0f6fb884763a810cb1c710728b00f7e266d0ed800c9d3fbd8c26f24c4ba9c"
+    },
+    {
+      "dest": "code/DSG-Net-original/experiment_data/backbone_comparison_tcga_10backbones.csv",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net/experiment_data/backbone_comparison_tcga_10backbones.csv",
+      "source_rel": "DSG-Net/experiment_data/backbone_comparison_tcga_10backbones.csv",
+      "action": "copied_byte_identical",
+      "source_sha256": "5f5154a426d4c65560fb07669a66e4414821a154b5ef930ff302da337a2f8c65",
+      "staged_sha256": "5f5154a426d4c65560fb07669a66e4414821a154b5ef930ff302da337a2f8c65"
+    },
+    {
+      "dest": "code/DSG-Net-original/experiment_data/metrics_dsgnet_all_datasets.csv",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net/experiment_data/metrics_dsgnet_all_datasets.csv",
+      "source_rel": "DSG-Net/experiment_data/metrics_dsgnet_all_datasets.csv",
+      "action": "copied_byte_identical",
+      "source_sha256": "907c0922cb4693c872dfe6133a08563e859a36564e8dad171254f0dd6567289e",
+      "staged_sha256": "907c0922cb4693c872dfe6133a08563e859a36564e8dad171254f0dd6567289e"
+    },
+    {
+      "dest": "code/DSG-Net-original/experiment_data/model_complexity.csv",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net/experiment_data/model_complexity.csv",
+      "source_rel": "DSG-Net/experiment_data/model_complexity.csv",
+      "action": "copied_byte_identical",
+      "source_sha256": "26dede81afeb9195e6904c4cf7211270b2cf2e345f968a176f6d2ece63f9dc65",
+      "staged_sha256": "26dede81afeb9195e6904c4cf7211270b2cf2e345f968a176f6d2ece63f9dc65"
+    },
+    {
+      "dest": "code/DSG-Net-original/experiment_data/tcga_all_networks.csv",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net/experiment_data/tcga_all_networks.csv",
+      "source_rel": "DSG-Net/experiment_data/tcga_all_networks.csv",
+      "action": "copied_byte_identical",
+      "source_sha256": "1cf5d7d34e5dd20f9537a203a4bd0b8ff4016c9d3501365faefe0659401b5abd",
+      "staged_sha256": "1cf5d7d34e5dd20f9537a203a4bd0b8ff4016c9d3501365faefe0659401b5abd"
+    },
+    {
+      "dest": "code/DSG-Net-original/model.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net/model.py",
+      "source_rel": "DSG-Net/model.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "8006845bb26bc1ca817802531aec1dc6e8e85b237cd2f505063afd1b005a4b18",
+      "staged_sha256": "8006845bb26bc1ca817802531aec1dc6e8e85b237cd2f505063afd1b005a4b18"
+    },
+    {
+      "dest": "code/DSG-Net-original/models/Convnext.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net/models/Convnext.py",
+      "source_rel": "DSG-Net/models/Convnext.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "9a401bb0f4081d5a0ef4e1431dfd72c30c6882455218df86697223a218acff1a",
+      "staged_sha256": "9a401bb0f4081d5a0ef4e1431dfd72c30c6882455218df86697223a218acff1a"
+    },
+    {
+      "dest": "code/DSG-Net-original/models/optimize/__init__.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net/models/optimize/__init__.py",
+      "source_rel": "DSG-Net/models/optimize/__init__.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "staged_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "dest": "code/DSG-Net-original/models/optimize/convnext_cle_dsg.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net/models/optimize/convnext_cle_dsg.py",
+      "source_rel": "DSG-Net/models/optimize/convnext_cle_dsg.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "1baecb3be745d7e0d9ff2dabf62bcc54244ee60f7c948fa401e6f9593df1b732",
+      "staged_sha256": "1baecb3be745d7e0d9ff2dabf62bcc54244ee60f7c948fa401e6f9593df1b732"
+    },
+    {
+      "dest": "code/DSG-Net-original/my_dataset.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net/my_dataset.py",
+      "source_rel": "DSG-Net/my_dataset.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "59f004ef4ca8418e7e2b67ff438a89423a0c214a75ea6efb94c4c659768d22cf",
+      "staged_sha256": "59f004ef4ca8418e7e2b67ff438a89423a0c214a75ea6efb94c4c659768d22cf"
+    },
+    {
+      "dest": "code/DSG-Net-original/README.md",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net/README.md",
+      "source_rel": "DSG-Net/README.md",
+      "action": "copied_byte_identical",
+      "source_sha256": "bf7d20bfbd1f266490346fba9c3c856991058fda25cc3fe79368ad951dfc41fd",
+      "staged_sha256": "bf7d20bfbd1f266490346fba9c3c856991058fda25cc3fe79368ad951dfc41fd"
+    },
+    {
+      "dest": "code/DSG-Net-original/requirements.txt",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net/requirements.txt",
+      "source_rel": "DSG-Net/requirements.txt",
+      "action": "copied_byte_identical",
+      "source_sha256": "b36f2f2486ae678c3f0c57166517120468d911b5f254e2701246763df336939f",
+      "staged_sha256": "b36f2f2486ae678c3f0c57166517120468d911b5f254e2701246763df336939f"
+    },
+    {
+      "dest": "code/DSG-Net-original/smoke_test.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net/smoke_test.py",
+      "source_rel": "DSG-Net/smoke_test.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "0a2362f6e60a558cbb5b15b108cd669632981ffd2133f4554f3e015cd68b3807",
+      "staged_sha256": "0a2362f6e60a558cbb5b15b108cd669632981ffd2133f4554f3e015cd68b3807"
+    },
+    {
+      "dest": "code/DSG-Net-original/train_cle_fair.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net/train_cle_fair.py",
+      "source_rel": "DSG-Net/train_cle_fair.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "8519618aa9041b8e177158899ae6502c88e401a15a300145e22797f2131d3ced",
+      "staged_sha256": "8519618aa9041b8e177158899ae6502c88e401a15a300145e22797f2131d3ced"
+    },
+    {
+      "dest": "code/DSG-Net-original/train_utils.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net/train_utils.py",
+      "source_rel": "DSG-Net/train_utils.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "ca5a816ca26106e8be86906ef2707d33d0f9e2e368535ab77fefefe2df8a4688",
+      "staged_sha256": "ca5a816ca26106e8be86906ef2707d33d0f9e2e368535ab77fefefe2df8a4688"
+    },
+    {
+      "dest": "code/DSG-Net-original/utils.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net/utils.py",
+      "source_rel": "DSG-Net/utils.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "e636cacb4e18e36d62135a7fc25586331a7a3ae71aecd1b3d318558c31a97b2d",
+      "staged_sha256": "e636cacb4e18e36d62135a7fc25586331a7a3ae71aecd1b3d318558c31a97b2d"
+    },
+    {
+      "dest": "code/DSG-Net-original/VERIFICATION.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net/VERIFICATION.json",
+      "source_rel": "DSG-Net/VERIFICATION.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "f0348b4bf9f952aa0d2f32e8d605cbc857ae0972165cf7b20549af68539cfc33",
+      "staged_sha256": "f0348b4bf9f952aa0d2f32e8d605cbc857ae0972165cf7b20549af68539cfc33"
+    },
+    {
+      "dest": "code/DSG-Net-original/创新说明.md",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net/创新说明.md",
+      "source_rel": "DSG-Net/创新说明.md",
+      "action": "copied_byte_identical",
+      "source_sha256": "bd5e9296978b651068221e94269ac37e78b2576f3cd84ed1e99e4396817538df",
+      "staged_sha256": "bd5e9296978b651068221e94269ac37e78b2576f3cd84ed1e99e4396817538df"
+    },
+    {
+      "dest": "code/DSG-Net-original/运行与测试说明.md",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net/运行与测试说明.md",
+      "source_rel": "DSG-Net/运行与测试说明.md",
+      "action": "copied_byte_identical",
+      "source_sha256": "24864b0b5cbfa60832fa61b7e8c12e880927b43825aec4f9121f41d6129ecc68",
+      "staged_sha256": "24864b0b5cbfa60832fa61b7e8c12e880927b43825aec4f9121f41d6129ecc68"
+    },
+    {
+      "dest": "analysis/创新性分析/DSG-Net最终方案创新性分析.md",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/创新性分析/DSG-Net最终方案创新性分析.md",
+      "source_rel": "DSG-Net-copy/创新性分析/DSG-Net最终方案创新性分析.md",
+      "action": "copied_byte_identical",
+      "source_sha256": "2e40c64b574f732e1d42022eb522ad5bfb37cc8f5646e078f377a89e3d3c519c",
+      "staged_sha256": "2e40c64b574f732e1d42022eb522ad5bfb37cc8f5646e078f377a89e3d3c519c"
+    },
+    {
+      "dest": "analysis/创新性分析/HANDOFF.md",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/创新性分析/HANDOFF.md",
+      "source_rel": "DSG-Net-copy/创新性分析/HANDOFF.md",
+      "action": "copied_byte_identical",
+      "source_sha256": "d7ceebcdbe1729c448d3b2b49ca920aebe867b70d46f581d92172e3ad1ae485b",
+      "staged_sha256": "d7ceebcdbe1729c448d3b2b49ca920aebe867b70d46f581d92172e3ad1ae485b"
+    },
+    {
+      "dest": "evidence/aggregate/README.md",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/README.md",
+      "source_rel": "实验数据/README.md",
+      "action": "copied_byte_identical",
+      "source_sha256": "5a020502dcbc211e3606d63e512d9713d94dbd65c75905b3b76ffeb3be2c39fb",
+      "staged_sha256": "5a020502dcbc211e3606d63e512d9713d94dbd65c75905b3b76ffeb3be2c39fb"
+    },
+    {
+      "dest": "evidence/aggregate/replay_round4.py",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/replay_round4.py",
+      "source_rel": "实验数据/replay_round4.py",
+      "action": "copied_byte_identical",
+      "source_sha256": "45fbc7389ca64bc52e19a903880d7333bd885529b07202a0c9f8b26e6514b62c",
+      "staged_sha256": "45fbc7389ca64bc52e19a903880d7333bd885529b07202a0c9f8b26e6514b62c"
+    },
+    {
+      "dest": "evidence/aggregate/round1/coverage.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round1/coverage.json",
+      "source_rel": "实验数据/round1/coverage.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "dddd9f0cc237e181a8b1cf908fc444c48cf1659d0ee808e108ce5b35b72fa5cb",
+      "staged_sha256": "dddd9f0cc237e181a8b1cf908fc444c48cf1659d0ee808e108ce5b35b72fa5cb"
+    },
+    {
+      "dest": "evidence/aggregate/round1/paired_metrics.csv",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round1/paired_metrics.csv",
+      "source_rel": "实验数据/round1/paired_metrics.csv",
+      "action": "transformed_label_normalized",
+      "source_sha256": "5f40de32e22a1aa84fd846b8f86e2a3746407233bb087129b7bacf22996ebfef",
+      "staged_sha256": "da035b1e49aa8be067921a6a22305a5679a0ac1ca66ebe329f9ce7e9fc7f84c5",
+      "note": "Round-1 probe reference rows used model='baseline' for the intermediate DSG-Net; relabeled original_dsg."
+    },
+    {
+      "dest": "evidence/aggregate/round1/per_seed.csv",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round1/per_seed.csv",
+      "source_rel": "实验数据/round1/per_seed.csv",
+      "action": "transformed_label_normalized",
+      "source_sha256": "e1d53eedad7e7c694f85bdec1ee8f020cfdb962953c665d302d5efe65ff2bbb1",
+      "staged_sha256": "a299cf77eb2ddfab6eed044b1bae627aea3a683e38a36dd59ae83732701f5509",
+      "note": "Round-1 probe reference rows used model='baseline' for the intermediate DSG-Net; relabeled original_dsg."
+    },
+    {
+      "dest": "evidence/aggregate/round1/ranking.csv",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round1/ranking.csv",
+      "source_rel": "实验数据/round1/ranking.csv",
+      "action": "transformed_label_normalized",
+      "source_sha256": "eae47aa1777c09c4b4e057179b6af25b6ac52184a0459720f634888de8acfabe",
+      "staged_sha256": "407473ec7540b0a051c662111fd4ca67607474361dd5733de5d8b1b6057c9435",
+      "note": "Round-1 probe reference rows used model='baseline' for the intermediate DSG-Net; relabeled original_dsg."
+    },
+    {
+      "dest": "evidence/aggregate/round2/coverage.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round2/coverage.json",
+      "source_rel": "实验数据/round2/coverage.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "f80113a833b1d6d36d148ab5cca362cdd67f67a50e0fcd07dba8357bd0c7e4dc",
+      "staged_sha256": "f80113a833b1d6d36d148ab5cca362cdd67f67a50e0fcd07dba8357bd0c7e4dc"
+    },
+    {
+      "dest": "evidence/aggregate/round2/dataset_provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round2/dataset_provenance.json",
+      "source_rel": "实验数据/round2/dataset_provenance.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "09f1404e3ba4860f163f76b6158efac03fc2252be145e7ffe4c9c36dfe99749e",
+      "staged_sha256": "09f1404e3ba4860f163f76b6158efac03fc2252be145e7ffe4c9c36dfe99749e"
+    },
+    {
+      "dest": "evidence/aggregate/round2/partial_configurations.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round2/partial_configurations.json",
+      "source_rel": "实验数据/round2/partial_configurations.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "ca50c3043a7167649716d625c7db5ccd9a3bdc975a39c3043a739c95007ee487",
+      "staged_sha256": "ca50c3043a7167649716d625c7db5ccd9a3bdc975a39c3043a739c95007ee487"
+    },
+    {
+      "dest": "evidence/aggregate/round2/per_seed.csv",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round2/per_seed.csv",
+      "source_rel": "实验数据/round2/per_seed.csv",
+      "action": "copied_byte_identical",
+      "source_sha256": "e17ab10b21ef07b81ab39cf363d6cb7de38d47334860355625c49944918b45ef",
+      "staged_sha256": "e17ab10b21ef07b81ab39cf363d6cb7de38d47334860355625c49944918b45ef"
+    },
+    {
+      "dest": "evidence/aggregate/round2/ranking.csv",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round2/ranking.csv",
+      "source_rel": "实验数据/round2/ranking.csv",
+      "action": "copied_byte_identical",
+      "source_sha256": "05f286e22b6d2463a6cdf5d79d80888bfbee9e411668c703c0784f184d4dccb4",
+      "staged_sha256": "05f286e22b6d2463a6cdf5d79d80888bfbee9e411668c703c0784f184d4dccb4"
+    },
+    {
+      "dest": "evidence/aggregate/round3/bootstrap_vs_round2.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round3/bootstrap_vs_round2.json",
+      "source_rel": "实验数据/round3/bootstrap_vs_round2.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "2cf3e3ad8e6f87b5f6fe9e1758ecd0f918f3572601c19b27649bbbf5deb5b8dd",
+      "staged_sha256": "2cf3e3ad8e6f87b5f6fe9e1758ecd0f918f3572601c19b27649bbbf5deb5b8dd"
+    },
+    {
+      "dest": "evidence/aggregate/round3/paired_vs_round2.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round3/paired_vs_round2.json",
+      "source_rel": "实验数据/round3/paired_vs_round2.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "dea28fc09a08f11388681e94b3f50a04c90d30d29c0a4a0142206ee87de416f5",
+      "staged_sha256": "dea28fc09a08f11388681e94b3f50a04c90d30d29c0a4a0142206ee87de416f5"
+    },
+    {
+      "dest": "evidence/aggregate/round3/partial_configurations.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round3/partial_configurations.json",
+      "source_rel": "实验数据/round3/partial_configurations.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "65d39e623219e95e935afa201fa1d4f4c682fea19f6371ccfcc9582cf4258062",
+      "staged_sha256": "65d39e623219e95e935afa201fa1d4f4c682fea19f6371ccfcc9582cf4258062"
+    },
+    {
+      "dest": "evidence/aggregate/round3/per_seed.csv",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round3/per_seed.csv",
+      "source_rel": "实验数据/round3/per_seed.csv",
+      "action": "copied_byte_identical",
+      "source_sha256": "53537e7a59495a641615e3a46b30ca0aed4b6951505df14a40a7a14012d6e051",
+      "staged_sha256": "53537e7a59495a641615e3a46b30ca0aed4b6951505df14a40a7a14012d6e051"
+    },
+    {
+      "dest": "evidence/aggregate/round3/ranking.csv",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round3/ranking.csv",
+      "source_rel": "实验数据/round3/ranking.csv",
+      "action": "copied_byte_identical",
+      "source_sha256": "91820ea19db36bd31887d49d481899a837ab4e62ef9c175745c332cc518588a3",
+      "staged_sha256": "91820ea19db36bd31887d49d481899a837ab4e62ef9c175745c332cc518588a3"
+    },
+    {
+      "dest": "evidence/aggregate/round3/selected/graph_fit/seed42/val/provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round3/selected/graph_fit/seed42/val/provenance.json",
+      "source_rel": "实验数据/round3/selected/graph_fit/seed42/val/provenance.json",
+      "action": "transformed_label_normalized",
+      "source_sha256": "a263f558ff77644c9a40f444686ea1df666784099e619612c134d61e3551d721",
+      "staged_sha256": "e60bb234f2d1b1c617a15c9e4d32226345c18dc348e3f33ac631829435a31e65",
+      "note": "Source metadata used internal recipe tag model='baseline' for the intermediate DSG-Net checkpoint (convnext_tiny_cle_oca_strip); normalized here so it is not confused with the ConvNeXt-T baseline."
+    },
+    {
+      "dest": "evidence/aggregate/round3/selected/graph_fit/seed43/val/provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round3/selected/graph_fit/seed43/val/provenance.json",
+      "source_rel": "实验数据/round3/selected/graph_fit/seed43/val/provenance.json",
+      "action": "transformed_label_normalized",
+      "source_sha256": "10be190cf4d7b67d5b126183353ed0ab1e9843e3cb2c9e5bbb19ed3709edfe84",
+      "staged_sha256": "c43f112aeaff43b9c852cc41913c934cf6bf1c4ec954e8ad51bf5036a2bca509",
+      "note": "Source metadata used internal recipe tag model='baseline' for the intermediate DSG-Net checkpoint (convnext_tiny_cle_oca_strip); normalized here so it is not confused with the ConvNeXt-T baseline."
+    },
+    {
+      "dest": "evidence/aggregate/round3/selected/graph_fit/seed44/val/provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round3/selected/graph_fit/seed44/val/provenance.json",
+      "source_rel": "实验数据/round3/selected/graph_fit/seed44/val/provenance.json",
+      "action": "transformed_label_normalized",
+      "source_sha256": "31b44109e36f9598b20775ed109755034e2f5b75102cb3421a6828ae83734c30",
+      "staged_sha256": "6f83edf52236e6e00e15bb4ba288f31f1210e723b7bcc37983846f8e7c1f16cb",
+      "note": "Source metadata used internal recipe tag model='baseline' for the intermediate DSG-Net checkpoint (convnext_tiny_cle_oca_strip); normalized here so it is not confused with the ConvNeXt-T baseline."
+    },
+    {
+      "dest": "evidence/aggregate/round3/selected/live/seed42/test/provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round3/selected/live/seed42/test/provenance.json",
+      "source_rel": "实验数据/round3/selected/live/seed42/test/provenance.json",
+      "action": "transformed_label_normalized",
+      "source_sha256": "dfa3430af1d946920b18bc638d658f3d21f62647bdd0f295b4adf2ec36a4f263",
+      "staged_sha256": "157c787df93b933444026491d38745b2016d66873a3842aeb2b2da79a6a10948",
+      "note": "Source metadata used internal recipe tag model='baseline' for the intermediate DSG-Net checkpoint (convnext_tiny_cle_oca_strip); normalized here so it is not confused with the ConvNeXt-T baseline."
+    },
+    {
+      "dest": "evidence/aggregate/round3/selected/live/seed42/test/results.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round3/selected/live/seed42/test/results.json",
+      "source_rel": "实验数据/round3/selected/live/seed42/test/results.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "ebf5e825ffd18413989975ae458fd4d9b10da287cbad3260a3c674256f8ccb00",
+      "staged_sha256": "ebf5e825ffd18413989975ae458fd4d9b10da287cbad3260a3c674256f8ccb00"
+    },
+    {
+      "dest": "evidence/aggregate/round3/selected/live/seed42/val/provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round3/selected/live/seed42/val/provenance.json",
+      "source_rel": "实验数据/round3/selected/live/seed42/val/provenance.json",
+      "action": "transformed_label_normalized",
+      "source_sha256": "98bfd3f9020cb3136f874b2b8fb1ff4e660f33f18bcd4c4193dd428fc1e079a7",
+      "staged_sha256": "b8e5d2b1429577282379abc2b48d4cac227b09432ddefe88db038fd375d6acca",
+      "note": "Source metadata used internal recipe tag model='baseline' for the intermediate DSG-Net checkpoint (convnext_tiny_cle_oca_strip); normalized here so it is not confused with the ConvNeXt-T baseline."
+    },
+    {
+      "dest": "evidence/aggregate/round3/selected/live/seed42/val/results.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round3/selected/live/seed42/val/results.json",
+      "source_rel": "实验数据/round3/selected/live/seed42/val/results.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "ee76ef4ea21d0660b6590856fdec0b8e7b60880229160364d4f3ebb92ea42b3b",
+      "staged_sha256": "ee76ef4ea21d0660b6590856fdec0b8e7b60880229160364d4f3ebb92ea42b3b"
+    },
+    {
+      "dest": "evidence/aggregate/round3/selected/live/seed43/test/provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round3/selected/live/seed43/test/provenance.json",
+      "source_rel": "实验数据/round3/selected/live/seed43/test/provenance.json",
+      "action": "transformed_label_normalized",
+      "source_sha256": "56255e75b17c9df5680b11bf026f4ff052d1d3c3fdcabb60d4f6c001c9b25e1e",
+      "staged_sha256": "7484a15aa2eab881453b4fe0f4ea1c1f9c5683df6fdeffd06bd76620f9149d3e",
+      "note": "Source metadata used internal recipe tag model='baseline' for the intermediate DSG-Net checkpoint (convnext_tiny_cle_oca_strip); normalized here so it is not confused with the ConvNeXt-T baseline."
+    },
+    {
+      "dest": "evidence/aggregate/round3/selected/live/seed43/test/results.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round3/selected/live/seed43/test/results.json",
+      "source_rel": "实验数据/round3/selected/live/seed43/test/results.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "25af2374c927db5fd7125c0d15483f57c5ac5f4dabd82cc82c00e7c78ba14e5e",
+      "staged_sha256": "25af2374c927db5fd7125c0d15483f57c5ac5f4dabd82cc82c00e7c78ba14e5e"
+    },
+    {
+      "dest": "evidence/aggregate/round3/selected/live/seed43/val/provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round3/selected/live/seed43/val/provenance.json",
+      "source_rel": "实验数据/round3/selected/live/seed43/val/provenance.json",
+      "action": "transformed_label_normalized",
+      "source_sha256": "fecfc60fffc097e313b203e8b6fad5f4f2041a40d9a9f5ee224387f5b6e101ca",
+      "staged_sha256": "6568e8fbff709b4009fe5a3e490b9f2431309a13666d99babd34a365c80e683b",
+      "note": "Source metadata used internal recipe tag model='baseline' for the intermediate DSG-Net checkpoint (convnext_tiny_cle_oca_strip); normalized here so it is not confused with the ConvNeXt-T baseline."
+    },
+    {
+      "dest": "evidence/aggregate/round3/selected/live/seed43/val/results.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round3/selected/live/seed43/val/results.json",
+      "source_rel": "实验数据/round3/selected/live/seed43/val/results.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "0fbfda62c948f0a68e222a3d1a37b90572cdb9149637a0bca228e36e4abe2106",
+      "staged_sha256": "0fbfda62c948f0a68e222a3d1a37b90572cdb9149637a0bca228e36e4abe2106"
+    },
+    {
+      "dest": "evidence/aggregate/round3/selected/live/seed44/test/provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round3/selected/live/seed44/test/provenance.json",
+      "source_rel": "实验数据/round3/selected/live/seed44/test/provenance.json",
+      "action": "transformed_label_normalized",
+      "source_sha256": "45ef4917ae5dd2dfb9458a91cdcc2748c8493b0b54d50d3418327f9dfee5b6a0",
+      "staged_sha256": "7ddb28057f3b2f782f1a71dc74dd996d722c800e93dbd6d25c2833ace13e5910",
+      "note": "Source metadata used internal recipe tag model='baseline' for the intermediate DSG-Net checkpoint (convnext_tiny_cle_oca_strip); normalized here so it is not confused with the ConvNeXt-T baseline."
+    },
+    {
+      "dest": "evidence/aggregate/round3/selected/live/seed44/test/results.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round3/selected/live/seed44/test/results.json",
+      "source_rel": "实验数据/round3/selected/live/seed44/test/results.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "e7e157d2ba76545665f9b0ab92688b4c14f8b3a212dd2001007fe46c6821f307",
+      "staged_sha256": "e7e157d2ba76545665f9b0ab92688b4c14f8b3a212dd2001007fe46c6821f307"
+    },
+    {
+      "dest": "evidence/aggregate/round3/selected/live/seed44/val/provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round3/selected/live/seed44/val/provenance.json",
+      "source_rel": "实验数据/round3/selected/live/seed44/val/provenance.json",
+      "action": "transformed_label_normalized",
+      "source_sha256": "8eb117b657be76ac3d71ce83bf23b21bec184e784d3b08fea8374a5ea9addf0a",
+      "staged_sha256": "ef4494ea0035967d6b91b351a1c5c21220bbcf7fe7439e8d39a2528f73a0f4bb",
+      "note": "Source metadata used internal recipe tag model='baseline' for the intermediate DSG-Net checkpoint (convnext_tiny_cle_oca_strip); normalized here so it is not confused with the ConvNeXt-T baseline."
+    },
+    {
+      "dest": "evidence/aggregate/round3/selected/live/seed44/val/results.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round3/selected/live/seed44/val/results.json",
+      "source_rel": "实验数据/round3/selected/live/seed44/val/results.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "4978c24580769c9c702aea3a5e6d20e6ca73663f5928436a64042a27a656d2b8",
+      "staged_sha256": "4978c24580769c9c702aea3a5e6d20e6ca73663f5928436a64042a27a656d2b8"
+    },
+    {
+      "dest": "evidence/aggregate/round3/selected/orthogonal_fit/seed42/val/provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round3/selected/orthogonal_fit/seed42/val/provenance.json",
+      "source_rel": "实验数据/round3/selected/orthogonal_fit/seed42/val/provenance.json",
+      "action": "transformed_label_normalized",
+      "source_sha256": "b3583ac9b73911785b2c24678f9a44259a7cdb99d1f7dcd8ed2043895236f636",
+      "staged_sha256": "b1604ddf3a7d3f95b8af96149617f6190c5451d446474f9b80a37bffca7b1c1e",
+      "note": "Source metadata used internal recipe tag model='baseline' for the intermediate DSG-Net checkpoint (convnext_tiny_cle_oca_strip); normalized here so it is not confused with the ConvNeXt-T baseline."
+    },
+    {
+      "dest": "evidence/aggregate/round3/selected/orthogonal_fit/seed43/val/provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round3/selected/orthogonal_fit/seed43/val/provenance.json",
+      "source_rel": "实验数据/round3/selected/orthogonal_fit/seed43/val/provenance.json",
+      "action": "transformed_label_normalized",
+      "source_sha256": "99e1a4fc3d34e65a9256d718915585b6feccc44fdf298e9c483429dd30ab4b09",
+      "staged_sha256": "0ec06479bf5b4fb4c6fa1324aaa40d4fc5cee13d72ca6e49e83148b564c92595",
+      "note": "Source metadata used internal recipe tag model='baseline' for the intermediate DSG-Net checkpoint (convnext_tiny_cle_oca_strip); normalized here so it is not confused with the ConvNeXt-T baseline."
+    },
+    {
+      "dest": "evidence/aggregate/round3/selected/orthogonal_fit/seed44/val/provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round3/selected/orthogonal_fit/seed44/val/provenance.json",
+      "source_rel": "实验数据/round3/selected/orthogonal_fit/seed44/val/provenance.json",
+      "action": "transformed_label_normalized",
+      "source_sha256": "db03d09de891e46c3d3f6a5bfc2a718e3395de825e7c0fd8a3f19a9abebc0c2e",
+      "staged_sha256": "86fcb1e9bc5e64e0279ca3c7ec4448cc7122d59999f2cbce9a2fc1936f62a4a1",
+      "note": "Source metadata used internal recipe tag model='baseline' for the intermediate DSG-Net checkpoint (convnext_tiny_cle_oca_strip); normalized here so it is not confused with the ConvNeXt-T baseline."
+    },
+    {
+      "dest": "evidence/aggregate/round3/selection.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round3/selection.json",
+      "source_rel": "实验数据/round3/selection.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "1c4754ef320ca04fa41174f4edd3fb641b45fbbb41117bad319ba3ae98fb5dd6",
+      "staged_sha256": "1c4754ef320ca04fa41174f4edd3fb641b45fbbb41117bad319ba3ae98fb5dd6"
+    },
+    {
+      "dest": "evidence/aggregate/round4/final/archive_replay.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/final/archive_replay.json",
+      "source_rel": "实验数据/round4/final/archive_replay.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "d2a08a2979f6915d4f3671730c7ee58643b856202c52a1786e19922bd487be83",
+      "staged_sha256": "d2a08a2979f6915d4f3671730c7ee58643b856202c52a1786e19922bd487be83"
+    },
+    {
+      "dest": "evidence/aggregate/round4/final/orientation_diagnostics.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/final/orientation_diagnostics.json",
+      "source_rel": "实验数据/round4/final/orientation_diagnostics.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "af7c293280df7d03dfb6df1313c0e680ca349152d64518a2d8fd1e931aedcc01",
+      "staged_sha256": "af7c293280df7d03dfb6df1313c0e680ca349152d64518a2d8fd1e931aedcc01"
+    },
+    {
+      "dest": "evidence/aggregate/round4/final/partial.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/final/partial.json",
+      "source_rel": "实验数据/round4/final/partial.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "7a0c279858fc9028f6e83d17fe1fad71ef7821db13c8c667710e528e5ec2e5d5",
+      "staged_sha256": "7a0c279858fc9028f6e83d17fe1fad71ef7821db13c8c667710e528e5ec2e5d5"
+    },
+    {
+      "dest": "evidence/aggregate/round4/final/per_seed.csv",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/final/per_seed.csv",
+      "source_rel": "实验数据/round4/final/per_seed.csv",
+      "action": "copied_byte_identical",
+      "source_sha256": "abe72956116598cc716cad535458d6e0ededb61f98e05eb90e42a796417c6fde",
+      "staged_sha256": "abe72956116598cc716cad535458d6e0ededb61f98e05eb90e42a796417c6fde"
+    },
+    {
+      "dest": "evidence/aggregate/round4/final/ranking.csv",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/final/ranking.csv",
+      "source_rel": "实验数据/round4/final/ranking.csv",
+      "action": "copied_byte_identical",
+      "source_sha256": "b4b856b406145229bbcfdda8bc58135f7d644d5872bc754fa4a9dba4c32f2951",
+      "staged_sha256": "b4b856b406145229bbcfdda8bc58135f7d644d5872bc754fa4a9dba4c32f2951"
+    },
+    {
+      "dest": "evidence/aggregate/round4/final/remaining_jobs.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/final/remaining_jobs.json",
+      "source_rel": "实验数据/round4/final/remaining_jobs.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "staged_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "dest": "evidence/aggregate/round4/final/selection.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/final/selection.json",
+      "source_rel": "实验数据/round4/final/selection.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "e45ed3b7c39e4caf464a3402aa7318541de0aa4fa5124148298528831cd541f2",
+      "staged_sha256": "e45ed3b7c39e4caf464a3402aa7318541de0aa4fa5124148298528831cd541f2"
+    },
+    {
+      "dest": "evidence/aggregate/round4/final/training/incomplete.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/final/training/incomplete.json",
+      "source_rel": "实验数据/round4/final/training/incomplete.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "cedd1fc23478d45821a926210228695255964273e64c639fb2c5f23baa82ce49",
+      "staged_sha256": "cedd1fc23478d45821a926210228695255964273e64c639fb2c5f23baa82ce49"
+    },
+    {
+      "dest": "evidence/aggregate/round4/final/training/models.csv",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/final/training/models.csv",
+      "source_rel": "实验数据/round4/final/training/models.csv",
+      "action": "copied_byte_identical",
+      "source_sha256": "a3e9c7681fb5f4ff14f7af0d711be07663c5e0c3dd00ae2bb64cfeaaee8f4768",
+      "staged_sha256": "a3e9c7681fb5f4ff14f7af0d711be07663c5e0c3dd00ae2bb64cfeaaee8f4768"
+    },
+    {
+      "dest": "evidence/aggregate/round4/final/training/per_seed.csv",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/final/training/per_seed.csv",
+      "source_rel": "实验数据/round4/final/training/per_seed.csv",
+      "action": "copied_byte_identical",
+      "source_sha256": "46a3aa2e311886270a186f52de500e36639db3aaca1fdabbd715e8ed2869d744",
+      "staged_sha256": "46a3aa2e311886270a186f52de500e36639db3aaca1fdabbd715e8ed2869d744"
+    },
+    {
+      "dest": "evidence/aggregate/round4/historical/bootstrap_raw.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/historical/bootstrap_raw.json",
+      "source_rel": "实验数据/round4/historical/bootstrap_raw.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "656ada571d915eba13213c41bce54daa3eef4478e02b2b18a0665e753b12349c",
+      "staged_sha256": "656ada571d915eba13213c41bce54daa3eef4478e02b2b18a0665e753b12349c"
+    },
+    {
+      "dest": "evidence/aggregate/round4/historical/comparison.csv",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/historical/comparison.csv",
+      "source_rel": "实验数据/round4/historical/comparison.csv",
+      "action": "copied_byte_identical",
+      "source_sha256": "ec2391046286883ffa0c9b16ff3cd3a322ef9686a2d317a796b744a4b20b210f",
+      "staged_sha256": "ec2391046286883ffa0c9b16ff3cd3a322ef9686a2d317a796b744a4b20b210f"
+    },
+    {
+      "dest": "evidence/aggregate/round4/historical/convnext/per_seed.csv",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/historical/convnext/per_seed.csv",
+      "source_rel": "实验数据/round4/historical/convnext/per_seed.csv",
+      "action": "copied_byte_identical",
+      "source_sha256": "e88a4ff738173687749bb108a0940fc02ed30016a73ff3e8075429e5a512d91c",
+      "staged_sha256": "e88a4ff738173687749bb108a0940fc02ed30016a73ff3e8075429e5a512d91c"
+    },
+    {
+      "dest": "evidence/aggregate/round4/historical/convnext/ranking.csv",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/historical/convnext/ranking.csv",
+      "source_rel": "实验数据/round4/historical/convnext/ranking.csv",
+      "action": "copied_byte_identical",
+      "source_sha256": "236832b3595319aef3ed5a7aceb630d9cacd341083a8472a79be36b7e8965329",
+      "staged_sha256": "236832b3595319aef3ed5a7aceb630d9cacd341083a8472a79be36b7e8965329"
+    },
+    {
+      "dest": "evidence/aggregate/round4/historical/convnext/raw/seed42/test/provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/historical/convnext/raw/seed42/test/provenance.json",
+      "source_rel": "实验数据/round4/historical/convnext/raw/seed42/test/provenance.json",
+      "action": "transformed_label_normalized",
+      "source_sha256": "c7556fc11e27b2d1b8f0f11e58602f5f4c4e22459ae6325ec62d910c400dadf7",
+      "staged_sha256": "36021c3200e03b209ceb4e59f04beacccb6a1272a6c32705fe9f33c587c5d889",
+      "note": "Source metadata used internal recipe tag model='r4_plain' for the historical ConvNeXt-T baseline checkpoint; normalized to convnext_tiny."
+    },
+    {
+      "dest": "evidence/aggregate/round4/historical/convnext/raw/seed42/test/results.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/historical/convnext/raw/seed42/test/results.json",
+      "source_rel": "实验数据/round4/historical/convnext/raw/seed42/test/results.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "7ab7c4079be6cda61008d2477253ee78bc26b6864078397d83a2c416431e7b1e",
+      "staged_sha256": "7ab7c4079be6cda61008d2477253ee78bc26b6864078397d83a2c416431e7b1e"
+    },
+    {
+      "dest": "evidence/aggregate/round4/historical/convnext/raw/seed42/val/provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/historical/convnext/raw/seed42/val/provenance.json",
+      "source_rel": "实验数据/round4/historical/convnext/raw/seed42/val/provenance.json",
+      "action": "transformed_label_normalized",
+      "source_sha256": "055187b2ce3cd382a62420cbc105359e0e97471232d5483c77144ca11d8137c7",
+      "staged_sha256": "280dd5c05c99bba818df4561e9e9ac28b070361f968d989cefd3c029ba432b71",
+      "note": "Source metadata used internal recipe tag model='r4_plain' for the historical ConvNeXt-T baseline checkpoint; normalized to convnext_tiny."
+    },
+    {
+      "dest": "evidence/aggregate/round4/historical/convnext/raw/seed42/val/results.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/historical/convnext/raw/seed42/val/results.json",
+      "source_rel": "实验数据/round4/historical/convnext/raw/seed42/val/results.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "617b8635b9dabf5a23e2d3e1c615c78587d46df7ab859488d29cb8f3553e1adf",
+      "staged_sha256": "617b8635b9dabf5a23e2d3e1c615c78587d46df7ab859488d29cb8f3553e1adf"
+    },
+    {
+      "dest": "evidence/aggregate/round4/historical/convnext/raw/seed43/test/provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/historical/convnext/raw/seed43/test/provenance.json",
+      "source_rel": "实验数据/round4/historical/convnext/raw/seed43/test/provenance.json",
+      "action": "transformed_label_normalized",
+      "source_sha256": "b52bbfbcf8a7ba05746e09c20eb48d9e8bf5685dd808f32b4491f2e70813d68b",
+      "staged_sha256": "6c780f9b59b2492a70462bc2fe37daf418092e43ed3a2391d5bbee7ac4ecd21b",
+      "note": "Source metadata used internal recipe tag model='r4_plain' for the historical ConvNeXt-T baseline checkpoint; normalized to convnext_tiny."
+    },
+    {
+      "dest": "evidence/aggregate/round4/historical/convnext/raw/seed43/test/results.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/historical/convnext/raw/seed43/test/results.json",
+      "source_rel": "实验数据/round4/historical/convnext/raw/seed43/test/results.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "47def4f1e1eb1b09bcc15f45d55c02ecd610879e35862283ac29e2beb83160dc",
+      "staged_sha256": "47def4f1e1eb1b09bcc15f45d55c02ecd610879e35862283ac29e2beb83160dc"
+    },
+    {
+      "dest": "evidence/aggregate/round4/historical/convnext/raw/seed43/val/provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/historical/convnext/raw/seed43/val/provenance.json",
+      "source_rel": "实验数据/round4/historical/convnext/raw/seed43/val/provenance.json",
+      "action": "transformed_label_normalized",
+      "source_sha256": "afbfa2ed8253e0e3997826c242b9a846f827870efb7c87df4cfb963b26e517ad",
+      "staged_sha256": "9aa6e4a401d4220c43b37f74e656b70ec45ddbd7e7eea98ba27fde89a1f5db0a",
+      "note": "Source metadata used internal recipe tag model='r4_plain' for the historical ConvNeXt-T baseline checkpoint; normalized to convnext_tiny."
+    },
+    {
+      "dest": "evidence/aggregate/round4/historical/convnext/raw/seed43/val/results.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/historical/convnext/raw/seed43/val/results.json",
+      "source_rel": "实验数据/round4/historical/convnext/raw/seed43/val/results.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "f294ba49d6c77cd38896e36ba65304355a516cd11095e694e2663cf36ef278f5",
+      "staged_sha256": "f294ba49d6c77cd38896e36ba65304355a516cd11095e694e2663cf36ef278f5"
+    },
+    {
+      "dest": "evidence/aggregate/round4/historical/convnext/raw/seed44/test/provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/historical/convnext/raw/seed44/test/provenance.json",
+      "source_rel": "实验数据/round4/historical/convnext/raw/seed44/test/provenance.json",
+      "action": "transformed_label_normalized",
+      "source_sha256": "4bb33d478dd871f704d9cd2452fd00458dd9702eaec4200f57fc93cb08ddd74a",
+      "staged_sha256": "c1965ec0a73c9987ffa878be73b7787f16d625f34de4b01d8ec1200730568eb6",
+      "note": "Source metadata used internal recipe tag model='r4_plain' for the historical ConvNeXt-T baseline checkpoint; normalized to convnext_tiny."
+    },
+    {
+      "dest": "evidence/aggregate/round4/historical/convnext/raw/seed44/test/results.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/historical/convnext/raw/seed44/test/results.json",
+      "source_rel": "实验数据/round4/historical/convnext/raw/seed44/test/results.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "383a0f3729fdd7333db73fcf71c28c52312c972bb75ed7588f5cfc1ef66c8fa0",
+      "staged_sha256": "383a0f3729fdd7333db73fcf71c28c52312c972bb75ed7588f5cfc1ef66c8fa0"
+    },
+    {
+      "dest": "evidence/aggregate/round4/historical/convnext/raw/seed44/val/provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/historical/convnext/raw/seed44/val/provenance.json",
+      "source_rel": "实验数据/round4/historical/convnext/raw/seed44/val/provenance.json",
+      "action": "transformed_label_normalized",
+      "source_sha256": "449688cd894401181991e266559a43fae2412a3eac3fb9872d222e4b04083ec6",
+      "staged_sha256": "dee0b01521bb8a49a33fcfc2e7e852fd4c0a4667ca01a0a9f11c46574a6a4d1c",
+      "note": "Source metadata used internal recipe tag model='r4_plain' for the historical ConvNeXt-T baseline checkpoint; normalized to convnext_tiny."
+    },
+    {
+      "dest": "evidence/aggregate/round4/historical/convnext/raw/seed44/val/results.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/historical/convnext/raw/seed44/val/results.json",
+      "source_rel": "实验数据/round4/historical/convnext/raw/seed44/val/results.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "c76ec854a2eb787302c8031c62750cd331bf05af450b3102d36eea64d27dc2df",
+      "staged_sha256": "c76ec854a2eb787302c8031c62750cd331bf05af450b3102d36eea64d27dc2df"
+    },
+    {
+      "dest": "evidence/aggregate/round4/historical/convnext/turns_gallery/seed42/test/provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/historical/convnext/turns_gallery/seed42/test/provenance.json",
+      "source_rel": "实验数据/round4/historical/convnext/turns_gallery/seed42/test/provenance.json",
+      "action": "transformed_label_normalized",
+      "source_sha256": "41696eabd04c67d33c13a474ea91617a05119f510f561fae7cede52d3f1a4b47",
+      "staged_sha256": "05c99420223f87789b915ac609d0351e219f30d22a35bdb9b8453fe78028bfa3",
+      "note": "Source metadata used internal recipe tag model='r4_plain' for the historical ConvNeXt-T baseline checkpoint; normalized to convnext_tiny."
+    },
+    {
+      "dest": "evidence/aggregate/round4/historical/convnext/turns_gallery/seed42/test/results.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/historical/convnext/turns_gallery/seed42/test/results.json",
+      "source_rel": "实验数据/round4/historical/convnext/turns_gallery/seed42/test/results.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "09d562e6c70983f6cbdf11a0f2f6a890b84dfcc885d21fe01983157cbf06de0b",
+      "staged_sha256": "09d562e6c70983f6cbdf11a0f2f6a890b84dfcc885d21fe01983157cbf06de0b"
+    },
+    {
+      "dest": "evidence/aggregate/round4/historical/convnext/turns_gallery/seed42/val/provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/historical/convnext/turns_gallery/seed42/val/provenance.json",
+      "source_rel": "实验数据/round4/historical/convnext/turns_gallery/seed42/val/provenance.json",
+      "action": "transformed_label_normalized",
+      "source_sha256": "7ebccc71c5df6549bcdb06066860e37d2f9c3371cb12b4b5584c2c0df604e1d8",
+      "staged_sha256": "fe6211c954404bdc92ef19a98bd565eb15c5a1a615008aca560fdf65586d241c",
+      "note": "Source metadata used internal recipe tag model='r4_plain' for the historical ConvNeXt-T baseline checkpoint; normalized to convnext_tiny."
+    },
+    {
+      "dest": "evidence/aggregate/round4/historical/convnext/turns_gallery/seed42/val/results.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/historical/convnext/turns_gallery/seed42/val/results.json",
+      "source_rel": "实验数据/round4/historical/convnext/turns_gallery/seed42/val/results.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "2a4a04c3fa7e6377d8ea17f35268295afb3d1fd02f6b7d5f1ce51119277ed80d",
+      "staged_sha256": "2a4a04c3fa7e6377d8ea17f35268295afb3d1fd02f6b7d5f1ce51119277ed80d"
+    },
+    {
+      "dest": "evidence/aggregate/round4/historical/convnext/turns_gallery/seed43/test/provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/historical/convnext/turns_gallery/seed43/test/provenance.json",
+      "source_rel": "实验数据/round4/historical/convnext/turns_gallery/seed43/test/provenance.json",
+      "action": "transformed_label_normalized",
+      "source_sha256": "f1b1fa19c39b07de2ee09d0963981617c7978cffc958b08ad35ff6e62738bdbd",
+      "staged_sha256": "37b7c4168da702630f47e0801962ab64d07fe66ca469e3add3d2f86d1c624c2d",
+      "note": "Source metadata used internal recipe tag model='r4_plain' for the historical ConvNeXt-T baseline checkpoint; normalized to convnext_tiny."
+    },
+    {
+      "dest": "evidence/aggregate/round4/historical/convnext/turns_gallery/seed43/test/results.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/historical/convnext/turns_gallery/seed43/test/results.json",
+      "source_rel": "实验数据/round4/historical/convnext/turns_gallery/seed43/test/results.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "52feaaa725a345d04c6f0f669bc962ae0299d802600700a90749f7159370bc4a",
+      "staged_sha256": "52feaaa725a345d04c6f0f669bc962ae0299d802600700a90749f7159370bc4a"
+    },
+    {
+      "dest": "evidence/aggregate/round4/historical/convnext/turns_gallery/seed43/val/provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/historical/convnext/turns_gallery/seed43/val/provenance.json",
+      "source_rel": "实验数据/round4/historical/convnext/turns_gallery/seed43/val/provenance.json",
+      "action": "transformed_label_normalized",
+      "source_sha256": "f51db8b4ea78a55569a763b0b4d2d7ce917b05552d20419db333d63f445c3ba1",
+      "staged_sha256": "bda121ea3e32ea0ef5ba5cc509dfc89594622039f8cff5f639c7b329e5a51bca",
+      "note": "Source metadata used internal recipe tag model='r4_plain' for the historical ConvNeXt-T baseline checkpoint; normalized to convnext_tiny."
+    },
+    {
+      "dest": "evidence/aggregate/round4/historical/convnext/turns_gallery/seed43/val/results.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/historical/convnext/turns_gallery/seed43/val/results.json",
+      "source_rel": "实验数据/round4/historical/convnext/turns_gallery/seed43/val/results.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "6147dcfe6c744bd7d28e14b38a7998b481e7fb8658bbfe91fc974fbf46bbf313",
+      "staged_sha256": "6147dcfe6c744bd7d28e14b38a7998b481e7fb8658bbfe91fc974fbf46bbf313"
+    },
+    {
+      "dest": "evidence/aggregate/round4/historical/convnext/turns_gallery/seed44/test/provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/historical/convnext/turns_gallery/seed44/test/provenance.json",
+      "source_rel": "实验数据/round4/historical/convnext/turns_gallery/seed44/test/provenance.json",
+      "action": "transformed_label_normalized",
+      "source_sha256": "ff9c928d8b21a9c8577e8aa760a2f01dbb1a245cd39de2e6455ed773644a9bac",
+      "staged_sha256": "ec0ff00daf01d6cfabbe7340fba8a53a429adbf7d651f7b6a110b0b7fea6c1bd",
+      "note": "Source metadata used internal recipe tag model='r4_plain' for the historical ConvNeXt-T baseline checkpoint; normalized to convnext_tiny."
+    },
+    {
+      "dest": "evidence/aggregate/round4/historical/convnext/turns_gallery/seed44/test/results.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/historical/convnext/turns_gallery/seed44/test/results.json",
+      "source_rel": "实验数据/round4/historical/convnext/turns_gallery/seed44/test/results.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "125ec8fac6704a70f61aac7564f85e87aba602e1382fb5cc6e0579d6c3fc9f08",
+      "staged_sha256": "125ec8fac6704a70f61aac7564f85e87aba602e1382fb5cc6e0579d6c3fc9f08"
+    },
+    {
+      "dest": "evidence/aggregate/round4/historical/convnext/turns_gallery/seed44/val/provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/historical/convnext/turns_gallery/seed44/val/provenance.json",
+      "source_rel": "实验数据/round4/historical/convnext/turns_gallery/seed44/val/provenance.json",
+      "action": "transformed_label_normalized",
+      "source_sha256": "4fbf7840afde834144b3667f37a2640de2ed9aff64a42c183235fb3eedae4fdd",
+      "staged_sha256": "a78f5a1881883b4e7d0f05b925b539d3b4c4e603101674fe94c41b9480668f96",
+      "note": "Source metadata used internal recipe tag model='r4_plain' for the historical ConvNeXt-T baseline checkpoint; normalized to convnext_tiny."
+    },
+    {
+      "dest": "evidence/aggregate/round4/historical/convnext/turns_gallery/seed44/val/results.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/historical/convnext/turns_gallery/seed44/val/results.json",
+      "source_rel": "实验数据/round4/historical/convnext/turns_gallery/seed44/val/results.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "a4482bfea09af7a4fd669bf78bd24b4131dd3aa703883dfd991b6b7afccfae76",
+      "staged_sha256": "a4482bfea09af7a4fd669bf78bd24b4131dd3aa703883dfd991b6b7afccfae76"
+    },
+    {
+      "dest": "evidence/aggregate/round4/historical/dsg/per_seed.csv",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/historical/dsg/per_seed.csv",
+      "source_rel": "实验数据/round4/historical/dsg/per_seed.csv",
+      "action": "copied_byte_identical",
+      "source_sha256": "b0aeb7c55746cef4b13668c50d8bdf37d3475445546885c6ad1c4fd5e1788a84",
+      "staged_sha256": "b0aeb7c55746cef4b13668c50d8bdf37d3475445546885c6ad1c4fd5e1788a84"
+    },
+    {
+      "dest": "evidence/aggregate/round4/historical/dsg/ranking.csv",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/historical/dsg/ranking.csv",
+      "source_rel": "实验数据/round4/historical/dsg/ranking.csv",
+      "action": "copied_byte_identical",
+      "source_sha256": "9eb17ce769a72e66f307517768aded73a1fba5880a9156a9f3faf1551eec830f",
+      "staged_sha256": "9eb17ce769a72e66f307517768aded73a1fba5880a9156a9f3faf1551eec830f"
+    },
+    {
+      "dest": "evidence/aggregate/round4/historical/dsg/raw/seed42/test/provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/historical/dsg/raw/seed42/test/provenance.json",
+      "source_rel": "实验数据/round4/historical/dsg/raw/seed42/test/provenance.json",
+      "action": "transformed_label_normalized",
+      "source_sha256": "ef41d45e64784f62bf01658405d33bda25c079c85afd16cc833d7f1c680ea1d8",
+      "staged_sha256": "a7bf41b04563b219d3ef69823b15fe0dfe0a77bbb13c5bdd473c515b428b2014",
+      "note": "Source metadata used internal recipe tag model='baseline' for the intermediate DSG-Net checkpoint (convnext_tiny_cle_oca_strip); normalized here so it is not confused with the ConvNeXt-T baseline."
+    },
+    {
+      "dest": "evidence/aggregate/round4/historical/dsg/raw/seed42/test/results.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/historical/dsg/raw/seed42/test/results.json",
+      "source_rel": "实验数据/round4/historical/dsg/raw/seed42/test/results.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "9c73ed69360ec52e04be0229d6e99b8f86b602e0647346b541843c71de55e68b",
+      "staged_sha256": "9c73ed69360ec52e04be0229d6e99b8f86b602e0647346b541843c71de55e68b"
+    },
+    {
+      "dest": "evidence/aggregate/round4/historical/dsg/raw/seed42/val/provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/historical/dsg/raw/seed42/val/provenance.json",
+      "source_rel": "实验数据/round4/historical/dsg/raw/seed42/val/provenance.json",
+      "action": "transformed_label_normalized",
+      "source_sha256": "f1d3b8c704a3aa2bea5649c7d7d41cdf12b7be9dbc88571baf8b96c68f89c45c",
+      "staged_sha256": "523fea8e7b170df2839759b7f7680377dca9400ae8921aabcdaf10d21f6ed819",
+      "note": "Source metadata used internal recipe tag model='baseline' for the intermediate DSG-Net checkpoint (convnext_tiny_cle_oca_strip); normalized here so it is not confused with the ConvNeXt-T baseline."
+    },
+    {
+      "dest": "evidence/aggregate/round4/historical/dsg/raw/seed42/val/results.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/historical/dsg/raw/seed42/val/results.json",
+      "source_rel": "实验数据/round4/historical/dsg/raw/seed42/val/results.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "eae358f92ef9978cc71a09c739f96662d3f1bd1995e93ad582d0567789b69c5f",
+      "staged_sha256": "eae358f92ef9978cc71a09c739f96662d3f1bd1995e93ad582d0567789b69c5f"
+    },
+    {
+      "dest": "evidence/aggregate/round4/historical/dsg/raw/seed43/test/provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/historical/dsg/raw/seed43/test/provenance.json",
+      "source_rel": "实验数据/round4/historical/dsg/raw/seed43/test/provenance.json",
+      "action": "transformed_label_normalized",
+      "source_sha256": "9574d5d9d7ebf21b7b2ba93a64a83b7624d755f5d284d98adedb1c8e470f7294",
+      "staged_sha256": "35cd8f1f6e7c44a085ca25770f5c3ccdb3da7a2d951df0a234ab923d4786be26",
+      "note": "Source metadata used internal recipe tag model='baseline' for the intermediate DSG-Net checkpoint (convnext_tiny_cle_oca_strip); normalized here so it is not confused with the ConvNeXt-T baseline."
+    },
+    {
+      "dest": "evidence/aggregate/round4/historical/dsg/raw/seed43/test/results.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/historical/dsg/raw/seed43/test/results.json",
+      "source_rel": "实验数据/round4/historical/dsg/raw/seed43/test/results.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "c7c68a0c2dc99119a1d24ccb2097ce314c3385a1f3bff4d5a0212cfa6c0947d3",
+      "staged_sha256": "c7c68a0c2dc99119a1d24ccb2097ce314c3385a1f3bff4d5a0212cfa6c0947d3"
+    },
+    {
+      "dest": "evidence/aggregate/round4/historical/dsg/raw/seed43/val/provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/historical/dsg/raw/seed43/val/provenance.json",
+      "source_rel": "实验数据/round4/historical/dsg/raw/seed43/val/provenance.json",
+      "action": "transformed_label_normalized",
+      "source_sha256": "4ae4a848a23a6ef6c224513d8e0d0fe304e360f03f4f77e29717728a01c42aef",
+      "staged_sha256": "edd3258ea95c887bd653b2bff3b2566232227dae0b1969d4f716e16ef9dd4fdd",
+      "note": "Source metadata used internal recipe tag model='baseline' for the intermediate DSG-Net checkpoint (convnext_tiny_cle_oca_strip); normalized here so it is not confused with the ConvNeXt-T baseline."
+    },
+    {
+      "dest": "evidence/aggregate/round4/historical/dsg/raw/seed43/val/results.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/historical/dsg/raw/seed43/val/results.json",
+      "source_rel": "实验数据/round4/historical/dsg/raw/seed43/val/results.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "6037d8f3df4d039c6b408198e4ab43544c60abaf9e8d6b1974142628acc9c91d",
+      "staged_sha256": "6037d8f3df4d039c6b408198e4ab43544c60abaf9e8d6b1974142628acc9c91d"
+    },
+    {
+      "dest": "evidence/aggregate/round4/historical/dsg/raw/seed44/test/provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/historical/dsg/raw/seed44/test/provenance.json",
+      "source_rel": "实验数据/round4/historical/dsg/raw/seed44/test/provenance.json",
+      "action": "transformed_label_normalized",
+      "source_sha256": "dbfa55ab2d5ec92be05eeb051325092c823789cb00d6a8b41e14a1c3ab8eeba7",
+      "staged_sha256": "859861b20a775a9f25a83e40e441225adf3bd36c96a0d9c5eb328e8fac5a1646",
+      "note": "Source metadata used internal recipe tag model='baseline' for the intermediate DSG-Net checkpoint (convnext_tiny_cle_oca_strip); normalized here so it is not confused with the ConvNeXt-T baseline."
+    },
+    {
+      "dest": "evidence/aggregate/round4/historical/dsg/raw/seed44/test/results.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/historical/dsg/raw/seed44/test/results.json",
+      "source_rel": "实验数据/round4/historical/dsg/raw/seed44/test/results.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "4d105e92bd88f89df3ad2d2ffeff1caf8642c6b88f4c057da9a91dcc3e8342cb",
+      "staged_sha256": "4d105e92bd88f89df3ad2d2ffeff1caf8642c6b88f4c057da9a91dcc3e8342cb"
+    },
+    {
+      "dest": "evidence/aggregate/round4/historical/dsg/raw/seed44/val/provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/historical/dsg/raw/seed44/val/provenance.json",
+      "source_rel": "实验数据/round4/historical/dsg/raw/seed44/val/provenance.json",
+      "action": "transformed_label_normalized",
+      "source_sha256": "2824a88768bdc499513743f5a1d3a7e5434f3ec4e7d80e2a18741ac28877edbf",
+      "staged_sha256": "34c7498812bcc765bf1da37cee3294cf551569a5c494a23e57a346c27536f926",
+      "note": "Source metadata used internal recipe tag model='baseline' for the intermediate DSG-Net checkpoint (convnext_tiny_cle_oca_strip); normalized here so it is not confused with the ConvNeXt-T baseline."
+    },
+    {
+      "dest": "evidence/aggregate/round4/historical/dsg/raw/seed44/val/results.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/historical/dsg/raw/seed44/val/results.json",
+      "source_rel": "实验数据/round4/historical/dsg/raw/seed44/val/results.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "8fdbecb8b20763f6c959599207fa98cd5e645e708764519b4a877e8b946cd2e5",
+      "staged_sha256": "8fdbecb8b20763f6c959599207fa98cd5e645e708764519b4a877e8b946cd2e5"
+    },
+    {
+      "dest": "evidence/aggregate/round4/historical/dsg/turns_gallery/seed42/test/provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/historical/dsg/turns_gallery/seed42/test/provenance.json",
+      "source_rel": "实验数据/round4/historical/dsg/turns_gallery/seed42/test/provenance.json",
+      "action": "transformed_label_normalized",
+      "source_sha256": "d94d9c19940049bbb7281efd879c924e09e9f960b8222bdcf2349b1ad854b617",
+      "staged_sha256": "7f5165002078f1225fb2f32ad57b07ce3e4823d283943069dfefe667669849aa",
+      "note": "Source metadata used internal recipe tag model='baseline' for the intermediate DSG-Net checkpoint (convnext_tiny_cle_oca_strip); normalized here so it is not confused with the ConvNeXt-T baseline."
+    },
+    {
+      "dest": "evidence/aggregate/round4/historical/dsg/turns_gallery/seed42/test/results.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/historical/dsg/turns_gallery/seed42/test/results.json",
+      "source_rel": "实验数据/round4/historical/dsg/turns_gallery/seed42/test/results.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "ebf5e825ffd18413989975ae458fd4d9b10da287cbad3260a3c674256f8ccb00",
+      "staged_sha256": "ebf5e825ffd18413989975ae458fd4d9b10da287cbad3260a3c674256f8ccb00"
+    },
+    {
+      "dest": "evidence/aggregate/round4/historical/dsg/turns_gallery/seed42/val/provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/historical/dsg/turns_gallery/seed42/val/provenance.json",
+      "source_rel": "实验数据/round4/historical/dsg/turns_gallery/seed42/val/provenance.json",
+      "action": "transformed_label_normalized",
+      "source_sha256": "8a2364599da2bd2113a714edc355dbebbb63dfc21795e1ff31d3fcb3de1d390d",
+      "staged_sha256": "ad008922e6c822bf5a1095e273f593f5291bba6d1c2b06107916e6eaeb2eb883",
+      "note": "Source metadata used internal recipe tag model='baseline' for the intermediate DSG-Net checkpoint (convnext_tiny_cle_oca_strip); normalized here so it is not confused with the ConvNeXt-T baseline."
+    },
+    {
+      "dest": "evidence/aggregate/round4/historical/dsg/turns_gallery/seed42/val/results.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/historical/dsg/turns_gallery/seed42/val/results.json",
+      "source_rel": "实验数据/round4/historical/dsg/turns_gallery/seed42/val/results.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "ee76ef4ea21d0660b6590856fdec0b8e7b60880229160364d4f3ebb92ea42b3b",
+      "staged_sha256": "ee76ef4ea21d0660b6590856fdec0b8e7b60880229160364d4f3ebb92ea42b3b"
+    },
+    {
+      "dest": "evidence/aggregate/round4/historical/dsg/turns_gallery/seed43/test/provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/historical/dsg/turns_gallery/seed43/test/provenance.json",
+      "source_rel": "实验数据/round4/historical/dsg/turns_gallery/seed43/test/provenance.json",
+      "action": "transformed_label_normalized",
+      "source_sha256": "480541daad9874c228dbbfa74f811f41aa78340598357a2b1920ea72e2839ef0",
+      "staged_sha256": "b2f99c295adfbff4762ad123fcf94c5bb24ff91b6272c6ce68a9b45d10fab644",
+      "note": "Source metadata used internal recipe tag model='baseline' for the intermediate DSG-Net checkpoint (convnext_tiny_cle_oca_strip); normalized here so it is not confused with the ConvNeXt-T baseline."
+    },
+    {
+      "dest": "evidence/aggregate/round4/historical/dsg/turns_gallery/seed43/test/results.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/historical/dsg/turns_gallery/seed43/test/results.json",
+      "source_rel": "实验数据/round4/historical/dsg/turns_gallery/seed43/test/results.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "25af2374c927db5fd7125c0d15483f57c5ac5f4dabd82cc82c00e7c78ba14e5e",
+      "staged_sha256": "25af2374c927db5fd7125c0d15483f57c5ac5f4dabd82cc82c00e7c78ba14e5e"
+    },
+    {
+      "dest": "evidence/aggregate/round4/historical/dsg/turns_gallery/seed43/val/provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/historical/dsg/turns_gallery/seed43/val/provenance.json",
+      "source_rel": "实验数据/round4/historical/dsg/turns_gallery/seed43/val/provenance.json",
+      "action": "transformed_label_normalized",
+      "source_sha256": "a29905fb11a2aed818c6b713034d997c3c052a3a9690009e9ff7c6ad9cf82fc3",
+      "staged_sha256": "eb087a54e57b241f81efd244079804e0aa1640d41dd7709a84b89e86a885ea49",
+      "note": "Source metadata used internal recipe tag model='baseline' for the intermediate DSG-Net checkpoint (convnext_tiny_cle_oca_strip); normalized here so it is not confused with the ConvNeXt-T baseline."
+    },
+    {
+      "dest": "evidence/aggregate/round4/historical/dsg/turns_gallery/seed43/val/results.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/historical/dsg/turns_gallery/seed43/val/results.json",
+      "source_rel": "实验数据/round4/historical/dsg/turns_gallery/seed43/val/results.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "0fbfda62c948f0a68e222a3d1a37b90572cdb9149637a0bca228e36e4abe2106",
+      "staged_sha256": "0fbfda62c948f0a68e222a3d1a37b90572cdb9149637a0bca228e36e4abe2106"
+    },
+    {
+      "dest": "evidence/aggregate/round4/historical/dsg/turns_gallery/seed44/test/provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/historical/dsg/turns_gallery/seed44/test/provenance.json",
+      "source_rel": "实验数据/round4/historical/dsg/turns_gallery/seed44/test/provenance.json",
+      "action": "transformed_label_normalized",
+      "source_sha256": "2ad8465396f66cf33180b94d99839125fbfc6c3615555017880fd7883f6a44b3",
+      "staged_sha256": "d720d8d044e46bd2a791ad60f260908f8a157ef89e05d94af711daa5b1a9f29c",
+      "note": "Source metadata used internal recipe tag model='baseline' for the intermediate DSG-Net checkpoint (convnext_tiny_cle_oca_strip); normalized here so it is not confused with the ConvNeXt-T baseline."
+    },
+    {
+      "dest": "evidence/aggregate/round4/historical/dsg/turns_gallery/seed44/test/results.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/historical/dsg/turns_gallery/seed44/test/results.json",
+      "source_rel": "实验数据/round4/historical/dsg/turns_gallery/seed44/test/results.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "e7e157d2ba76545665f9b0ab92688b4c14f8b3a212dd2001007fe46c6821f307",
+      "staged_sha256": "e7e157d2ba76545665f9b0ab92688b4c14f8b3a212dd2001007fe46c6821f307"
+    },
+    {
+      "dest": "evidence/aggregate/round4/historical/dsg/turns_gallery/seed44/val/provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/historical/dsg/turns_gallery/seed44/val/provenance.json",
+      "source_rel": "实验数据/round4/historical/dsg/turns_gallery/seed44/val/provenance.json",
+      "action": "transformed_label_normalized",
+      "source_sha256": "e0ec1d1a202b9fc71488396c6bc1804c6066f474e5355410dd3cb567ca826e99",
+      "staged_sha256": "2f2503088c8c49f5e71621883c94d638ab01817f78a2a5a0a0f0ab060450f85e",
+      "note": "Source metadata used internal recipe tag model='baseline' for the intermediate DSG-Net checkpoint (convnext_tiny_cle_oca_strip); normalized here so it is not confused with the ConvNeXt-T baseline."
+    },
+    {
+      "dest": "evidence/aggregate/round4/historical/dsg/turns_gallery/seed44/val/results.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/historical/dsg/turns_gallery/seed44/val/results.json",
+      "source_rel": "实验数据/round4/historical/dsg/turns_gallery/seed44/val/results.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "4978c24580769c9c702aea3a5e6d20e6ca73663f5928436a64042a27a656d2b8",
+      "staged_sha256": "4978c24580769c9c702aea3a5e6d20e6ca73663f5928436a64042a27a656d2b8"
+    },
+    {
+      "dest": "evidence/aggregate/round4/historical/manifest.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/historical/manifest.json",
+      "source_rel": "实验数据/round4/historical/manifest.json",
+      "action": "transformed_sanitized",
+      "source_sha256": "6d775f4485717b654c74ae511bbcfdc00b6e7833b530e50bcfd7c3ee2cc3a5ca",
+      "staged_sha256": "5f342e9b8a492c2b0d8e99475fb50479afebdd63aa1702c7e454eb006e5629b5",
+      "note": "Removed one sample filename from byte_mismatches; replaced lists with counts."
+    },
+    {
+      "dest": "evidence/aggregate/round4/historical/paired_raw.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/historical/paired_raw.json",
+      "source_rel": "实验数据/round4/historical/paired_raw.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "7e186865a6cee8a142a5cadc1b3605f1bbb749551355b669bb04709b4fe6709d",
+      "staged_sha256": "7e186865a6cee8a142a5cadc1b3605f1bbb749551355b669bb04709b4fe6709d"
+    },
+    {
+      "dest": "evidence/aggregate/round4/interpolated_checkpoint_sources.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/interpolated_checkpoint_sources.json",
+      "source_rel": "实验数据/round4/interpolated_checkpoint_sources.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "c17d63408a472bc9b4799a13c749aa76888b5e8cbcf03bbaa04e114cecc24e95",
+      "staged_sha256": "c17d63408a472bc9b4799a13c749aa76888b5e8cbcf03bbaa04e114cecc24e95"
+    },
+    {
+      "dest": "evidence/aggregate/round4/selected/base/cap0.775_penalty0.075_gate0.998_balanced_k36/seed42/val/provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/selected/base/cap0.775_penalty0.075_gate0.998_balanced_k36/seed42/val/provenance.json",
+      "source_rel": "实验数据/round4/selected/base/cap0.775_penalty0.075_gate0.998_balanced_k36/seed42/val/provenance.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "c2980690a1953787008d2efabb0f9ae4d86cdf1886beb5c7fcf7034739821e88",
+      "staged_sha256": "c2980690a1953787008d2efabb0f9ae4d86cdf1886beb5c7fcf7034739821e88"
+    },
+    {
+      "dest": "evidence/aggregate/round4/selected/base/cap0.775_penalty0.075_gate0.998_balanced_k36/seed43/val/provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/selected/base/cap0.775_penalty0.075_gate0.998_balanced_k36/seed43/val/provenance.json",
+      "source_rel": "实验数据/round4/selected/base/cap0.775_penalty0.075_gate0.998_balanced_k36/seed43/val/provenance.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "0d8f28ccc953e1bbffaaf81ed59da364f36f4a5253b74bb66e8e3d00a2416efb",
+      "staged_sha256": "0d8f28ccc953e1bbffaaf81ed59da364f36f4a5253b74bb66e8e3d00a2416efb"
+    },
+    {
+      "dest": "evidence/aggregate/round4/selected/base/cap0.775_penalty0.075_gate0.998_balanced_k36/seed44/val/provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/selected/base/cap0.775_penalty0.075_gate0.998_balanced_k36/seed44/val/provenance.json",
+      "source_rel": "实验数据/round4/selected/base/cap0.775_penalty0.075_gate0.998_balanced_k36/seed44/val/provenance.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "33855a629aa05c4ef97abc472a11234002e42a6490d0b02fe89b97474ef45fb1",
+      "staged_sha256": "33855a629aa05c4ef97abc472a11234002e42a6490d0b02fe89b97474ef45fb1"
+    },
+    {
+      "dest": "evidence/aggregate/round4/selected/bootstrap_vs_convnext.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/selected/bootstrap_vs_convnext.json",
+      "source_rel": "实验数据/round4/selected/bootstrap_vs_convnext.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "82ae1b9aa16504bbd45ab467e44a691a0e89872e208849eb7b42795714378eaf",
+      "staged_sha256": "82ae1b9aa16504bbd45ab467e44a691a0e89872e208849eb7b42795714378eaf"
+    },
+    {
+      "dest": "evidence/aggregate/round4/selected/bootstrap_vs_round3.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/selected/bootstrap_vs_round3.json",
+      "source_rel": "实验数据/round4/selected/bootstrap_vs_round3.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "97886397ae4e91343112eadcc7cd5092994142d3a4a0dbfd89a579ba298dec93",
+      "staged_sha256": "97886397ae4e91343112eadcc7cd5092994142d3a4a0dbfd89a579ba298dec93"
+    },
+    {
+      "dest": "evidence/aggregate/round4/selected/final_affine/fit/seed42/val/provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/selected/final_affine/fit/seed42/val/provenance.json",
+      "source_rel": "实验数据/round4/selected/final_affine/fit/seed42/val/provenance.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "02f8d5589b7df9b277f9a93770accd188ec9c96d79e93060e361788654dbcb3f",
+      "staged_sha256": "02f8d5589b7df9b277f9a93770accd188ec9c96d79e93060e361788654dbcb3f"
+    },
+    {
+      "dest": "evidence/aggregate/round4/selected/final_affine/fit/seed43/val/provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/selected/final_affine/fit/seed43/val/provenance.json",
+      "source_rel": "实验数据/round4/selected/final_affine/fit/seed43/val/provenance.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "ed597be63d6137c270ec959b4db5130bd3d46d30cf5c67906151fbca79610cc4",
+      "staged_sha256": "ed597be63d6137c270ec959b4db5130bd3d46d30cf5c67906151fbca79610cc4"
+    },
+    {
+      "dest": "evidence/aggregate/round4/selected/final_affine/fit/seed44/val/provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/selected/final_affine/fit/seed44/val/provenance.json",
+      "source_rel": "实验数据/round4/selected/final_affine/fit/seed44/val/provenance.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "59462dbbfb61c2c3a091f76390b8479e872b820bc78a4771e012a4bcda6e4d61",
+      "staged_sha256": "59462dbbfb61c2c3a091f76390b8479e872b820bc78a4771e012a4bcda6e4d61"
+    },
+    {
+      "dest": "evidence/aggregate/round4/selected/final_affine/live/seed42/test/provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/selected/final_affine/live/seed42/test/provenance.json",
+      "source_rel": "实验数据/round4/selected/final_affine/live/seed42/test/provenance.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "ba8b605a315d8fba5b1351eccab3554d47669002e1a4239da8b3ade0d3bc53f8",
+      "staged_sha256": "ba8b605a315d8fba5b1351eccab3554d47669002e1a4239da8b3ade0d3bc53f8"
+    },
+    {
+      "dest": "evidence/aggregate/round4/selected/final_affine/live/seed42/test/results.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/selected/final_affine/live/seed42/test/results.json",
+      "source_rel": "实验数据/round4/selected/final_affine/live/seed42/test/results.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "9693087d38c8eb99b62739d2e5ef2e18f9d46076bd5f05610420b60474656b6f",
+      "staged_sha256": "9693087d38c8eb99b62739d2e5ef2e18f9d46076bd5f05610420b60474656b6f"
+    },
+    {
+      "dest": "evidence/aggregate/round4/selected/final_affine/live/seed42/val/provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/selected/final_affine/live/seed42/val/provenance.json",
+      "source_rel": "实验数据/round4/selected/final_affine/live/seed42/val/provenance.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "e0076e1c35fa1a0d4cc294afbee36c5d9b864aa38c6ae6543ce92b99145c4672",
+      "staged_sha256": "e0076e1c35fa1a0d4cc294afbee36c5d9b864aa38c6ae6543ce92b99145c4672"
+    },
+    {
+      "dest": "evidence/aggregate/round4/selected/final_affine/live/seed42/val/results.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/selected/final_affine/live/seed42/val/results.json",
+      "source_rel": "实验数据/round4/selected/final_affine/live/seed42/val/results.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "45ccab6665fd89133dde15bd45174bb772590882cd3bb2a274900271a27e7f95",
+      "staged_sha256": "45ccab6665fd89133dde15bd45174bb772590882cd3bb2a274900271a27e7f95"
+    },
+    {
+      "dest": "evidence/aggregate/round4/selected/final_affine/live/seed43/test/provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/selected/final_affine/live/seed43/test/provenance.json",
+      "source_rel": "实验数据/round4/selected/final_affine/live/seed43/test/provenance.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "6d0c817efb4e1ab4a1816beb4536b905dfdd842309a07a49bc9422d0183a5a6f",
+      "staged_sha256": "6d0c817efb4e1ab4a1816beb4536b905dfdd842309a07a49bc9422d0183a5a6f"
+    },
+    {
+      "dest": "evidence/aggregate/round4/selected/final_affine/live/seed43/test/results.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/selected/final_affine/live/seed43/test/results.json",
+      "source_rel": "实验数据/round4/selected/final_affine/live/seed43/test/results.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "47919bf53caee1b828903d519e4c275d70d51dc269dcfccb9ac513f80d0373ae",
+      "staged_sha256": "47919bf53caee1b828903d519e4c275d70d51dc269dcfccb9ac513f80d0373ae"
+    },
+    {
+      "dest": "evidence/aggregate/round4/selected/final_affine/live/seed43/val/provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/selected/final_affine/live/seed43/val/provenance.json",
+      "source_rel": "实验数据/round4/selected/final_affine/live/seed43/val/provenance.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "09f4396628b5545cbf25bafc608595fc4441921c539e9d8593f6383df3447ef8",
+      "staged_sha256": "09f4396628b5545cbf25bafc608595fc4441921c539e9d8593f6383df3447ef8"
+    },
+    {
+      "dest": "evidence/aggregate/round4/selected/final_affine/live/seed43/val/results.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/selected/final_affine/live/seed43/val/results.json",
+      "source_rel": "实验数据/round4/selected/final_affine/live/seed43/val/results.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "6854bbefbebd641e4ecf9f427943d195871a0949575a5ad2cdddec60fae88de0",
+      "staged_sha256": "6854bbefbebd641e4ecf9f427943d195871a0949575a5ad2cdddec60fae88de0"
+    },
+    {
+      "dest": "evidence/aggregate/round4/selected/final_affine/live/seed44/test/provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/selected/final_affine/live/seed44/test/provenance.json",
+      "source_rel": "实验数据/round4/selected/final_affine/live/seed44/test/provenance.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "662e6f6691508f129772f664ce190252657560a89c42c32d0168f1c2861e3486",
+      "staged_sha256": "662e6f6691508f129772f664ce190252657560a89c42c32d0168f1c2861e3486"
+    },
+    {
+      "dest": "evidence/aggregate/round4/selected/final_affine/live/seed44/test/results.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/selected/final_affine/live/seed44/test/results.json",
+      "source_rel": "实验数据/round4/selected/final_affine/live/seed44/test/results.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "321c28e3768c624178b5b1fc7ad52eb46356c56384e290bc75e1e760e72c271b",
+      "staged_sha256": "321c28e3768c624178b5b1fc7ad52eb46356c56384e290bc75e1e760e72c271b"
+    },
+    {
+      "dest": "evidence/aggregate/round4/selected/final_affine/live/seed44/val/provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/selected/final_affine/live/seed44/val/provenance.json",
+      "source_rel": "实验数据/round4/selected/final_affine/live/seed44/val/provenance.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "f7371ea53b9a79234334adf28155ac0684e6c7d401f2bd00579a3d917f8688bc",
+      "staged_sha256": "f7371ea53b9a79234334adf28155ac0684e6c7d401f2bd00579a3d917f8688bc"
+    },
+    {
+      "dest": "evidence/aggregate/round4/selected/final_affine/live/seed44/val/results.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/selected/final_affine/live/seed44/val/results.json",
+      "source_rel": "实验数据/round4/selected/final_affine/live/seed44/val/results.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "d307f09025bf0f9719db023de4042c6cca982de290aa67e1c022e3a9bd531d09",
+      "staged_sha256": "d307f09025bf0f9719db023de4042c6cca982de290aa67e1c022e3a9bd531d09"
+    },
+    {
+      "dest": "evidence/aggregate/round4/selected/final_affine/result_manifest.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/selected/final_affine/result_manifest.json",
+      "source_rel": "实验数据/round4/selected/final_affine/result_manifest.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "2fa55c1f1ec04b1d5e00f9fdba8e588792098fa076b4c0edc34ca77946aa94ce",
+      "staged_sha256": "2fa55c1f1ec04b1d5e00f9fdba8e588792098fa076b4c0edc34ca77946aa94ce"
+    },
+    {
+      "dest": "evidence/aggregate/round4/selected/fit/seed42/val/provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/selected/fit/seed42/val/provenance.json",
+      "source_rel": "实验数据/round4/selected/fit/seed42/val/provenance.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "0c26d3edc693bba1b21690528facf9837964c7955e0ecd90bd21267dfc691473",
+      "staged_sha256": "0c26d3edc693bba1b21690528facf9837964c7955e0ecd90bd21267dfc691473"
+    },
+    {
+      "dest": "evidence/aggregate/round4/selected/fit/seed43/val/provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/selected/fit/seed43/val/provenance.json",
+      "source_rel": "实验数据/round4/selected/fit/seed43/val/provenance.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "da2ec76557e6086c8ef19707fb4d7e446ef3de730ec7a3299fae87623c4e8646",
+      "staged_sha256": "da2ec76557e6086c8ef19707fb4d7e446ef3de730ec7a3299fae87623c4e8646"
+    },
+    {
+      "dest": "evidence/aggregate/round4/selected/fit/seed44/val/provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/selected/fit/seed44/val/provenance.json",
+      "source_rel": "实验数据/round4/selected/fit/seed44/val/provenance.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "a86621c59c8cc8eafd287946c449cacfef7577e376d61abf1916843235804baa",
+      "staged_sha256": "a86621c59c8cc8eafd287946c449cacfef7577e376d61abf1916843235804baa"
+    },
+    {
+      "dest": "evidence/aggregate/round4/selected/live/seed42/test/provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/selected/live/seed42/test/provenance.json",
+      "source_rel": "实验数据/round4/selected/live/seed42/test/provenance.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "1c731b77f28cf8bb152b4b189019f19a76d01f8e8ab29545e56549fa4092b2e5",
+      "staged_sha256": "1c731b77f28cf8bb152b4b189019f19a76d01f8e8ab29545e56549fa4092b2e5"
+    },
+    {
+      "dest": "evidence/aggregate/round4/selected/live/seed42/test/results.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/selected/live/seed42/test/results.json",
+      "source_rel": "实验数据/round4/selected/live/seed42/test/results.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "3e887c1e243d6771ad9263db2d626e5f5142ac599434b1308cb88d2af65b8e5e",
+      "staged_sha256": "3e887c1e243d6771ad9263db2d626e5f5142ac599434b1308cb88d2af65b8e5e"
+    },
+    {
+      "dest": "evidence/aggregate/round4/selected/live/seed42/val/provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/selected/live/seed42/val/provenance.json",
+      "source_rel": "实验数据/round4/selected/live/seed42/val/provenance.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "56e262715370ccdb97d53a45e94f1209ec1e25cc218727548a87ede6ed2c6d1b",
+      "staged_sha256": "56e262715370ccdb97d53a45e94f1209ec1e25cc218727548a87ede6ed2c6d1b"
+    },
+    {
+      "dest": "evidence/aggregate/round4/selected/live/seed42/val/results.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/selected/live/seed42/val/results.json",
+      "source_rel": "实验数据/round4/selected/live/seed42/val/results.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "ee7f183187bc128b8f14a7202691f9f073fca9466529058886de30366579cdfc",
+      "staged_sha256": "ee7f183187bc128b8f14a7202691f9f073fca9466529058886de30366579cdfc"
+    },
+    {
+      "dest": "evidence/aggregate/round4/selected/live/seed43/test/provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/selected/live/seed43/test/provenance.json",
+      "source_rel": "实验数据/round4/selected/live/seed43/test/provenance.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "d8d8d8603c11c562f1dd29a934c1da07a5a85ddfad1e2c0fd285c74f9f7d22cf",
+      "staged_sha256": "d8d8d8603c11c562f1dd29a934c1da07a5a85ddfad1e2c0fd285c74f9f7d22cf"
+    },
+    {
+      "dest": "evidence/aggregate/round4/selected/live/seed43/test/results.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/selected/live/seed43/test/results.json",
+      "source_rel": "实验数据/round4/selected/live/seed43/test/results.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "378803a802486ddb4094837549ab1a24ad967ab4a267684ae0cb9e795d9287dd",
+      "staged_sha256": "378803a802486ddb4094837549ab1a24ad967ab4a267684ae0cb9e795d9287dd"
+    },
+    {
+      "dest": "evidence/aggregate/round4/selected/live/seed43/val/provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/selected/live/seed43/val/provenance.json",
+      "source_rel": "实验数据/round4/selected/live/seed43/val/provenance.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "4887549f3d01d488533d608cb7ec4e658b9f73bbfd99823c1074677358fcba67",
+      "staged_sha256": "4887549f3d01d488533d608cb7ec4e658b9f73bbfd99823c1074677358fcba67"
+    },
+    {
+      "dest": "evidence/aggregate/round4/selected/live/seed43/val/results.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/selected/live/seed43/val/results.json",
+      "source_rel": "实验数据/round4/selected/live/seed43/val/results.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "4fcce2b39b3610c93e1b9900ae6f5b66ffcc4dcadb7615374f9d48295864df06",
+      "staged_sha256": "4fcce2b39b3610c93e1b9900ae6f5b66ffcc4dcadb7615374f9d48295864df06"
+    },
+    {
+      "dest": "evidence/aggregate/round4/selected/live/seed44/test/provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/selected/live/seed44/test/provenance.json",
+      "source_rel": "实验数据/round4/selected/live/seed44/test/provenance.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "74c75c283208a1ddcddf9f31d3220a402b3773248ef9771abbd313b1fc70b952",
+      "staged_sha256": "74c75c283208a1ddcddf9f31d3220a402b3773248ef9771abbd313b1fc70b952"
+    },
+    {
+      "dest": "evidence/aggregate/round4/selected/live/seed44/test/results.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/selected/live/seed44/test/results.json",
+      "source_rel": "实验数据/round4/selected/live/seed44/test/results.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "673f6d6d161712a1b8414ce9cd70abab3811967abc564facfb10451be6fcd8c6",
+      "staged_sha256": "673f6d6d161712a1b8414ce9cd70abab3811967abc564facfb10451be6fcd8c6"
+    },
+    {
+      "dest": "evidence/aggregate/round4/selected/live/seed44/val/provenance.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/selected/live/seed44/val/provenance.json",
+      "source_rel": "实验数据/round4/selected/live/seed44/val/provenance.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "5c03efb4e1f2db28c4a9b4b529394470da32a494b4e1c7a3c937eaf8d845eb80",
+      "staged_sha256": "5c03efb4e1f2db28c4a9b4b529394470da32a494b4e1c7a3c937eaf8d845eb80"
+    },
+    {
+      "dest": "evidence/aggregate/round4/selected/live/seed44/val/results.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/selected/live/seed44/val/results.json",
+      "source_rel": "实验数据/round4/selected/live/seed44/val/results.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "81f1078b40a7192bb91e9fc615d725f488ba23bdbfe26ae84a43c72a282827ff",
+      "staged_sha256": "81f1078b40a7192bb91e9fc615d725f488ba23bdbfe26ae84a43c72a282827ff"
+    },
+    {
+      "dest": "evidence/aggregate/round4/selected/paired_vs_round3.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/selected/paired_vs_round3.json",
+      "source_rel": "实验数据/round4/selected/paired_vs_round3.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "20b89244d43a4ebd20cb0b7910084f55ceec355afffd627a157d4bdd6aed8187",
+      "staged_sha256": "20b89244d43a4ebd20cb0b7910084f55ceec355afffd627a157d4bdd6aed8187"
+    },
+    {
+      "dest": "evidence/aggregate/round4/selected/result_manifest.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/selected/result_manifest.json",
+      "source_rel": "实验数据/round4/selected/result_manifest.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "fa7fec6d99f80ca2b0659ad3f90c9fd9d2b2af9752ec8ea01d87b0b723858d88",
+      "staged_sha256": "fa7fec6d99f80ca2b0659ad3f90c9fd9d2b2af9752ec8ea01d87b0b723858d88"
+    },
+    {
+      "dest": "evidence/aggregate/指标总表.csv",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/指标总表.csv",
+      "source_rel": "实验数据/指标总表.csv",
+      "action": "copied_byte_identical",
+      "source_sha256": "e68060a099e683fe419c4e7a43b5c1fdc09dfe1e6b0cb26a7d16ea128e858e91",
+      "staged_sha256": "e68060a099e683fe419c4e7a43b5c1fdc09dfe1e6b0cb26a7d16ea128e858e91"
+    },
+    {
+      "dest": "evidence/aggregate/迁移复现校验.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/迁移复现校验.json",
+      "source_rel": "实验数据/迁移复现校验.json",
+      "action": "copied_byte_identical",
+      "source_sha256": "0edebf6af9d36267c1810097571994e746e7f9630307d1386b41d072f04990cc",
+      "staged_sha256": "0edebf6af9d36267c1810097571994e746e7f9630307d1386b41d072f04990cc"
+    },
+    {
+      "dest": "evidence/aggregate/逐种子对比.csv",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/逐种子对比.csv",
+      "source_rel": "实验数据/逐种子对比.csv",
+      "action": "copied_byte_identical",
+      "source_sha256": "be4a5c67df4a370f198b78f0a9f94fd700677e84f0f0577fff7b2bf64acc521c",
+      "staged_sha256": "be4a5c67df4a370f198b78f0a9f94fd700677e84f0f0577fff7b2bf64acc521c"
+    },
+    {
+      "dest": "evidence/aggregate/round4/final/stop_summary.json",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/final/stop.json",
+      "source_rel": "实验数据/round4/final/stop.json",
+      "action": "transformed_summary",
+      "source_sha256": "aa1c931c2942cce9b3af8cf23241f25d07565ca94de0f85431918940620beb60",
+      "staged_sha256": "2049dc77d4e3dac542f06d9bce354fabdd33333b548b6075148232e4c563fd73",
+      "note": "Original stop.json excluded because it contains process ids/commands; safe aggregate counts retained."
+    },
+    {
+      "dest": "evidence/优化说明.md",
+      "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/优化说明.md",
+      "source_rel": "优化说明.md",
+      "action": "copied_byte_identical",
+      "source_sha256": "5cc366b6c8d1953e0b7c502e8191821b2ff625e8f07fa53ae43b99ed454693a3",
+      "staged_sha256": "5cc366b6c8d1953e0b7c502e8191821b2ff625e8f07fa53ae43b99ed454693a3"
+    }
+  ],
+  "excluded": [
+    {
+      "pattern": "实验数据/**/predictions.csv",
+      "count": 42,
+      "reason": "Individual-level rows with image paths and per-image probabilities; excluded from public repository."
+    },
+    {
+      "pattern": "实验数据/round4/final/stop.json",
+      "count": 1,
+      "reason": "Process ids, command lines, and absolute working directories; replaced by stop_summary.json."
+    },
+    {
+      "pattern": "DSG-Net-copy/runs/**, DSG-Net-copy/audit/**, DSG-Net-copy/experiment_data/**",
+      "reason": "Raw run trees, feature banks/checkpoints, logs, audit per-image predictions, and duplicate legacy CSVs were not copied. Selected aggregate summaries are in evidence/aggregate/."
+    },
+    {
+      "pattern": "**/*.pth, **/*.pt, **/*.npz, data/images",
+      "reason": "Model weights, feature banks, datasets, and images are external resources and are not part of this repository."
+    },
+    {
+      "pattern": "**/__pycache__/**, **/*.pyc, **/.git/**",
+      "reason": "Caches and nested Git metadata excluded; local repository has its own single .git."
+    },
+    {
+      "path": "DSG-Net-copy/docs/writing/**",
+      "reason": "Unrelated unpublished prior manuscript drafting artifacts; excluded from public release."
+    },
+    {
+      "path": "DSG-Net/docs/writing/**",
+      "reason": "Unrelated unpublished prior manuscript drafting artifacts; excluded from public release."
+    },
+    {
+      "pattern": "tests/**",
+      "reason": "Temporary local validation scripts used during preparation were removed from the deliverable; checks were run and summarized in documentation."
+    }
+  ]
+}

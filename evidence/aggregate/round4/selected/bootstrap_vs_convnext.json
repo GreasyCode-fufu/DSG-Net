@@ -1,0 +1,18 @@
+{
+  "candidate": "audit/round4/selected/live",
+  "baseline": "audit/round4/historical/convnext/raw",
+  "fixed_seeds": [
+    42,
+    43,
+    44
+  ],
+  "resampling_unit": "test image, shared across seeds; stratified by true class",
+  "resamples": 10000,
+  "bootstrap_seed": 42,
+  "test_delta_macro_f1_pp": 1.6428650765407005,
+  "descriptive_percentile_interval_95_pp": [
+    0.7327210778947157,
+    2.5635299278341668
+  ],
+  "interpretation": "Descriptive within the reused selection split, not independent generalization evidence"
+}

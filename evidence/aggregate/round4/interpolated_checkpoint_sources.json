@@ -1,0 +1,53 @@
+[
+  {
+    "seed": 42,
+    "weight_alpha": 0.35,
+    "historical_checkpoint": "/data/cle/auto/codex/Classification/weights/cle_auto/DSG_oca_strip_s42/convnext_tiny_cle_oca_strip/model_best.pth",
+    "historical_sha256": "7dea79d4fb497f3b03aa9dd07d741b886d6d2e8975eabc0edc20b06207db113c",
+    "independent_full_decay_checkpoint": "/data/cle/auto/prueNetwork/DSG-Net-copy/runs/r2_full/training/r2_full_decay/seed42/r2_full_decay/model_best.pth",
+    "independent_sha256": "b52d67d3111d1523e05f41d8dc2532d588cd41c7140592be87dab60f04c8c16c",
+    "interpolated_checkpoint": "/data/cle/auto/prueNetwork/DSG-Net-copy/runs/round4/historical_blend_grid/r2_full_decay_all_0.35/seed42/model_best.pth",
+    "interpolated_sha256": "0ab5ab7208a15b98b29b64e4a3adefef211bf9af732cae7b3ae2d74588af3028",
+    "tensor_exact_reconstruction": true,
+    "total_parameters": 27861027,
+    "fitted_gallery_sha256": "efae9711b6f5e17d457f61a734fa71a265cbb62f48bc86fe94cdd949253547a9",
+    "fitted_subtype_trust": [
+      0.6612969426155381,
+      0.0
+    ]
+  },
+  {
+    "seed": 43,
+    "weight_alpha": 0.65,
+    "historical_checkpoint": "/data/cle/auto/codex/Classification/weights/cle_auto/DSG_oca_strip_s43/convnext_tiny_cle_oca_strip/model_best.pth",
+    "historical_sha256": "b6c21d43388284a1b4f13aa53ce2d1a89998615759bb8736dc6ee3f27486021f",
+    "independent_full_decay_checkpoint": "/data/cle/auto/prueNetwork/DSG-Net-copy/runs/r2_full/training/r2_full_decay/seed43/r2_full_decay/model_best.pth",
+    "independent_sha256": "d498c635a100c9a05b2c035e5654a36307330a3d7c4a8bb852bc81a8cfe87028",
+    "interpolated_checkpoint": "/data/cle/auto/prueNetwork/DSG-Net-copy/runs/round4/historical_blend_grid/r2_full_decay_all_0.65/seed43/model_best.pth",
+    "interpolated_sha256": "4ce4bba6b25996e639642df9bda534f35528e53fec346abda9ab4f0b49de40c5",
+    "tensor_exact_reconstruction": true,
+    "total_parameters": 27861027,
+    "fitted_gallery_sha256": "691326bedc1de300aa64d7eeb2d57e4239cdaff4af3b4c8748d514f6de9d3fda",
+    "fitted_subtype_trust": [
+      0.37086464508834943,
+      0.0
+    ]
+  },
+  {
+    "seed": 44,
+    "weight_alpha": 0.65,
+    "historical_checkpoint": "/data/cle/auto/codex/Classification/weights/cle_auto/DSG_oca_strip_s44/convnext_tiny_cle_oca_strip/model_best.pth",
+    "historical_sha256": "d388711cb6fb7a202b2fb6f50dadf0e1713abfed200aada7d1dafad91da33322",
+    "independent_full_decay_checkpoint": "/data/cle/auto/prueNetwork/DSG-Net-copy/runs/round3/train_controls/training/r2_full_decay/seed44/r2_full_decay/model_best.pth",
+    "independent_sha256": "6400a4ca34830ee4f96d162ef1f673a01c774128fa86485e6a2526bb67780df5",
+    "interpolated_checkpoint": "/data/cle/auto/prueNetwork/DSG-Net-copy/runs/round4/historical_blend_grid/r2_full_decay_all_0.65/seed44/model_best.pth",
+    "interpolated_sha256": "10b698507de728851c6e35de153280417404f96dac05445077037548e969ead8",
+    "tensor_exact_reconstruction": true,
+    "total_parameters": 27861027,
+    "fitted_gallery_sha256": "cd3c243ac817f604b538babad1df18f648b1bf39ceb0fcb94c9dbcb5f4188558",
+    "fitted_subtype_trust": [
+      0.6840093462716099,
+      0.0
+    ]
+  }
+]

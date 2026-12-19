@@ -1,0 +1,27 @@
+{
+  "checkpoint": "/data/cle/auto/codex/Classification/weights/cle_auto/DSG_oca_strip_s44/convnext_tiny_cle_oca_strip/model_best.pth",
+  "checkpoint_sha256": "d388711cb6fb7a202b2fb6f50dadf0e1713abfed200aada7d1dafad91da33322",
+  "seed": 44,
+  "split": "val",
+  "model": "original_dsg_oca_strip",
+  "norm_source": "run_meta.json(imagenet)",
+  "view_bank_sha256": "eb5f17c1646c4b8a88e3b8bfdaf6818ebb7f953976173e279e46440569dc650c",
+  "fusion": {
+    "method": "cosine",
+    "graph_k": 24,
+    "strength": 0.0,
+    "trust": "fixed",
+    "neighbors": 36,
+    "bandwidth": "adaptive"
+  },
+  "parameters": {
+    "trust": [
+      0.30011937786736265,
+      0.0
+    ],
+    "adjusted_fraction": 0.117096018735363,
+    "train_sha256": "bf8f872741fd3461e13f6058da1c9b7e8ee4f231a08daab129b667edb2e531c3",
+    "independent_queries": true
+  },
+  "_staging_label_normalization": "Source metadata used internal recipe tag model='baseline' for the intermediate DSG-Net checkpoint (convnext_tiny_cle_oca_strip); normalized here so it is not confused with the ConvNeXt-T baseline."
+}

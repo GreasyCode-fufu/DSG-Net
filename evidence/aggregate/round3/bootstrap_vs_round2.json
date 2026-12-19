@@ -1,0 +1,18 @@
+{
+  "candidate": "runs/round3/live_orthogonal_initial",
+  "baseline": "runs/round2/live_multiview",
+  "fixed_seeds": [
+    42,
+    43,
+    44
+  ],
+  "resampling_unit": "test image, shared across seeds; stratified by true class",
+  "resamples": 10000,
+  "bootstrap_seed": 42,
+  "test_delta_macro_f1_pp": 0.12138336701184027,
+  "descriptive_percentile_interval_95_pp": [
+    -0.11116846054708501,
+    0.3629446513106563
+  ],
+  "interpretation": "Descriptive within the reused selection split, not independent generalization evidence"
+}

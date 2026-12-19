@@ -1,0 +1,177 @@
+[
+  {
+    "batch": "r2_cross",
+    "recipe": "r2_cross_joint",
+    "complete_splits_by_seed": {
+      "42": [
+        "val",
+        "test"
+      ],
+      "43": [
+        "val",
+        "test"
+      ]
+    }
+  },
+  {
+    "batch": "r2_cross",
+    "recipe": "r2_cross_mixed_joint",
+    "complete_splits_by_seed": {
+      "42": [
+        "val",
+        "test"
+      ],
+      "43": [
+        "val",
+        "test"
+      ]
+    }
+  },
+  {
+    "batch": "r2_cross",
+    "recipe": "r2_cross_self",
+    "complete_splits_by_seed": {
+      "42": [
+        "val",
+        "test"
+      ],
+      "43": [
+        "val",
+        "test"
+      ],
+      "44": []
+    }
+  },
+  {
+    "batch": "r2_cross",
+    "recipe": "r2_cross_tail",
+    "complete_splits_by_seed": {
+      "42": [
+        "val",
+        "test"
+      ],
+      "43": [
+        "val",
+        "test"
+      ]
+    }
+  },
+  {
+    "batch": "r2_full",
+    "recipe": "r2_full_decay",
+    "complete_splits_by_seed": {
+      "42": [
+        "val",
+        "test"
+      ],
+      "43": [
+        "val",
+        "test"
+      ],
+      "44": []
+    }
+  },
+  {
+    "batch": "r2_full",
+    "recipe": "r2_full_joint",
+    "complete_splits_by_seed": {
+      "42": [
+        "val",
+        "test"
+      ]
+    }
+  },
+  {
+    "batch": "r2_full",
+    "recipe": "r2_full_reference",
+    "complete_splits_by_seed": {
+      "42": [
+        "val",
+        "test"
+      ],
+      "43": [
+        "val",
+        "test"
+      ]
+    }
+  },
+  {
+    "batch": "r2_hard",
+    "recipe": "r2_hard_tail",
+    "complete_splits_by_seed": {
+      "42": []
+    }
+  },
+  {
+    "batch": "r2_hard",
+    "recipe": "r2_hard_uniform",
+    "complete_splits_by_seed": {
+      "42": []
+    }
+  },
+  {
+    "batch": "r2_high",
+    "recipe": "r2_high_dose",
+    "complete_splits_by_seed": {
+      "42": [
+        "val",
+        "test"
+      ],
+      "43": [
+        "val",
+        "test"
+      ],
+      "44": []
+    }
+  },
+  {
+    "batch": "r2_high",
+    "recipe": "r2_high_joint",
+    "complete_splits_by_seed": {
+      "42": [
+        "val",
+        "test"
+      ],
+      "43": [
+        "val",
+        "test"
+      ]
+    }
+  },
+  {
+    "batch": "r2_high",
+    "recipe": "r2_high_oca",
+    "complete_splits_by_seed": {
+      "42": [
+        "val",
+        "test"
+      ],
+      "43": [
+        "val",
+        "test"
+      ],
+      "44": []
+    }
+  },
+  {
+    "batch": "r2_memory_train",
+    "recipe": "r2_memory_distill",
+    "complete_splits_by_seed": {
+      "42": []
+    }
+  },
+  {
+    "batch": "r2_relations",
+    "recipe": "r2_rel_joint",
+    "complete_splits_by_seed": {
+      "42": [
+        "val",
+        "test"
+      ],
+      "43": [
+        "val",
+        "test"
+      ]
+    }
+  }
+]

@@ -1,0 +1,120 @@
+[
+  {
+    "family": "historical",
+    "architecture": "r4_historical_dose",
+    "evaluable": {
+      "42": [
+        "val",
+        "test"
+      ]
+    }
+  },
+  {
+    "family": "matched",
+    "architecture": "r4_dose",
+    "evaluable": {
+      "42": [
+        "val",
+        "test"
+      ],
+      "43": [
+        "val",
+        "test"
+      ]
+    }
+  },
+  {
+    "family": "matched",
+    "architecture": "r4_dihedral",
+    "evaluable": {
+      "42": [
+        "val",
+        "test"
+      ]
+    }
+  },
+  {
+    "family": "matched",
+    "architecture": "r4_dihedral_joint",
+    "evaluable": {
+      "42": [
+        "val",
+        "test"
+      ]
+    }
+  },
+  {
+    "family": "matched",
+    "architecture": "r4_prior",
+    "evaluable": {
+      "42": [
+        "val",
+        "test"
+      ],
+      "43": [
+        "val",
+        "test"
+      ]
+    }
+  },
+  {
+    "family": "matched",
+    "architecture": "r4_prior_joint",
+    "evaluable": {}
+  },
+  {
+    "family": "same_loader",
+    "architecture": "r4_plain",
+    "evaluable": {
+      "42": [
+        "val",
+        "test"
+      ]
+    }
+  },
+  {
+    "family": "same_loader",
+    "architecture": "r4_dsg",
+    "evaluable": {
+      "42": [
+        "val",
+        "test"
+      ]
+    }
+  },
+  {
+    "family": "same_loader",
+    "architecture": "r4_joint",
+    "evaluable": {
+      "42": [
+        "val",
+        "test"
+      ]
+    }
+  },
+  {
+    "family": "distillation",
+    "architecture": "r4_distill_raw",
+    "evaluable": {
+      "42": [
+        "val",
+        "test"
+      ]
+    }
+  },
+  {
+    "family": "equivariance",
+    "architecture": "r4_equiv_control",
+    "evaluable": {}
+  },
+  {
+    "family": "equivariance",
+    "architecture": "r4_equiv_map",
+    "evaluable": {}
+  },
+  {
+    "family": "equivariance",
+    "architecture": "r4_equiv_joint",
+    "evaluable": {}
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "dataset": "/home/login/data/cle/auto/ZCode/Classification/datasets/cle_ac_v1",
+  "split_class_counts": {
+    "train": {
+      "Benign_lesions": 830,
+      "Malignant_lesions": 371,
+      "body_of_stomach_normal": 876
+    },
+    "val": {
+      "Benign_lesions": 195,
+      "Malignant_lesions": 79,
+      "body_of_stomach_normal": 153
+    },
+    "test": {
+      "Benign_lesions": 208,
+      "Malignant_lesions": 176,
+      "body_of_stomach_normal": 192
+    }
+  },
+  "cross_split_exact_byte_groups": 0,
+  "cross_split_filename_suffix_groups": 0
+}

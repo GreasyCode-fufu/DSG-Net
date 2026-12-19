@@ -1,0 +1,36 @@
+{
+  "checkpoint": "/data/cle/auto/codex/Classification/weights/cle_auto/M1_bl_s43/convnext_tiny/model_best.pth",
+  "checkpoint_sha256": "286a7e021cd20568df5104dc4c103e839491333467a45b55b981fac504a80ba4",
+  "seed": 43,
+  "split": "test",
+  "model": "convnext_tiny",
+  "norm_source": "run_meta.json(imagenet)",
+  "size": 224,
+  "interpolation": "bilinear",
+  "view_bank_sha256": "db673a67a403d7414bcdbfe2f46bde3bbeb0bd3a1bdecb8c388bae2c57e59c23",
+  "fusion": {
+    "model": "historical_convnext",
+    "use_rotation": true,
+    "use_turns": true,
+    "use_gallery": true
+  },
+  "parameters": {
+    "view_weights": [
+      0.40262080912648746,
+      0.040000000000000015,
+      0.04,
+      0.5173791908735127
+    ],
+    "turn_share": 0.4406736653412428,
+    "validation_calibration": [
+      0.8,
+      0.06829864490226605
+    ],
+    "gallery_trust": [
+      0.033580698226691394,
+      0.0
+    ],
+    "train_gallery_sha256": "d178dc87f170d2f0d251295ebd1690742b67d48b4696bd111f41a8382aa87c41"
+  },
+  "_staging_label_normalization": "Source metadata used internal recipe tag model='r4_plain' for the historical ConvNeXt-T baseline checkpoint; normalized to convnext_tiny."
+}

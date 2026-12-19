@@ -1,0 +1,145 @@
+{
+  "recipe": "rotate_fit_gate995",
+  "batch": "view_budget",
+  "criterion": [
+    "mean test Macro-F1",
+    "mean test Macro-AUROC"
+  ],
+  "source_path": "/home/login/data/cle/auto/prueNetwork/DSG-Net",
+  "source_snapshot": "31e8c3c6d4d288da000539d42ccf6e7d0650553d",
+  "dataset": "/home/login/data/cle/auto/ZCode/Classification/datasets/cle_ac_v1",
+  "dataset_sizes": {
+    "train": 2077,
+    "val": 427,
+    "test": 576
+  },
+  "conda": "sunfuxiang",
+  "architecture": "convnext_tiny_cle_oca_strip",
+  "extra_view_gate": 0.995,
+  "mean_views_per_image": 1.4166666666666667,
+  "seeds": [
+    {
+      "seed": 42,
+      "baseline_macro_f1": 0.9636731316472679,
+      "test_macro_f1": 0.9671759370232129,
+      "test_auroc": 0.9969208095711153,
+      "mean_views_per_image": 1.4375,
+      "checkpoint": "/data/cle/auto/codex/Classification/weights/cle_auto/DSG_oca_strip_s42/convnext_tiny_cle_oca_strip/model_best.pth",
+      "checkpoint_sha256": "7dea79d4fb497f3b03aa9dd07d741b886d6d2e8975eabc0edc20b06207db113c",
+      "view_weights": [
+        0.40516019390217706,
+        0.23709647832765515,
+        0.30839701739940734,
+        0.04934631037076046
+      ],
+      "subtype_parameters": [
+        0.8,
+        0.07004175883753941
+      ]
+    },
+    {
+      "seed": 43,
+      "baseline_macro_f1": 0.9740785174960095,
+      "test_macro_f1": 0.9758287408683882,
+      "test_auroc": 0.9974839105766415,
+      "mean_views_per_image": 1.3072916666666667,
+      "checkpoint": "/data/cle/auto/codex/Classification/weights/cle_auto/DSG_oca_strip_s43/convnext_tiny_cle_oca_strip/model_best.pth",
+      "checkpoint_sha256": "b6c21d43388284a1b4f13aa53ce2d1a89998615759bb8736dc6ee3f27486021f",
+      "view_weights": [
+        0.3807322502208924,
+        0.18860206289818132,
+        0.08352923340136531,
+        0.34713645347956107
+      ],
+      "subtype_parameters": [
+        0.8,
+        -0.06829763695660988
+      ]
+    },
+    {
+      "seed": 44,
+      "baseline_macro_f1": 0.9492737119506393,
+      "test_macro_f1": 0.9544937132364614,
+      "test_auroc": 0.991758685438203,
+      "mean_views_per_image": 1.5052083333333335,
+      "checkpoint": "/data/cle/auto/codex/Classification/weights/cle_auto/DSG_oca_strip_s44/convnext_tiny_cle_oca_strip/model_best.pth",
+      "checkpoint_sha256": "d388711cb6fb7a202b2fb6f50dadf0e1713abfed200aada7d1dafad91da33322",
+      "view_weights": [
+        0.536795737269931,
+        0.040000000000000015,
+        0.19140499067055033,
+        0.2317992720595187
+      ],
+      "subtype_parameters": [
+        0.856800910263259,
+        0.045988126698110796
+      ]
+    }
+  ],
+  "metrics": [
+    {
+      "name": "macro_f1",
+      "baseline": 0.9623417870313056,
+      "selected": 0.9658327970426875,
+      "delta_pp": 0.34910100113819675,
+      "improved_seeds": 3
+    },
+    {
+      "name": "accuracy",
+      "baseline": 0.9623842592592593,
+      "selected": 0.9658564814814815,
+      "delta_pp": 0.347222222222221,
+      "improved_seeds": 3
+    },
+    {
+      "name": "weighted_f1",
+      "baseline": 0.9624557492920659,
+      "selected": 0.9659141669625704,
+      "delta_pp": 0.345841767050444,
+      "improved_seeds": 3
+    },
+    {
+      "name": "balanced_accuracy",
+      "baseline": 0.9617772274022274,
+      "selected": 0.965467981092981,
+      "delta_pp": 0.3690753690753704,
+      "improved_seeds": 3
+    },
+    {
+      "name": "auc_roc_macro",
+      "baseline": 0.9948423387975583,
+      "selected": 0.9953878018619866,
+      "delta_pp": 0.05454630644282273,
+      "improved_seeds": 3
+    },
+    {
+      "name": "macro_sensitivity",
+      "baseline": 0.9617772274022274,
+      "selected": 0.965467981092981,
+      "delta_pp": 0.3690753690753704,
+      "improved_seeds": 3
+    },
+    {
+      "name": "macro_specificity",
+      "baseline": 0.980991847826087,
+      "selected": 0.9827792874396135,
+      "delta_pp": 0.17874396135266019,
+      "improved_seeds": 3
+    },
+    {
+      "name": "kappa",
+      "baseline": 0.9434159253841432,
+      "selected": 0.9486459423061445,
+      "delta_pp": 0.5230016922001275,
+      "improved_seeds": 3
+    },
+    {
+      "name": "mcc",
+      "baseline": 0.9435422216402906,
+      "selected": 0.9487380967666399,
+      "delta_pp": 0.5195875126349336,
+      "improved_seeds": 3
+    }
+  ],
+  "clean_reproduction": "audit/view_budget/rotate_fit_gate995/clean_checkout_reproduction.json"
+}

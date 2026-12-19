@@ -1,0 +1,86 @@
+{
+  "macro_f1": 0.9523829959876471,
+  "overall_accuracy": 0.953125,
+  "auc_roc_macro": 0.9950736845949567,
+  "auc_pr_macro": 0.9897527908529818,
+  "weighted_f1": 0.9528420276966787,
+  "balanced_accuracy": 0.9506604506604507,
+  "kappa": 0.9293758628206059,
+  "mcc": 0.9302970602328249,
+  "macro_precision": 0.9561431623931624,
+  "macro_recall": 0.9506604506604507,
+  "macro_sensitivity": 0.9506604506604507,
+  "macro_specificity": 0.9760250603864735,
+  "weighted_precision": 0.9545272435897435,
+  "weighted_recall": 0.953125,
+  "per_class": {
+    "Benign_lesions": {
+      "precision": 0.9230769230769231,
+      "recall": 0.9807692307692307,
+      "sensitivity": 0.9807692307692307,
+      "specificity": 0.9538043478260869,
+      "f1": 0.951048951048951,
+      "npv": 0.9887323943661972,
+      "tp": 204,
+      "fp": 17,
+      "tn": 351,
+      "fn": 4,
+      "support": 208
+    },
+    "Malignant_lesions": {
+      "precision": 0.98125,
+      "recall": 0.8920454545454546,
+      "sensitivity": 0.8920454545454546,
+      "specificity": 0.9925,
+      "f1": 0.9345238095238095,
+      "npv": 0.9543269230769231,
+      "tp": 157,
+      "fp": 3,
+      "tn": 397,
+      "fn": 19,
+      "support": 176
+    },
+    "body_of_stomach_normal": {
+      "precision": 0.9641025641025641,
+      "recall": 0.9791666666666666,
+      "sensitivity": 0.9791666666666666,
+      "specificity": 0.9817708333333334,
+      "f1": 0.9715762273901809,
+      "npv": 0.989501312335958,
+      "tp": 188,
+      "fp": 7,
+      "tn": 377,
+      "fn": 4,
+      "support": 192
+    }
+  },
+  "confusion_matrix": [
+    [
+      204,
+      3,
+      1
+    ],
+    [
+      13,
+      157,
+      6
+    ],
+    [
+      4,
+      0,
+      188
+    ]
+  ],
+  "auc_roc_per_class": {
+    "Benign_lesions": 0.9940948996655519,
+    "Malignant_lesions": 0.9927130681818181,
+    "body_of_stomach_normal": 0.9984130859375
+  },
+  "auc_pr_per_class": {
+    "Benign_lesions": 0.9915292714965835,
+    "Malignant_lesions": 0.9808581448006001,
+    "body_of_stomach_normal": 0.9968709562617615
+  },
+  "n_total": 576,
+  "mean_views_per_image": 1.0
+}

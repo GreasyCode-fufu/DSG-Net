@@ -1,0 +1,16 @@
+{
+  "_sanitization": {
+    "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/final/stop.json",
+    "reason": "Original contains process ids, command lines, and working directories; only aggregate counts and session fields are retained."
+  },
+  "reason": "user_requested",
+  "five_hour_window": {
+    "usedPercent": 96,
+    "windowDurationMins": 300,
+    "resetsAt": 1796646389
+  },
+  "registered_count": 64,
+  "stopped_verified_tree_count": 45,
+  "still_alive_count": 0,
+  "retained_for_verification_count": 1
+}

@@ -1,0 +1,47 @@
+{
+  "seed": 44,
+  "split": "test",
+  "checkpoint": "/data/cle/auto/codex/Classification/weights/cle_auto/DSG_oca_strip_s44/convnext_tiny_cle_oca_strip/model_best.pth",
+  "checkpoint_sha256": "d388711cb6fb7a202b2fb6f50dadf0e1713abfed200aada7d1dafad91da33322",
+  "norm_source": "run_meta.json(imagenet)",
+  "model": "original_dsg_oca_strip",
+  "view_bank_sha256": null,
+  "fusion": {
+    "views": [
+      "quarter_turn",
+      "three_quarter_turn"
+    ],
+    "pooling": "supplement",
+    "target": "both",
+    "graph": "cosine",
+    "threshold": 0.97,
+    "neighbors": 36,
+    "bandwidth": "adaptive"
+  },
+  "parameters": {
+    "graph": {
+      "method": "cosine",
+      "graph_k": 24,
+      "strength": 0.0,
+      "trust": "fixed",
+      "neighbors": 36,
+      "bandwidth": "adaptive"
+    },
+    "graph_trust": [
+      0.2588805689173542,
+      0.0
+    ],
+    "orthogonal_weight": 0.3490300570483543,
+    "orthogonal_provenance": "runs/round3/orthogonal_grid/turns_supplement_both_cosine_0.97",
+    "companion_provenance": "",
+    "train_sha256": "bf8f872741fd3461e13f6058da1c9b7e8ee4f231a08daab129b667edb2e531c3",
+    "gallery_sha256": "4f80d22d4889d7ce8016998cf2ddacd768debdf647f297a5c11b96ae1310995c",
+    "companion_trust": [
+      0.0,
+      0.0
+    ],
+    "companion_checkpoint_sha256": null,
+    "actual_companion_forward_count": 0
+  },
+  "_staging_label_normalization": "Source metadata used internal recipe tag model='baseline' for the intermediate DSG-Net checkpoint (convnext_tiny_cle_oca_strip); normalized here so it is not confused with the ConvNeXt-T baseline."
+}

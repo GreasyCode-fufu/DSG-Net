@@ -1,0 +1,86 @@
+{
+  "macro_f1": 0.9634342215603667,
+  "overall_accuracy": 0.9635416666666666,
+  "auc_roc_macro": 0.9928674949968258,
+  "auc_pr_macro": 0.9858338673219511,
+  "weighted_f1": 0.9636346783909333,
+  "balanced_accuracy": 0.9639058857808859,
+  "kappa": 0.9452173913043478,
+  "mcc": 0.9452988501498089,
+  "macro_precision": 0.9631380364399748,
+  "macro_recall": 0.9639058857808859,
+  "macro_sensitivity": 0.9639058857808859,
+  "macro_specificity": 0.9818855676328503,
+  "weighted_precision": 0.9638956462260171,
+  "weighted_recall": 0.9635416666666666,
+  "per_class": {
+    "Benign_lesions": {
+      "precision": 0.9609756097560975,
+      "recall": 0.9471153846153846,
+      "sensitivity": 0.9471153846153846,
+      "specificity": 0.9782608695652174,
+      "f1": 0.9539951573849879,
+      "npv": 0.9703504043126685,
+      "tp": 197,
+      "fp": 8,
+      "tn": 360,
+      "fn": 11,
+      "support": 208
+    },
+    "Malignant_lesions": {
+      "precision": 0.9337016574585635,
+      "recall": 0.9602272727272727,
+      "sensitivity": 0.9602272727272727,
+      "specificity": 0.97,
+      "f1": 0.9467787114845938,
+      "npv": 0.9822784810126582,
+      "tp": 169,
+      "fp": 12,
+      "tn": 388,
+      "fn": 7,
+      "support": 176
+    },
+    "body_of_stomach_normal": {
+      "precision": 0.9947368421052631,
+      "recall": 0.984375,
+      "sensitivity": 0.984375,
+      "specificity": 0.9973958333333334,
+      "f1": 0.9895287958115183,
+      "npv": 0.9922279792746114,
+      "tp": 189,
+      "fp": 1,
+      "tn": 383,
+      "fn": 3,
+      "support": 192
+    }
+  },
+  "confusion_matrix": [
+    [
+      197,
+      11,
+      0
+    ],
+    [
+      6,
+      169,
+      1
+    ],
+    [
+      2,
+      1,
+      189
+    ]
+  ],
+  "auc_roc_per_class": {
+    "Benign_lesions": 0.9892741429765887,
+    "Malignant_lesions": 0.9898437499999999,
+    "body_of_stomach_normal": 0.9994845920138888
+  },
+  "auc_pr_per_class": {
+    "Benign_lesions": 0.9847582833776924,
+    "Malignant_lesions": 0.9737416536892025,
+    "body_of_stomach_normal": 0.9990016648989583
+  },
+  "n_total": 576,
+  "mean_views_per_image": 1.7413194444444444
+}

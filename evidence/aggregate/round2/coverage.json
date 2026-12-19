@@ -1,0 +1,8 @@
+{
+  "ranked_including_previous_reference": 1070,
+  "new_complete_configurations": 1069,
+  "new_completed_seed_split_evaluations": 6414,
+  "physical_round2_experiment_logs": "runs/round2 and runs/r2_*",
+  "configuration_rows_excluded_as_partial": 14,
+  "stop_record": "audit/round2/stop.json"
+}

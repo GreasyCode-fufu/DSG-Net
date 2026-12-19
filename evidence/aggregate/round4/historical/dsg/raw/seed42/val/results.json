@@ -1,0 +1,86 @@
+{
+  "macro_f1": 0.9820774463631606,
+  "overall_accuracy": 0.9859484777517564,
+  "auc_roc_macro": 0.9987134718911236,
+  "auc_pr_macro": 0.9957872496356002,
+  "weighted_f1": 0.9858942496112117,
+  "balanced_accuracy": 0.9797035594503948,
+  "kappa": 0.9776092010277744,
+  "mcc": 0.9776454574253834,
+  "macro_precision": 0.9845738018326852,
+  "macro_recall": 0.9797035594503948,
+  "macro_sensitivity": 0.9797035594503948,
+  "macro_specificity": 0.9923371647509578,
+  "weighted_precision": 0.9859219229159433,
+  "weighted_recall": 0.9859484777517564,
+  "per_class": {
+    "Benign_lesions": {
+      "precision": 0.9796954314720813,
+      "recall": 0.9897435897435898,
+      "sensitivity": 0.9897435897435898,
+      "specificity": 0.9827586206896551,
+      "f1": 0.9846938775510204,
+      "npv": 0.991304347826087,
+      "tp": 193,
+      "fp": 4,
+      "tn": 228,
+      "fn": 2,
+      "support": 195
+    },
+    "Malignant_lesions": {
+      "precision": 0.974025974025974,
+      "recall": 0.9493670886075949,
+      "sensitivity": 0.9493670886075949,
+      "specificity": 0.9942528735632183,
+      "f1": 0.9615384615384615,
+      "npv": 0.9885714285714285,
+      "tp": 75,
+      "fp": 2,
+      "tn": 346,
+      "fn": 4,
+      "support": 79
+    },
+    "body_of_stomach_normal": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "sensitivity": 1.0,
+      "specificity": 1.0,
+      "f1": 1.0,
+      "npv": 1.0,
+      "tp": 153,
+      "fp": 0,
+      "tn": 274,
+      "fn": 0,
+      "support": 153
+    }
+  },
+  "confusion_matrix": [
+    [
+      193,
+      2,
+      0
+    ],
+    [
+      4,
+      75,
+      0
+    ],
+    [
+      0,
+      0,
+      153
+    ]
+  ],
+  "auc_roc_per_class": {
+    "Benign_lesions": 0.9985411140583554,
+    "Malignant_lesions": 0.9975993016150152,
+    "body_of_stomach_normal": 1.0
+  },
+  "auc_pr_per_class": {
+    "Benign_lesions": 0.9983631811793879,
+    "Malignant_lesions": 0.9889985677274128,
+    "body_of_stomach_normal": 0.9999999999999999
+  },
+  "n_total": 427,
+  "mean_views_per_image": 1.0
+}

@@ -1,0 +1,135 @@
+{
+  "complete": 533,
+  "partial": 11,
+  "best": {
+    "family": "orthogonal_grid",
+    "recipe": "turns_supplement_both_cosine_0.97",
+    "macro_f1": 0.9705602527875016,
+    "overall_accuracy": 0.970486111111111,
+    "weighted_f1": 0.9705562084144541,
+    "balanced_accuracy": 0.9708098614348615,
+    "auc_roc_macro": 0.9959416049063071,
+    "macro_sensitivity": 0.9708098614348615,
+    "macro_specificity": 0.9852546296296296,
+    "kappa": 0.9556417096957279,
+    "mcc": 0.9557007800583898,
+    "views": 1.4953703703703705,
+    "val_macro_f1": 0.9802958717156811,
+    "delta_macro_f1_pp": 0.12138336701184027,
+    "delta_auc_pp": 0.008087772085174638
+  },
+  "previous": {
+    "family": "round2",
+    "recipe": "weighted_views_36_fixed",
+    "macro_f1": 0.9693464191173832,
+    "overall_accuracy": 0.9693287037037037,
+    "weighted_f1": 0.9693812332258962,
+    "balanced_accuracy": 0.9694501100751101,
+    "auc_roc_macro": 0.9958607271854554,
+    "macro_sensitivity": 0.9694501100751101,
+    "macro_specificity": 0.9846391908212561,
+    "kappa": 0.9538924291848198,
+    "mcc": 0.9539257670855085,
+    "views": 1.4166666666666667,
+    "val_macro_f1": 0.9802958717156811,
+    "delta_macro_f1_pp": 0.0,
+    "delta_auc_pp": 0.0
+  },
+  "live_verified": {
+    "cache": "runs/round3/orthogonal_grid/turns_supplement_both_cosine_0.97",
+    "directly_from_images": "audit/round3/selected/live",
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "details": [
+      {
+        "seed": 42,
+        "split": "val",
+        "rows": 427,
+        "matched_decisions": 427,
+        "max_abs_probability_difference": 7.272013774617392e-05,
+        "macro_f1": 0.9822135670236936,
+        "macro_auc": 0.9987866866631597,
+        "mean_views": 1.1967213114754098,
+        "prediction_sha256": "efacbab1732352d7555f985a64313dad1a088ae0af1836c8d2bd0ce61978b5b1"
+      },
+      {
+        "seed": 42,
+        "split": "test",
+        "rows": 576,
+        "matched_decisions": 576,
+        "max_abs_probability_difference": 6.231041066172283e-05,
+        "macro_f1": 0.9724177959337497,
+        "macro_auc": 0.9974734091454539,
+        "mean_views": 1.4375,
+        "prediction_sha256": "7578d1586632c8668d19d8cf8ae5ec2fdd0c4d614fd5593c7c40f28b75ef7139"
+      },
+      {
+        "seed": 43,
+        "split": "val",
+        "rows": 427,
+        "matched_decisions": 427,
+        "max_abs_probability_difference": 0.00010320758938495156,
+        "macro_f1": 0.9764604810996563,
+        "macro_auc": 0.9973610971210274,
+        "mean_views": 1.1405152224824355,
+        "prediction_sha256": "7cea09cda77aaa5c8c82f3b60e242132b1b92bfa47c8819c899773d6bd601f29"
+      },
+      {
+        "seed": 43,
+        "split": "test",
+        "rows": 576,
+        "matched_decisions": 576,
+        "max_abs_probability_difference": 0.00010689892838244841,
+        "macro_f1": 0.9758287408683882,
+        "macro_auc": 0.9974839105766415,
+        "mean_views": 1.3072916666666667,
+        "prediction_sha256": "9ebeaee1949269eea19e3bd8b8cbf7accd3e497a5ca7bb7e7e367e0f064b5965"
+      },
+      {
+        "seed": 44,
+        "split": "val",
+        "rows": 427,
+        "matched_decisions": 427,
+        "max_abs_probability_difference": 5.208377906806838e-05,
+        "macro_f1": 0.9822135670236936,
+        "macro_auc": 0.9989863717930065,
+        "mean_views": 1.3911007025761124,
+        "prediction_sha256": "f86d4a2e1c1c7612645affb23e1bd2ee6ee53331a6aafece5ff22df11ec27d8d"
+      },
+      {
+        "seed": 44,
+        "split": "test",
+        "rows": 576,
+        "matched_decisions": 576,
+        "max_abs_probability_difference": 9.31619154288521e-05,
+        "macro_f1": 0.9634342215603667,
+        "macro_auc": 0.9928674949968258,
+        "mean_views": 1.7413194444444444,
+        "prediction_sha256": "2406aed3ec4b41fdf44d3527f55b74a3f49c45439aae939a7bf11e446dcd9532"
+      }
+    ],
+    "validation_fitted_parameters": [
+      {
+        "seed": 42,
+        "view_share": 0.0,
+        "subtype_trust": 0.4638381032005486,
+        "checkpoint_sha256": "7dea79d4fb497f3b03aa9dd07d741b886d6d2e8975eabc0edc20b06207db113c"
+      },
+      {
+        "seed": 43,
+        "view_share": 0.0,
+        "subtype_trust": 0.0,
+        "checkpoint_sha256": "b6c21d43388284a1b4f13aa53ce2d1a89998615759bb8736dc6ee3f27486021f"
+      },
+      {
+        "seed": 44,
+        "view_share": 0.3490300570483543,
+        "subtype_trust": 0.2588805689173542,
+        "checkpoint_sha256": "d388711cb6fb7a202b2fb6f50dadf0e1713abfed200aada7d1dafad91da33322"
+      }
+    ]
+  }
+}

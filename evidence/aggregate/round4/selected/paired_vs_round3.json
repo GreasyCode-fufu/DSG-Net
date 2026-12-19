@@ -1,0 +1,93 @@
+{
+  "baseline": "audit/round3/selected/live",
+  "candidate": "audit/round4/selected/live",
+  "seeds": [
+    {
+      "seed": 42,
+      "macro_f1_before": 0.9724177959337497,
+      "macro_f1_after": 0.9722200899314938,
+      "mean_views_per_image": 1.0,
+      "by_class": {
+        "Benign_lesions": {
+          "samples": 208,
+          "baseline_correct": 201,
+          "candidate_correct": 200,
+          "corrected": 0,
+          "regressed": 1
+        },
+        "Malignant_lesions": {
+          "samples": 176,
+          "baseline_correct": 172,
+          "candidate_correct": 171,
+          "corrected": 1,
+          "regressed": 2
+        },
+        "body_of_stomach_normal": {
+          "samples": 192,
+          "baseline_correct": 187,
+          "candidate_correct": 189,
+          "corrected": 2,
+          "regressed": 0
+        }
+      }
+    },
+    {
+      "seed": 43,
+      "macro_f1_before": 0.9758287408683882,
+      "macro_f1_after": 0.9740926017498589,
+      "mean_views_per_image": 1.0,
+      "by_class": {
+        "Benign_lesions": {
+          "samples": 208,
+          "baseline_correct": 201,
+          "candidate_correct": 199,
+          "corrected": 2,
+          "regressed": 4
+        },
+        "Malignant_lesions": {
+          "samples": 176,
+          "baseline_correct": 172,
+          "candidate_correct": 172,
+          "corrected": 1,
+          "regressed": 1
+        },
+        "body_of_stomach_normal": {
+          "samples": 192,
+          "baseline_correct": 189,
+          "candidate_correct": 190,
+          "corrected": 1,
+          "regressed": 0
+        }
+      }
+    },
+    {
+      "seed": 44,
+      "macro_f1_before": 0.9634342215603667,
+      "macro_f1_after": 0.9704555799804601,
+      "mean_views_per_image": 1.0,
+      "by_class": {
+        "Benign_lesions": {
+          "samples": 208,
+          "baseline_correct": 197,
+          "candidate_correct": 201,
+          "corrected": 5,
+          "regressed": 1
+        },
+        "Malignant_lesions": {
+          "samples": 176,
+          "baseline_correct": 169,
+          "candidate_correct": 169,
+          "corrected": 3,
+          "regressed": 3
+        },
+        "body_of_stomach_normal": {
+          "samples": 192,
+          "baseline_correct": 189,
+          "candidate_correct": 189,
+          "corrected": 2,
+          "regressed": 2
+        }
+      }
+    }
+  ]
+}

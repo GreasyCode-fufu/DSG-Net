@@ -1,0 +1,13 @@
+{
+  "complete_configurations": 108,
+  "seed_split_results": 648,
+  "split_sizes": {
+    "val": 427,
+    "test": 576
+  },
+  "unique_checkpoint_paths_with_verified_sha256": 78,
+  "split_paths_and_true_labels_match_baseline": true,
+  "archived_results_match": true,
+  "best_batch": "view_budget",
+  "best_recipe": "rotate_fit_gate995"
+}

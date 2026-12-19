@@ -1,0 +1,43 @@
+{
+  "checkout": "/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy",
+  "replay_output": "/data/cle/auto/OptimizeNetwork/DSG-Net/DSG-Net-copy/runs/optimize_network_replay",
+  "verified_archived_files": 181,
+  "predictions": [
+    {
+      "seed": 42,
+      "split": "val",
+      "predictions_sha256": "ecd6279e202bfbc9acfd44e636a8284388da77af6ae22ccd927c6d65571f2d6d",
+      "exact_bytes": true
+    },
+    {
+      "seed": 42,
+      "split": "test",
+      "predictions_sha256": "35e72b5295ce5fd69959abb3372314e66bf7a32d91159f0dc04e73446b0b5a83",
+      "exact_bytes": true
+    },
+    {
+      "seed": 43,
+      "split": "val",
+      "predictions_sha256": "037b2652e21d7f48efbe53c042a82b928fa0b08612dceb336e6d799ad1edbcb8",
+      "exact_bytes": true
+    },
+    {
+      "seed": 43,
+      "split": "test",
+      "predictions_sha256": "7d4219fbc4bb57bb1468ade13c63d6c15878b1d8cf2b31f62218fd44d9579d73",
+      "exact_bytes": true
+    },
+    {
+      "seed": 44,
+      "split": "val",
+      "predictions_sha256": "e7295073b41c2e0803f77930b8a06cfa18f5fb81fab80896d3e8a9070e952b9e",
+      "exact_bytes": true
+    },
+    {
+      "seed": 44,
+      "split": "test",
+      "predictions_sha256": "e09919fefddbd1dba225a8c7f1ba72daa4811f1081cd0d8f9d65a659ea44e2eb",
+      "exact_bytes": true
+    }
+  ]
+}

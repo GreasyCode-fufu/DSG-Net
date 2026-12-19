@@ -1,0 +1,36 @@
+{
+  "seed": 44,
+  "split": "test",
+  "checkpoint": "/data/cle/auto/prueNetwork/DSG-Net-copy/runs/round4/historical_blend_grid/r2_full_decay_all_0.65/seed44/model_best.pth",
+  "checkpoint_sha256": "10b698507de728851c6e35de153280417404f96dac05445077037548e969ead8",
+  "model": "r4_dsg",
+  "norm_source": "imagenet_fallback",
+  "view_bank_sha256": null,
+  "fusion": {
+    "base": "live_trust36_normal",
+    "shape": "affine",
+    "objective": "natural",
+    "threshold": 1.01,
+    "regularization": 0.06
+  },
+  "parameters": {
+    "gallery_trust": [
+      0.6840093462716099,
+      0.0
+    ],
+    "train_sha256": "cd3c243ac817f604b538babad1df18f648b1bf39ceb0fcb94c9dbcb5f4188558",
+    "interpolation_weight": 0.65,
+    "normal_case": {
+      "weight": 0.013426406939242169,
+      "train_sha256": "cd3c243ac817f604b538babad1df18f648b1bf39ceb0fcb94c9dbcb5f4188558",
+      "fitted_classifier": null,
+      "baseline": "runs/round4/trust_size_grid/cap0.775_penalty0.075_gate0.998_balanced_k36"
+    },
+    "affine": [
+      0.002042956195641965,
+      0.025434396866859468,
+      0.006185618032640586,
+      -0.042373355901671544
+    ]
+  }
+}

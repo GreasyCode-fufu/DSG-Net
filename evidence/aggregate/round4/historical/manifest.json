@@ -1,0 +1,107 @@
+{
+  "_sanitization": {
+    "source": "/home/login/data/cle/auto/OptimizeNetwork/DSG-Net/实验数据/round4/historical/manifest.json",
+    "reason": "Removed the one mismatched sample filename from the archived manifest.",
+    "transformation": "dataset_comparison.<split>.byte_mismatches lists replaced with byte_mismatch_count integers; pairs preserved verbatim."
+  },
+  "dataset_comparison": {
+    "train": {
+      "rows": 2077,
+      "byte_mismatch_count": 1
+    },
+    "val": {
+      "rows": 427,
+      "byte_mismatch_count": 0
+    },
+    "test": {
+      "rows": 576,
+      "byte_mismatch_count": 0
+    }
+  },
+  "pairs": [
+    {
+      "seed": 42,
+      "fields": {
+        "seed": 42,
+        "num_classes": 3,
+        "img_size": 224,
+        "loss": "unweighted_cross_entropy",
+        "batch_size": 32,
+        "max_epochs": 300,
+        "early_stop_patience": 30,
+        "learning_rate": 0.0001,
+        "weight_decay": 0.05,
+        "num_workers": 2,
+        "protocol_version": "v2_independent_loader_rng",
+        "data_path_train": "/data/cle/auto/codex/Classification/datasets/cle_ac_v1/train",
+        "data_path_val": "/data/cle/auto/codex/Classification/datasets/cle_ac_v1/val",
+        "norm_source": "imagenet"
+      },
+      "imagenet_checkpoint_sha256": "14f3164e3ea6ac32ab3f574f528ce817696c9176fad4221e0a77a905a7360595",
+      "convnext_checkpoint": "/home/login/data/cle/auto/codex/Classification/weights/cle_auto/M1_bl_s42/convnext_tiny/model_best.pth",
+      "convnext_sha256": "5dcb62a71c4cd4770fe9b484f97b336c838bce90d1acd1b342730b828e3451a6",
+      "dsg_checkpoint": "/home/login/data/cle/auto/codex/Classification/weights/cle_auto/DSG_oca_strip_s42/convnext_tiny_cle_oca_strip/model_best.pth",
+      "dsg_sha256": "7dea79d4fb497f3b03aa9dd07d741b886d6d2e8975eabc0edc20b06207db113c",
+      "training_commits": [
+        "c040939a92429fdc81fd6a3f99b7a3564c41496b",
+        "8535b1cfbda2ef5a31394ae229b02e746ffc5d7c"
+      ]
+    },
+    {
+      "seed": 43,
+      "fields": {
+        "seed": 43,
+        "num_classes": 3,
+        "img_size": 224,
+        "loss": "unweighted_cross_entropy",
+        "batch_size": 32,
+        "max_epochs": 300,
+        "early_stop_patience": 30,
+        "learning_rate": 0.0001,
+        "weight_decay": 0.05,
+        "num_workers": 2,
+        "protocol_version": "v2_independent_loader_rng",
+        "data_path_train": "/data/cle/auto/codex/Classification/datasets/cle_ac_v1/train",
+        "data_path_val": "/data/cle/auto/codex/Classification/datasets/cle_ac_v1/val",
+        "norm_source": "imagenet"
+      },
+      "imagenet_checkpoint_sha256": "14f3164e3ea6ac32ab3f574f528ce817696c9176fad4221e0a77a905a7360595",
+      "convnext_checkpoint": "/home/login/data/cle/auto/codex/Classification/weights/cle_auto/M1_bl_s43/convnext_tiny/model_best.pth",
+      "convnext_sha256": "286a7e021cd20568df5104dc4c103e839491333467a45b55b981fac504a80ba4",
+      "dsg_checkpoint": "/home/login/data/cle/auto/codex/Classification/weights/cle_auto/DSG_oca_strip_s43/convnext_tiny_cle_oca_strip/model_best.pth",
+      "dsg_sha256": "b6c21d43388284a1b4f13aa53ce2d1a89998615759bb8736dc6ee3f27486021f",
+      "training_commits": [
+        "8c578ee1b0e17dc9260839f98cae0aa10dd04605",
+        "8535b1cfbda2ef5a31394ae229b02e746ffc5d7c"
+      ]
+    },
+    {
+      "seed": 44,
+      "fields": {
+        "seed": 44,
+        "num_classes": 3,
+        "img_size": 224,
+        "loss": "unweighted_cross_entropy",
+        "batch_size": 32,
+        "max_epochs": 300,
+        "early_stop_patience": 30,
+        "learning_rate": 0.0001,
+        "weight_decay": 0.05,
+        "num_workers": 2,
+        "protocol_version": "v2_independent_loader_rng",
+        "data_path_train": "/data/cle/auto/codex/Classification/datasets/cle_ac_v1/train",
+        "data_path_val": "/data/cle/auto/codex/Classification/datasets/cle_ac_v1/val",
+        "norm_source": "imagenet"
+      },
+      "imagenet_checkpoint_sha256": "14f3164e3ea6ac32ab3f574f528ce817696c9176fad4221e0a77a905a7360595",
+      "convnext_checkpoint": "/home/login/data/cle/auto/codex/Classification/weights/cle_auto/M1_bl_s44/convnext_tiny/model_best.pth",
+      "convnext_sha256": "6439c368b79a61e48beb9c683a0a582b8f4f60fb982e9b2f3c8ad18df98c5b5a",
+      "dsg_checkpoint": "/home/login/data/cle/auto/codex/Classification/weights/cle_auto/DSG_oca_strip_s44/convnext_tiny_cle_oca_strip/model_best.pth",
+      "dsg_sha256": "d388711cb6fb7a202b2fb6f50dadf0e1713abfed200aada7d1dafad91da33322",
+      "training_commits": [
+        "f0d2db37889df2d2063dda5c733c73c3167057fa",
+        "d9e22f0aa1e0cd1beb3c3c2fef81af3e2ab8a6c5"
+      ]
+    }
+  ]
+}
